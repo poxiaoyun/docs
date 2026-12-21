@@ -49,7 +49,7 @@ Quota is not in the console's five business sidebar groups. The path is "avatar 
 3. Click the **cluster name** you want to inspect.
 4. Click the **Quota** tab at the top of the page.
 
-![Cluster detail, Quota tab: four tabs, filter bar, type/pool/quota columns and usage bars](/assets/screenshots/rune/quota-01.png)
+![Cluster detail, Quota tab: four tabs, filter bar, type/pool/quota columns and usage bars](/assets/screenshots/rune/quota-01.webp)
 
 ## Reading the tenant quota
 

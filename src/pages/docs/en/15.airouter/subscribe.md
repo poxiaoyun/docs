@@ -14,7 +14,7 @@ This page covers: how to find the plan you want, what the four button states mea
 Like buying a mobile data bundle: the product is "data package", the tiers are 5 GB / 20 GB / 50 GB, the cycle is monthly or yearly. Plan credits are the "data", and the overage switch decides whether you get cut off or keep paying per use.
 :::
 
-![Subscriptions page: the Plus / Ultra / Pro plan cards of the Coding Plan product, with the buttons "Cannot change current subscription", "Your current plan" and "Upgrade to this plan"](/assets/screenshots/airouter/subscribe-01.png)
+![Subscriptions page: the Plus / Ultra / Pro plan cards of the Coding Plan product, with the buttons "Cannot change current subscription", "Your current plan" and "Upgrade to this plan"](/assets/screenshots/airouter/subscribe-01.webp)
 
 ## Before you start
 

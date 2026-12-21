@@ -31,7 +31,7 @@ description: 账户安全页的两个分组——密码与认证、第三方登�
 换绑邮箱、换绑手机号在 **基本信息** 页的行内弹窗里完成，见 [基本信息](/account/iam/profile)。
 :::
 
-![账户安全页：密码与认证（密码、多因素认证）与第三方登录两个分组](/assets/screenshots/account/security-01.png)
+![账户安全页：密码与认证（密码、多因素认证）与第三方登录两个分组](/assets/screenshots/account/security-01.webp)
 
 ## 修改密码
 

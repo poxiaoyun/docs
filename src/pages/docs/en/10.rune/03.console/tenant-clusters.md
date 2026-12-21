@@ -19,7 +19,7 @@ A **tenant** is your company's account space, a **cluster** is a data center the
 The order is: enable the cluster, allocate quota, create workspaces, and only then create instances.
 :::
 
-![Compute Clusters page: Overview / Members / Compute Clusters in tenant settings, one cluster per table row with resource counts](/assets/screenshots/rune/tenant-clusters-01.png)
+![Compute Clusters page: Overview / Members / Compute Clusters in tenant settings, one cluster per table row with resource counts](/assets/screenshots/rune/tenant-clusters-01.webp)
 
 ## Core concepts
 
@@ -38,7 +38,7 @@ The order is: enable the cluster, allocate quota, create workspaces, and only th
 3. Once inside, open the **Compute Resources** group and click **Compute Clusters**.
 4. To switch to another tenant, use **Switch tenant** at the bottom of the drawer.
 
-![Account drawer: the tenant menu entry and the Switch tenant button at the bottom](/assets/screenshots/rune/tenant-drawer-01.png)
+![Account drawer: the tenant menu entry and the Switch tenant button at the bottom](/assets/screenshots/rune/tenant-drawer-01.webp)
 
 :::info Overview and members are not on this page
 Inside the tenant area the left navigation also offers **Overview** and **Members** (administrators only). Those belong to account management; see [Tenant Management](/account/iam/tenant).

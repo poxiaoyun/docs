@@ -48,7 +48,7 @@ tags:
 
 点哪张卡，下面的列表就按哪个状态过滤；当前选中的卡片会高亮。换个状态就是换一张卡，没有额外的下拉筛选。
 
-![计价异常页：顶部四张状态统计卡（缺价默认选中），下方列表与补价操作](/assets/screenshots/boss/gateway-usage-events-01.png)
+![计价异常页：顶部四张状态统计卡（缺价默认选中），下方列表与补价操作](/assets/screenshots/boss/gateway-usage-events-01.webp)
 
 :::info 这一页没有搜索框
 列表只能按状态切换，不能按用户或模型搜索。想定位某个人的异常，先看「用户」列，或用 [调用日志](/boss/gateway/audit) 反查这个人最近的调用。

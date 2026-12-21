@@ -30,7 +30,7 @@ An inference service is **opening a model for business**: once deployed, your mo
 
 The whole flow is three steps: list page → template picker → deploy form. Start on the list page:
 
-![Inference list: status cards on top, search and filter toolbar below, and the Create Inference button in the top-right](/assets/screenshots/rune/inference-01.png)
+![Inference list: status cards on top, search and filter toolbar below, and the Create Inference button in the top-right](/assets/screenshots/rune/inference-01.webp)
 
 Every status card reads 0 and the list says "No inference services yet" — this workspace has never deployed a service, which is exactly what you see on your first visit.
 
@@ -39,13 +39,13 @@ There are five status cards above the list: **total services / healthy / needs a
 1. In the **Workbench** group in the left sidebar, click **Inference**.
 2. Click **Create Inference** in the top-right to open the template picker.
 
-![Inference engine template picker: one card per template with a framework tag, a version dropdown and a Deploy button](/assets/screenshots/rune/inference-02.png)
+![Inference engine template picker: one card per template with a framework tag, a version dropdown and a Deploy button](/assets/screenshots/rune/inference-02.webp)
 
 Each template decides which inference framework runs and which fields you have to fill. The version dropdown at the bottom-right of a card switches versions right there; you can also switch inside the detail page.
 
 3. Click into an inference template card, confirm the **Version** to use, and click **Deploy**.
 
-   ![Template introduction page: the description on the left, a card on the right with the version dropdown and the Deploy button](/assets/screenshots/rune/inference-03.png)
+   ![Template introduction page: the description on the left, a card on the right with the version dropdown and the Deploy button](/assets/screenshots/rune/inference-03.webp)
 
 4. When the form appears, fill in the basic info first:
 
@@ -60,9 +60,9 @@ Each template decides which inference framework runs and which fields you have t
 
 The deploy form has two halves: basic info first, then the template parameters.
 
-![Top half of the deploy form: template info, then Name, ID, Description and the resource flavor](/assets/screenshots/rune/inference-04.png)
+![Top half of the deploy form: template info, then Name, ID, Description and the resource flavor](/assets/screenshots/rune/inference-04.webp)
 
-![Bottom half of the deploy form: model, task type, GPU memory utilization, inference service settings, tool calling and custom configuration](/assets/screenshots/rune/inference-05.png)
+![Bottom half of the deploy form: model, task type, GPU memory utilization, inference service settings, tool calling and custom configuration](/assets/screenshots/rune/inference-05.webp)
 
 :::tip You do not have to use the Inference menu to get an address
 You can also pick a template directly in the **Marketplace**: open the template detail, choose the **Version**, and click **Deploy** — the result is exactly the same.

@@ -51,7 +51,7 @@ Status labels at the top of the right column help you judge whether the pool is 
 
 **Capacity overview** shows node count and allocatable resources; **Details** opens **Node waterline details** with allocated vs. allocatable CPU cores, memory GiB and accelerator cards, plus vGPU compute % and vGPU memory for vGPU pools. Allocated means committed requests, not live usage; accelerator cards count whole-card requests only and exclude vGPU shares. The **node and accelerator tree** below expands as Node → device for membership and monitoring.
 
-![Resource pool management: pools listed on the left (Default pool pinned on top), capacity overview and node / accelerator tree for the selected pool on the right](/assets/screenshots/boss/cluster-pools-01.png)
+![Resource pool management: pools listed on the left (Default pool pinned on top), capacity overview and node / accelerator tree for the selected pool on the right](/assets/screenshots/boss/cluster-pools-01.webp)
 
 The header reads "partition cluster nodes and inspect capacity, health and current monitoring per Node → device; **scheduling is not included yet**" — that last clause matters: the pools you draw here do not by themselves decide scheduling; scheduling depends on flavors and quotas together.
 
@@ -70,7 +70,7 @@ The header reads "partition cluster nodes and inspect capacity, health and curre
 
 3. Click **Create resource pool** to save.
 
-![Create resource pool: enter a name and generated ID, choose whole-card or vGPU pool; whole-card keeps node accelerator mode while vGPU pools declare shared mode for joined nodes](/assets/screenshots/boss/cluster-pools-02.png)
+![Create resource pool: enter a name and generated ID, choose whole-card or vGPU pool; whole-card keeps node accelerator mode while vGPU pools declare shared mode for joined nodes](/assets/screenshots/boss/cluster-pools-02.webp)
 
 :::info Pool type and accelerator type are immutable
 To change type, create a new pool and migrate nodes one by one.

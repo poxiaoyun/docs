@@ -11,7 +11,7 @@ tags:
 
 **Bill Details** lists usage and charges by billing period — one of the two ledgers you check when reconciling. For every income and expense line, see [Transactions](/billing/transactions).
 
-![Bills: time range, service and status filters above; columns for paying account, charge type, billing month, service, product, SKU, region, workspace, billing target, start/end time and amount](/assets/screenshots/billing/bills-01.png)
+![Bills: time range, service and status filters above; columns for paying account, charge type, billing month, service, product, SKU, region, workspace, billing target, start/end time and amount](/assets/screenshots/billing/bills-01.webp)
 
 ## How to open it
 

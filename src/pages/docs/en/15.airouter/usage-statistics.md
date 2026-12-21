@@ -64,7 +64,7 @@ Amounts carry a `CNY`/`¥` prefix. Very small amounts are shown to **6 decimal p
 Start with **Call trend** to find the peak, then **Model usage** to see which model drove it, then **Model ranking** to confirm that model's accumulated cost.
 :::
 
-![The Usage analysis dashboard: filter bar on top, five metric cards, then call trend, model usage, cost trend and model ranking](/assets/screenshots/airouter/analysis-01.png)
+![The Usage analysis dashboard: filter bar on top, five metric cards, then call trend, model usage, cost trend and model ranking](/assets/screenshots/airouter/analysis-01.webp)
 
 Above is the whole dashboard: time range, **Granularity**, **Refresh data** / **Reset filters** at the top; five metric cards in a row; then **Call trend**, **Model usage** and **Cost trend**, and finally the **Model ranking** table. The screenshot was taken on an account with no calls that day, so every number is 0 and the charts show empty axes.
 

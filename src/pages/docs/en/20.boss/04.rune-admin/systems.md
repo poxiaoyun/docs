@@ -42,7 +42,7 @@ After this page you will be able to inspect deployed system apps, deploy a compo
 
 Row actions: **Edit**, **Delete** (with confirmation). Tick several rows to delete in bulk; there is a refresh control at the top right.
 
-![System apps list: name, version, status, creation time, with create-system-app at the top right](/assets/screenshots/boss/cluster-systems-01.png)
+![System apps list: name, version, status, creation time, with create-system-app at the top right](/assets/screenshots/boss/cluster-systems-01.webp)
 
 ## Deploy a new system app
 

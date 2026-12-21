@@ -51,7 +51,7 @@ It does not care what a megabyte costs (that is the price list's job); it only c
 
 The row menu offers **Edit**, **Bind** and **Delete**.
 
-![Quota plan list: name, subject, metered allowance, period, token limit, bindings, status, auto-bind](/assets/screenshots/boss/gateway-quota-plans-01.png)
+![Quota plan list: name, subject, metered allowance, period, token limit, bindings, status, auto-bind](/assets/screenshots/boss/gateway-quota-plans-01.webp)
 
 A note at the top states the purpose: quota plans are admin-imposed hard caps that limit usage and never set prices, and they apply together with plan credits. Plans projected from subscriptions never appear here.
 

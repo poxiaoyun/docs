@@ -37,7 +37,7 @@ If the badge is lost the key still works, and if the key is forgotten the badge 
 Each row shows a status chip on the right: **Linked** or **Not linked**. A linked row also shows the third-party account
 identifier next to the chip, so you can confirm which account is bound.
 
-![The Third-party sign-in group on the Security tab: one row per provider with a Linked/Not linked chip and a Bind or Unlink action](/assets/screenshots/account/linked-accounts-01.png)
+![The Third-party sign-in group on the Security tab: one row per provider with a Linked/Not linked chip and a Bind or Unlink action](/assets/screenshots/account/linked-accounts-01.webp)
 
 ## Linking
 

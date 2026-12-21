@@ -51,7 +51,7 @@ One "support number" can be wired to several lines. Which line is up and which i
 
 Above the list there is a **search box** (by name) plus two filters, **Visibility** and **Provider**. Select several rows to **batch delete**; you will be asked to confirm once more.
 
-![Channel list: name, provider and endpoint, visibility, supported models, priority, enabled status, tenant/workspace and created time](/assets/screenshots/boss/gateway-channel-01.png)
+![Channel list: name, provider and endpoint, visibility, supported models, priority, enabled status, tenant/workspace and created time](/assets/screenshots/boss/gateway-channel-01.webp)
 
 The list squeezes "provider" and "endpoint" into one cell: the provider name on top, the endpoint below. In this screenshot only one channel has a **Priority** of `10` and the rest are `0` — higher numbers are picked first. The **Enabled** column uses a green check for enabled channels.
 
@@ -75,7 +75,7 @@ Mistakes are not final: go back to the list, click **Edit** and change it.
 | Enabled | On by default | When off, the channel is never selected |
 | Automatic failover | On / Off | Whether upstream errors retry on the same channel then switch to the next candidate; see "Automatic failover" below |
 
-![Create channel form, upper half: tenant/workspace, name, provider, visibility, priority, enabled and automatic failover switches, API base type and endpoint](/assets/screenshots/boss/gateway-channel-02.png)
+![Create channel form, upper half: tenant/workspace, name, provider, visibility, priority, enabled and automatic failover switches, API base type and endpoint](/assets/screenshots/boss/gateway-channel-02.webp)
 
 **Tenant / workspace**, **name**, **provider**, **visibility** and **priority** are required; **Enabled** and **Automatic failover** are independent switches. After you pick a **Provider**, the **Endpoint** field below is pre-filled with that provider's default URL; key, supported models and rate limits sit further down the form.
 

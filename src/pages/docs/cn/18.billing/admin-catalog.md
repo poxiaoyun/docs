@@ -13,7 +13,7 @@ tags:
 
 读完这页，你能独立完成：新建计费服务、在产品下建 SKU、给 SKU 或计量项配价格时间轴、试算某笔用量、组装并按需上下架售卖方案，以及给业务服务配 Webhook 通知。
 
-![商品与定价服务列表：顶部说明与创建计费产品按钮，服务列表含产品名称、描述、目录规模与 Webhook 状态](/assets/screenshots/billing/catalog-01.png)
+![商品与定价服务列表：顶部说明与创建计费产品按钮，服务列表含产品名称、描述、目录规模与 Webhook 状态](/assets/screenshots/billing/catalog-01.webp)
 
 :::tip 先记住目录层级
 ```
@@ -67,7 +67,7 @@ tags:
 
 3. 点 **保存**。保存后会进入新服务的 **产品与 SKU** 页签，接着建产品和 SKU。
 
-![创建计费产品弹窗：填写产品标识、名称与描述](/assets/screenshots/billing/catalog-service-create-01.png)
+![创建计费产品弹窗：填写产品标识、名称与描述](/assets/screenshots/billing/catalog-service-create-01.webp)
 
 「产品标识」和页面地址、用量上报里的 `service` 字段一一对应，建之前和上报方确认好；建错只能新建服务再迁移，ID 改不了。
 
@@ -89,7 +89,7 @@ tags:
 | 编辑产品 | 只能改展示名称和描述；ID 与所属服务固定 |
 | 删除产品 | 产品下还有 SKU 时只提示原因、不允许删除，需先删 SKU |
 
-![创建产品弹窗：所属服务固定，填写产品 ID、名称与描述](/assets/screenshots/billing/catalog-product-create-01.png)
+![创建产品弹窗：所属服务固定，填写产品 ID、名称与描述](/assets/screenshots/billing/catalog-product-create-01.webp)
 
 ### SKU
 
@@ -119,7 +119,7 @@ tags:
 3. 可选勾选 **创建后立即前往价格工作台配置该 SKU 的目录价规则**：勾选后创建成功直接跳到 SKU 详情的价格页；不勾选则留在列表刷新。
 4. 点 **确认创建 SKU**。
 
-![产品与 SKU：产品卡片内列出 SKU 名称/ID、描述、技术规格属性与实时价格](/assets/screenshots/billing/catalog-products-01.png)
+![产品与 SKU：产品卡片内列出 SKU 名称/ID、描述、技术规格属性与实时价格](/assets/screenshots/billing/catalog-products-01.webp)
 
 - 编辑 SKU 只能改展示名称、描述与属性；SKU ID 和所属产品创建后固定。
 - SKU 仍被**当前生效**的价格规则覆盖时不能删除，需要先在价格时间轴里删除规则或让规则失效。
@@ -138,7 +138,7 @@ tags:
 | 实时价格 | 规则计价按当前生效规则汇总的单位报价（如 `¥1.20 / 卡·小时`）；未定价显示 `undefined / GiB` 之类占位 |
 | 操作 | 编辑 / 删除 |
 
-![按量计费列表：计量项、计价规则数、单位、价格来源、声明维度与实时价格](/assets/screenshots/billing/catalog-meters-01.png)
+![按量计费列表：计量项、计价规则数、单位、价格来源、声明维度与实时价格](/assets/screenshots/billing/catalog-meters-01.webp)
 
 ### 新建计量项
 
@@ -167,7 +167,7 @@ tags:
 - **规则计价**：显示价格时间轴 / 规则列表（与 SKU 的价格工作台同一套组件）；
 - **服务上报**：显示说明，不再维护平台价格规则，金额以用量报告里已接受的结果为准。
 
-![计量项详情与价格时间轴：顶部是计量信息，下方按条件分组展示当前生效规则](/assets/screenshots/billing/catalog-meter-timeline-01.png)
+![计量项详情与价格时间轴：顶部是计量信息，下方按条件分组展示当前生效规则](/assets/screenshots/billing/catalog-meter-timeline-01.webp)
 
 ### 计量项模板
 
@@ -175,13 +175,13 @@ tags:
 
 模板只作用于新建 Meter 时的表单填充：可跨服务选用，套用后仍可自由微调；修改或删除模板不会影响已经建好的计量项、价格规则或历史用量。
 
-![计量项模板列表：模板名称/ID、建议服务、Metric/单位、价格来源与预设维度](/assets/screenshots/billing/catalog-presets-01.png)
+![计量项模板列表：模板名称/ID、建议服务、Metric/单位、价格来源与预设维度](/assets/screenshots/billing/catalog-presets-01.webp)
 
 ## 价格规则与时间轴
 
 SKU 详情页和「规则计价」计量项详情页共用同一套价格工作台，有两个视图：**时间轴视图** 与 **规则列表**。
 
-![SKU 详情价格时间轴：条件标签组、时间轴与规则条，标出当前生效和已被高优先级覆盖的规则](/assets/screenshots/billing/catalog-sku-timeline-01.png)
+![SKU 详情价格时间轴：条件标签组、时间轴与规则条，标出当前生效和已被高优先级覆盖的规则](/assets/screenshots/billing/catalog-sku-timeline-01.webp)
 
 ### 时间轴怎么看
 
@@ -235,7 +235,7 @@ SKU 详情页和「规则计价」计量项详情页共用同一套价格工作�
 
 售卖价格有两种展示：条目配置了固定协议金额时显示 **标准价 → 套餐价**（两者不同时）；选择按目录价计费时显示 **每期按目录价计费**。销售状态为 **在售** 或 **已下架**。
 
-![售卖方案列表：方案、产品、套餐条目、售卖价格（标准价/套餐价）与销售状态](/assets/screenshots/billing/catalog-offers-01.png)
+![售卖方案列表：方案、产品、套餐条目、售卖价格（标准价/套餐价）与销售状态](/assets/screenshots/billing/catalog-offers-01.webp)
 
 ### 创建 / 编辑售卖方案
 
@@ -254,7 +254,7 @@ SKU 详情页和「规则计价」计量项详情页共用同一套价格工作�
 4. 一个方案可添加多个条目，但**所有条目必须属于同一个产品**，跨产品会提示「同一售卖方案中的所有条目必须属于同一个产品」并拒绝保存。
 5. 点 **创建方案** / **保存修改**；编辑时还能看到 **首期金额** 与 **预览价格**。
 
-![创建售卖方案弹窗：方案名称、套餐条目（产品类型、包含 SKU、数量、周期、每期固定协议金额）](/assets/screenshots/billing/catalog-offer-create-01.png)
+![创建售卖方案弹窗：方案名称、套餐条目（产品类型、包含 SKU、数量、周期、每期固定协议金额）](/assets/screenshots/billing/catalog-offer-create-01.webp)
 
 ### 上架 / 下架 / 删除
 
@@ -283,7 +283,7 @@ Billing 会主动向业务服务投递事件，方向是 **Billing → 业务服
 | 签名密钥 / Bearer 令牌 | 与接收端约定；保存后**凭据不回显**，只显示接收地址，编辑时按需重填 |
 | 保留现有鉴权 | 只更新接收地址，保留已有签名密钥和令牌；切换鉴权方式时未使用的凭据会被清除 |
 
-![配置项：基本信息、业务通知（已配置状态、鉴权方式、接收地址）与通知事件](/assets/screenshots/billing/catalog-settings-01.png)
+![配置项：基本信息、业务通知（已配置状态、鉴权方式、接收地址）与通知事件](/assets/screenshots/billing/catalog-settings-01.webp)
 
 ### 通知事件
 

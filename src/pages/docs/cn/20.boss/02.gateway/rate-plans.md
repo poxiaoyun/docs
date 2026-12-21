@@ -62,7 +62,7 @@ tags:
 | 影响分析 | 看停用这份方案会影响多少账户、密钥绑定和渠道 |
 | 克隆方案 | 只对默认方案出现，按折扣复制出一份新方案 |
 
-![费率方案列表：名称（默认方案带星标）、默认、价格明细条数、状态，以及状态筛选](/assets/screenshots/boss/gateway-rate-plans-01.png)
+![费率方案列表：名称（默认方案带星标）、默认、价格明细条数、状态，以及状态筛选](/assets/screenshots/boss/gateway-rate-plans-01.webp)
 
 ## 创建一份方案
 

@@ -11,7 +11,7 @@ tags:
 
 成本总览把消费**按时间与维度汇总起来**，回答「为什么这个月花多了」「钱主要花在哪个服务、区域或工作空间」。它不列单笔扣费；按计量项/成员拆细看 [成本分析](/billing/cost-analysis)。
 
-![成本总览：顶部是本月至今成本与本月预测总成本，下方是本月成本趋势、本月成本分布与成本增长排行](/assets/screenshots/billing/cost-overview-01.png)
+![成本总览：顶部是本月至今成本与本月预测总成本，下方是本月成本趋势、本月成本分布与成本增长排行](/assets/screenshots/billing/cost-overview-01.webp)
 
 ## 打开方式
 

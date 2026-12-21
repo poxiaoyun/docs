@@ -69,7 +69,7 @@ Workspaces are created by a tenant administrator inside **Tenant Clusters**.
 
 6. Click **Confirm**.
 
-![Create workspace form: name, ID and description only, no cluster selector](/assets/screenshots/rune/workspace-02.png)
+![Create workspace form: name, ID and description only, no cluster selector](/assets/screenshots/rune/workspace-02.webp)
 
 :::info There is no cluster field in the form
 A workspace is created in **the cluster you are currently in**, so you do not pick a cluster again. To create one in another cluster, switch to that cluster first and then click **Create Workspace**.

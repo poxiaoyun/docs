@@ -36,7 +36,7 @@ Picture the platform as an office building and a tenant as one company in it. Yo
 If your account belongs to only one tenant, this page is skipped and you may barely notice it.
 :::
 
-![Tenant selection page: a card with the greeting and "Please select your tenant or create a new one", then the tenant dropdown and Enter Platform button, then the create-tenant entry and sign-out link](/assets/screenshots/account/select-tenant-01.png)
+![Tenant selection page: a card with the greeting and "Please select your tenant or create a new one", then the tenant dropdown and Enter Platform button, then the create-tenant entry and sign-out link](/assets/screenshots/account/select-tenant-01.webp)
 
 ## About disabled companies
 

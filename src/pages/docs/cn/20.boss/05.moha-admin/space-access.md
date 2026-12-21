@@ -11,7 +11,7 @@ tags:
 
 **魔空间访问**按集群配置魔空间的对外访问方式与 TLS。它决定用户在魔哈社区启动魔空间后，访问地址走域名 / IP 直连还是走 apiserver 代理，以及是否启用 HTTPS。
 
-![魔空间访问列表：按集群列出集群名称、访问方式、Ingress 网关、域名/IP、启用TLS、TLS证书与 TLS私钥](/assets/screenshots/boss/moha-space-access-01.png)
+![魔空间访问列表：按集群列出集群名称、访问方式、Ingress 网关、域名/IP、启用TLS、TLS证书与 TLS私钥](/assets/screenshots/boss/moha-space-access-01.webp)
 
 ## 打开方式
 

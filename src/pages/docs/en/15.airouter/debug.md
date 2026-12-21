@@ -21,7 +21,7 @@ There is no "debug" entry in the AIrouter top navigation. Parameters are adjuste
 
 Both entry points on a page (the dialog and the right-hand panel) edit the same values: change one and the other follows, with exactly the same limits.
 
-![The Parameter Settings dialog, opened from the parameter icon in a narrow window; it holds System, Top P, Temperature, Max Tokens and Stop](/assets/screenshots/airouter/debug-01.png)
+![The Parameter Settings dialog, opened from the parameter icon in a narrow window; it holds System, Top P, Temperature, Max Tokens and Stop](/assets/screenshots/airouter/debug-01.webp)
 
 Above is the dialog form: from top to bottom **System** (multi-line), **Top P**, **Temperature**, **Max Tokens** and **Stop**, each slider with a number box for exact values. The dialog covers part of the conversation area — that is expected; close it when done.
 
@@ -50,7 +50,7 @@ Above is the dialog form: from top to bottom **System** (multi-line), **Top P**,
 - Out-of-range numbers are **not silently clamped**; the send is blocked with "Please correct the invalid generation parameters before sending." Adjust to a value in range and send again.
 :::
 
-![At 1536px and wider, the Model information and Parameter settings panels appear to the right of the conversation](/assets/screenshots/airouter/debug-02.png)
+![At 1536px and wider, the Model information and Parameter settings panels appear to the right of the conversation](/assets/screenshots/airouter/debug-02.webp)
 
 On a wide window the right side shows **Model information** plus **Parameter settings**. The panel only carries the `Temperature`, `Max Tokens` and `Top P` sliders; `System` and `Stop` live under **More parameters** at the bottom, and the key switches through the **API Key / credential** dropdown at the top. It edits the same values as the dialog, and the two stay in sync.
 

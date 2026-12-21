@@ -47,7 +47,7 @@ Node Status gathers the monitoring dashboards whose name contains `node`, to ans
 
 At the top of the page you can switch host and set the time window and automatic refresh; below are a resource overview table and trend charts.
 
-![Node status page: a server resource overview table above seven-day P99 usage and overall load trend charts](/assets/screenshots/boss/cluster-nodes-01.png)
+![Node status page: a server resource overview table above seven-day P99 usage and overall load trend charts](/assets/screenshots/boss/cluster-nodes-01.webp)
 
 Node Status is the physical-machine health check: the resource overview table lists one row per host and the charts below show trends. The scrape address in the small text at the top (for example `192.168.0.107:9100`) is the node-exporter address — useful for tracing the monitoring source when investigating one machine.
 

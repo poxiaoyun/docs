@@ -62,7 +62,7 @@ The collapsed menu at the end of each row offers five actions:
 | Impact | See how many accounts, key bindings and channels a disable would affect |
 | Clone plan | Only shown for the default plan; copies it with a discount |
 
-![Rate plan list: name with a star on the default plan, default, price item count, status, and the status filter](/assets/screenshots/boss/gateway-rate-plans-01.png)
+![Rate plan list: name with a star on the default plan, default, price item count, status, and the status filter](/assets/screenshots/boss/gateway-rate-plans-01.webp)
 
 ## Creating a plan
 

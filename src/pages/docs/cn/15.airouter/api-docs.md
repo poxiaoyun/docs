@@ -14,7 +14,7 @@ description: '要把模型接进自己的程序：服务地址填什么、请求
 这一页像门禁说明书：先告诉你去哪办卡（API 密钥），再告诉你大门在哪（服务地址），最后告诉你怎么刷卡（请求头）。剩下的事就是按门牌号（接口路径）找房间。
 :::
 
-![API 文档页：按接口分组的说明与请求示例](/assets/screenshots/airouter/api-docs-01.png)
+![API 文档页：按接口分组的说明与请求示例](/assets/screenshots/airouter/api-docs-01.webp)
 
 ## 开始之前
 

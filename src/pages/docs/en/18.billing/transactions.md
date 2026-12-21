@@ -11,7 +11,7 @@ tags:
 
 **Fund Flows** records every income and expense line and answers "when did this money move, and for what business". For usage and charge lines, see [Bills](/billing/bills).
 
-![Transactions: switch between monthly and daily summaries; income/expense trend above and a table of period, income, expense, net and generated time below](/assets/screenshots/billing/transactions-01.png)
+![Transactions: switch between monthly and daily summaries; income/expense trend above and a table of period, income, expense, net and generated time below](/assets/screenshots/billing/transactions-01.webp)
 
 ## How to open it
 

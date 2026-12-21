@@ -62,7 +62,7 @@ It follows that **one person can administer several tenants**: an administrator 
 
 The member table has four columns: **Username / Email / Role / Joined At**, and the role column reads **Administrator**, **Developer**, or **Member**.
 
-![Tenant management Member tab: search and Add Member above, a table with Username, Email, Role and Joined At columns below](/assets/screenshots/account/roles-01.png)
+![Tenant management Member tab: search and Add Member above, a table with Username, Email, Role and Joined At columns below](/assets/screenshots/account/roles-01.webp)
 
 :::warning If you cannot see "Member", you have no management rights
 **Member** appears only in a tenant administrator's left navigation. If it is missing, you are not an administrator in this tenant,

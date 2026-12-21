@@ -36,7 +36,7 @@ and in the avatar drawer; you can change it whenever you like.
 1. Click your avatar in the top-right corner → **Personal settings**.
 2. You start on **General**; after visiting another tab, click **General** to come back.
 
-![General tab: avatar area on the left; username (read-only), nickname, email and mobile number rows on the right, each with a change action](/assets/screenshots/account/profile-01.png)
+![General tab: avatar area on the left; username (read-only), nickname, email and mobile number rows on the right, each with a change action](/assets/screenshots/account/profile-01.webp)
 
 ## Changing the avatar
 

@@ -66,7 +66,7 @@ Tenant details are shared by every member — after saving, everyone sees the ne
 **company** information, not your own (your own is under **Personal settings → General**).
 :::
 
-![Tenant management overview: the Tenant Management group in the left navigation, the Basic Info and Member tabs, and the tenant details card](/assets/screenshots/account/tenant-01.png)
+![Tenant management overview: the Tenant Management group in the left navigation, the Basic Info and Member tabs, and the tenant details card](/assets/screenshots/account/tenant-01.webp)
 
 ## Overview: Member tab
 

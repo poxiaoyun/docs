@@ -49,7 +49,7 @@ tags:
 
 3. 只改文字时，改完点击卡片底部的 **确定**。
 
-![魔哈Hub设置：标题与Logo，以及空间配置（访问方式、域名 / IP、TLS 证书与私钥）](/assets/screenshots/boss/settings-moha-01.png)
+![魔哈Hub设置：标题与Logo，以及空间配置（访问方式、域名 / IP、TLS 证书与私钥）](/assets/screenshots/boss/settings-moha-01.webp)
 
 这一页比平台设置多了 **空间配置** 一段：先选 **空间访问方式**，再决定域名和证书。两段各有自己的 **确定** 按钮，改哪段点哪段。
 

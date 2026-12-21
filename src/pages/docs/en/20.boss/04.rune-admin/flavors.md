@@ -51,7 +51,7 @@ The top bar is a single filter strip, not several groups of buttons:
 
 Filters stack, so "GPU + NVIDIA + A100" narrows down to that family of flavors.
 
-![Flavor list: name (with type tag), resource configuration, resource pool and availability, with the name search and pool / type / vendor / model / status filter strip above](/assets/screenshots/boss/cluster-flavors-01.png)
+![Flavor list: name (with type tag), resource configuration, resource pool and availability, with the name search and pool / type / vendor / model / status filter strip above](/assets/screenshots/boss/cluster-flavors-01.webp)
 
 ## Create a flavor
 
@@ -81,7 +81,7 @@ Configuring shared memory also validates that memory is present and larger than 
 
 6. Click **OK** to save.
 
-![Create flavor: basic information (name, description), resource configuration (pool, category, resource family, model & allocation mode, specification value and limit), plus shared memory and node selector under advanced settings](/assets/screenshots/boss/cluster-flavors-02.png)
+![Create flavor: basic information (name, description), resource configuration (pool, category, resource family, model & allocation mode, specification value and limit), plus shared memory and node selector under advanced settings](/assets/screenshots/boss/cluster-flavors-02.webp)
 
 :::info Globally available only matters when the flavor is enabled
 "Globally available" only has meaning while the flavor is **enabled**: a disabled flavor will not appear in the selectable list even if it is marked globally available.

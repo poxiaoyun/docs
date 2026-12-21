@@ -11,7 +11,7 @@ tags:
 
 租户管理员可以在控制台的 **算力集群** 页提交 **资源申请**（调整租户在该集群的配额上限）。平台管理员在这一页审批：查看申请的资源清单，选择 **通过申请** 或 **拒绝申请**。
 
-![资源审批列表：按租户列出资源状态、创建时间与资源清单操作](/assets/screenshots/boss/rune-resource-approvals-01.png)
+![资源审批列表：按租户列出资源状态、创建时间与资源清单操作](/assets/screenshots/boss/rune-resource-approvals-01.webp)
 
 ## 打开方式
 
@@ -26,7 +26,7 @@ tags:
 | 创建时间 | 申请提交时间 |
 | 资源清单 | 点 **查看申请** 打开清单弹窗，逐项对比当前上限、已用量与申请的新上限 |
 
-![资源清单弹窗：逐项对比当前上限、已用量与新上限](/assets/screenshots/boss/rune-resource-approvals-02.png)
+![资源清单弹窗：逐项对比当前上限、已用量与新上限](/assets/screenshots/boss/rune-resource-approvals-02.webp)
 
 ## 通过或拒绝
 

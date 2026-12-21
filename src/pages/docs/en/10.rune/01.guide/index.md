@@ -35,7 +35,7 @@ Their list pages, creation flow, and detail views are identical; the only differ
 Learn to create any one kind of instance and you can create the others. Step 3 uses an inference service only because its result is the most visible — once deployed you can call it straight from the browser.
 :::
 
-![App market: a recommended-template carousel on top, template cards laid out by category below, each deployable straight from its card](/assets/screenshots/rune/app-market-01.png)
+![App market: a recommended-template carousel on top, template cards laid out by category below, each deployable straight from its card](/assets/screenshots/rune/app-market-01.webp)
 
 **App market** is the second item under the **Home** group and gathers every available template in one page. The per-type instance lists live under the **Workbench** group, where you inspect instances you already created and open a detail page to troubleshoot.
 

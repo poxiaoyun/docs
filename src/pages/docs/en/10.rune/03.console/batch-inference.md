@@ -45,7 +45,7 @@ Batch inference **does not** leave an instance with an endpoint in the Inference
 
 In the left **Workbench** group, click **Batch inference**. The page header carries the title and a **Refresh** button; below it are the filter bar and the job table.
 
-![Batch inference list: status and task-type filters, five-column table, Create job in the top right](/assets/screenshots/rune/batch-inference-01.png)
+![Batch inference list: status and task-type filters, five-column table, Create job in the top right](/assets/screenshots/rune/batch-inference-01.webp)
 
 | Column | What to look at |
 | --- | --- |

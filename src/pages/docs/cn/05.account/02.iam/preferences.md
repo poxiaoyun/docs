@@ -23,7 +23,7 @@ description: 偏好设置只改三件事——亮暗模式、主题色、界面�
 1. 点击右上角头像 → **个人设置**。
 2. 点击页签 **偏好设置**。
 
-![偏好设置页：偏好模式的三个选项、六个色彩色板、语言偏好单选，底部保存按钮](/assets/screenshots/account/preferences-01.png)
+![偏好设置页：偏好模式的三个选项、六个色彩色板、语言偏好单选，底部保存按钮](/assets/screenshots/account/preferences-01.webp)
 
 ## 三项设置
 

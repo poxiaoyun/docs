@@ -20,7 +20,7 @@ Think of Rune as an AI factory: the region is the factory site, the workspace is
 and an instance is a production line you start by following that instruction.
 :::
 
-![Platform overview: Region and Workspace selectors at the top left, sidebar split into Home / Workbench / Observability, current workspace home on the right](/assets/screenshots/rune/console-01.png)
+![Platform overview: Region and Workspace selectors at the top left, sidebar split into Home / Workbench / Observability, current workspace home on the right](/assets/screenshots/rune/console-01.webp)
 
 The three sidebar groups are **Home** (Home, Marketplace), **Workbench** (Inference, Batch inference, Training & Fine-tuning, Runebox, Application Instances, Presets, Storage) and **Observability** (Metrics, Logs, Evaluations). Workbench and Observability only appear for tenant administrators and developers.
 

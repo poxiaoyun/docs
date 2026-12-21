@@ -11,7 +11,7 @@ tags:
 
 访问管理把集群里的对外入口按**访问方式**集中展示：**IP 访问**（Service 的 NodePort）和**域名访问**（Ingress 域名）。它不单独维护网络资源，而是把已有 Service 的端口和 Ingress 的域名重新组织成清单，方便管理员统一查看与配置。
 
-![访问管理 IP 访问：顶部是 IP 访问管理按钮与 IP 访问 / 域名访问页签，表格列出名称、类型、租户、命名空间、访问地址、主机名与 NodePort 端口](/assets/screenshots/boss/rune-access-01.png)
+![访问管理 IP 访问：顶部是 IP 访问管理按钮与 IP 访问 / 域名访问页签，表格列出名称、类型、租户、命名空间、访问地址、主机名与 NodePort 端口](/assets/screenshots/boss/rune-access-01.webp)
 
 ## 打开方式
 
@@ -32,7 +32,7 @@ tags:
 - 右上角 **域名管理**：配置集群的 Ingress 网关，包括 **基础域名**（可填多个，逗号分隔）与 **端口映射**（例如 `http:30080,https:30443`）。
 - 也可以查看与设置某个入口的访问方式（Controller、域名、系统服务等）。
 
-![访问管理域名访问：顶部是域名管理按钮，表格列出域名、租户、命名空间、Ingress 网关与关联服务](/assets/screenshots/boss/rune-access-02.png)
+![访问管理域名访问：顶部是域名管理按钮，表格列出域名、租户、命名空间、Ingress 网关与关联服务](/assets/screenshots/boss/rune-access-02.webp)
 
 :::tip 为什么改了看不到地址
 访问地址来自节点 IP / 主机名与基础域名配置，改完配置后要等控制器生效；列表支持手动刷新。

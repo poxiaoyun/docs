@@ -46,7 +46,7 @@ Go to **Account Center → System Management → SMS providers**. The list has t
 
 Row actions are **Edit** and **Delete**. **A provider with assigned purposes cannot be deleted**; clear its purposes first.
 
-![SMS provider list: name, delivery purposes and SMS service](/assets/screenshots/boss/sms-providers-01.png)
+![SMS provider list: name, delivery purposes and SMS service](/assets/screenshots/boss/sms-providers-01.webp)
 
 ## Add an SMS provider
 

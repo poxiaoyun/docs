@@ -55,7 +55,7 @@ The page has a single card, **Title and Logo**, which groups the branding with t
 The Moha and KMS addresses are what the platform's own services call. Use full URLs reachable from the platform backend; a typo silently disables the features that depend on them.
 :::
 
-![AI Platform Settings: logo, product title, description, Moha address and KMS address](/assets/screenshots/boss/settings-rune-01.png)
+![AI Platform Settings: logo, product title, description, Moha address and KMS address](/assets/screenshots/boss/settings-rune-01.webp)
 
 ## Verify the result
 

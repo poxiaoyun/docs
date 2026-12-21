@@ -26,7 +26,7 @@ Think of it as the "record book server" of a lab: the training job does the writ
 1. In the left menu, find the **Observability** group.
 2. Click **Metrics** to open the metrics service list.
 
-![Metrics service list: the create button sits in the top-right, and an empty list reads "No data"](/assets/screenshots/rune/experiment-01.png)
+![Metrics service list: the create button sits in the top-right, and an empty list reads "No data"](/assets/screenshots/rune/experiment-01.webp)
 
 A metrics service is an instance like any other, so the columns match: **name / metrics / resource flavor / status / created at / access**. The **metrics** column shows the application this instance uses (the template you picked at deploy time); the creator appears in small text below the time.
 
@@ -34,7 +34,7 @@ A metrics service is an instance like any other, so the columns match: **name / 
 1. Click **Create Metrics** at the top right of the list.
 2. The page jumps to the template selection page; pick a metrics template and its version.
 
-![Metrics template picker: one card per template with a framework tag, a version dropdown and a Deploy button](/assets/screenshots/rune/experiment-02.png)
+![Metrics template picker: one card per template with a framework tag, a version dropdown and a Deploy button](/assets/screenshots/rune/experiment-02.webp)
 
 3. Fill in the basic information, then the template parameters. The parameters depend on the template, and you can switch between form and JSON modes while filling them in.
 4. Submit, then go back to the **Metrics** list and wait for the deployment to finish.

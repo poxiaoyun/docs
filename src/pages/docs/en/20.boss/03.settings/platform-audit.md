@@ -81,7 +81,7 @@ The page header states it explicitly: a single query covers up to 7 days. To loo
 | Client IP | Where the request came from |
 | Time | When the action happened |
 
-![Platform audit list: principal, source service, action, target, tenant / organization, status code, client IP and time](/assets/screenshots/boss/platform-audit-01.png)
+![Platform audit list: principal, source service, action, target, tenant / organization, status code, client IP and time](/assets/screenshots/boss/platform-audit-01.webp)
 
 :::tip Start with Outcome = Failed
 When a setting "did not take effect", filter **Outcome** to **Failed** and look at the status code and target. Many problems show up immediately as a rejected request.

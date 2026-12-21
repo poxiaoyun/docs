@@ -77,7 +77,7 @@ If you paste the key while the name is still empty, the page fills in the commen
 you typed when generating it). If there is no comment, type a name yourself.
 :::
 
-![The SSH Key section on the Access keys page: the Add SSH Key action, and rows showing name, fingerprint, created time and delete](/assets/screenshots/account/ssh-key-01.png)
+![The SSH Key section on the Access keys page: the Add SSH Key action, and rows showing name, fingerprint, created time and delete](/assets/screenshots/account/ssh-key-01.webp)
 
 ## Confirming the result
 

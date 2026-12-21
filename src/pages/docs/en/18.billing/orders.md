@@ -11,7 +11,7 @@ tags:
 
 **Purchase Orders** records every purchase action and answers "how far did each purchase get". Unlike [My Subscriptions](/billing/subscriptions) (long-term agreements), orders are the actual purchase records for each period.
 
-![Purchase Orders list: time range, service and status filters above; columns for buyer account, order number, service, product, SKU, amount, status and paid time](/assets/screenshots/billing/orders-01.png)
+![Purchase Orders list: time range, service and status filters above; columns for buyer account, order number, service, product, SKU, amount, status and paid time](/assets/screenshots/billing/orders-01.webp)
 
 ## How to open it
 

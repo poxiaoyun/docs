@@ -11,7 +11,7 @@ tags:
 
 Cost Analysis breaks spending down **by dimension**, answering "which meter, region, workspace or member spent the most". For overall trends see [Cost Overview](/billing/cost-overview).
 
-![Cost Analysis: period and dimension (meter / region / workspace / tenant member) at the top; consumption composition trend and distribution below](/assets/screenshots/billing/cost-analysis-01.png)
+![Cost Analysis: period and dimension (meter / region / workspace / tenant member) at the top; consumption composition trend and distribution below](/assets/screenshots/billing/cost-analysis-01.webp)
 
 ## How to open it
 

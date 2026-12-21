@@ -29,7 +29,7 @@ Models is like the list page of an app store: each card tells you what the "app"
 | Model cards | Middle | 1 to 4 columns depending on window width, one card per model |
 | Model count | Below the cards | Shows "{{count}} models" |
 
-![The Models page: grouped filters on the left, visibility tabs plus search and sort on top, model cards in the middle](/assets/screenshots/airouter/marketplace-01.png)
+![The Models page: grouped filters on the left, visibility tabs plus search and sort on top, model cards in the middle](/assets/screenshots/airouter/marketplace-01.webp)
 
 Read the layout from the screenshot: the leftmost column holds the five filter groups **Type / Category / Vendor / Context / Parameters**; the top-left tabs switch visibility scope (the number on each tab is that scope's model count); the top right has the search box and sort dropdown; cards fill the middle.
 

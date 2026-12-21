@@ -62,7 +62,7 @@ The UI offers no filter by success or failure. To find failing calls, look for r
 
 Rows whose result is not Success carry a red vertical bar on the left, so anomalies stand out at a glance.
 
-![Call Logs: time range and filters at the top, calls listed newest first](/assets/screenshots/boss/gateway-audit-01.png)
+![Call Logs: time range and filters at the top, calls listed newest first](/assets/screenshots/boss/gateway-audit-01.webp)
 
 This filter bar has two dimensions the user-facing pages lack — **User** and **Channel** — because it covers the whole platform. The **API Key** column is the key used, and **User** is the person who made the call.
 

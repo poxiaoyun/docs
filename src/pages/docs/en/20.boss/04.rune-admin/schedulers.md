@@ -42,7 +42,7 @@ After this page you will be able to load a recommended configuration, reorder st
 | **Plugins** area in the middle | Plugins grouped by "plugin tier"; drag to reorder |
 | Top right | **Preview**, **Refresh**, **Save** |
 
-![Scheduler management page: custom or recommended configurations on the left, stages and plugins in two sections on the right](/assets/screenshots/boss/cluster-schedulers-01.png)
+![Scheduler management page: custom or recommended configurations on the left, stages and plugins in two sections on the right](/assets/screenshots/boss/cluster-schedulers-01.webp)
 
 Each item expands on its own to show what it does. **Preview** at the top right shows the full configuration after your change — check it before clicking **Save**. Before editing, switch to **Recommended configurations** to compare with the defaults.
 
@@ -81,7 +81,7 @@ Besides the **Default scheduler**, Scheduler Management also includes a **Defrag
 | Protect PVC Pods | When on, Pods mounting persistent volumes are not evicted |
 | Excluded namespaces | Comma-separated namespaces whose Pods are not evicted |
 
-![Defragmentation scheduler: without descheduler deployed it shows an empty state and deploy entry; once deployed you configure trigger mode, nodes, resource thresholds and excluded namespaces](/assets/screenshots/boss/cluster-schedulers-defrag-01.png)
+![Defragmentation scheduler: without descheduler deployed it shows an empty state and deploy entry; once deployed you configure trigger mode, nodes, resource thresholds and excluded namespaces](/assets/screenshots/boss/cluster-schedulers-defrag-01.webp)
 
 The page offers **Preview** and **Save**. Without descheduler it asks you to deploy it; versions below 0.36 lack the HighNodeUtilization strategy.
 

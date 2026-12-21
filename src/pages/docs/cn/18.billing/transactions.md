@@ -11,7 +11,7 @@ tags:
 
 **资金流水**记录每一笔收入和支出，回答「这笔钱什么时候进出的、对应哪笔业务」。用量与费用明细去 [账单明细](/billing/bills)。
 
-![资金流水：顶部可切换月度收支汇总与日度收支汇总，上方是月度收支趋势，下方是月份、收入、支出、净额与生成时间表格](/assets/screenshots/billing/transactions-01.png)
+![资金流水：顶部可切换月度收支汇总与日度收支汇总，上方是月度收支趋势，下方是月份、收入、支出、净额与生成时间表格](/assets/screenshots/billing/transactions-01.webp)
 
 ## 打开方式
 

@@ -46,7 +46,7 @@ tags:
 - **下半部分**：选中某个计划后出现的套餐表。没选中任何计划时提示「选择上方的计划，查看并维护它的套餐。」
 - 右上角有两个入口：**创建计划** 和 **创建套餐**。
 
-![套餐页：上半部分是计划卡片，下半部分是选中计划的套餐表](/assets/screenshots/boss/gateway-billing-plans-01.png)
+![套餐页：上半部分是计划卡片，下半部分是选中计划的套餐表](/assets/screenshots/boss/gateway-billing-plans-01.webp)
 
 ## 计划怎么建、怎么改
 

@@ -11,7 +11,7 @@ tags:
 
 性能看板盯的是**网关自己跑得怎么样**：每秒能接多少请求、成功率多少、首字延迟高不高、错误出在哪一段、Redis / 数据库 / 异步队列有没有压力。它和 [运营看板](/boss/gateway/operations-dashboard) 不同——这里看系统性能，那里看用量与收入。
 
-![性能看板：顶部是时间范围与自动刷新，下方依次是 RPM / TPM / TCM / 请求成功率 / TTFT P95 / 敏感词命中 / 活动请求指标卡，以及耗时、请求与错误率、Token 与工具调用趋势](/assets/screenshots/boss/gateway-operations-01.png)
+![性能看板：顶部是时间范围与自动刷新，下方依次是 RPM / TPM / TCM / 请求成功率 / TTFT P95 / 敏感词命中 / 活动请求指标卡，以及耗时、请求与错误率、Token 与工具调用趋势](/assets/screenshots/boss/gateway-operations-01.webp)
 
 ## 打开方式
 

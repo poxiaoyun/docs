@@ -37,7 +37,7 @@ Your balance in a banking app is really in one currency, but you can switch to "
 - **Currency display mode** affects display only: CNY shows ¥, USD converts with the rate and shows $.
 - **CNY to USD rate** is the ratio used for display conversion. The helper text asks for 2 decimal places; the backend converts with fixed-point integers to avoid floating-point drift.
 
-![Currency configuration: display mode and the CNY to USD rate](/assets/screenshots/boss/gateway-currency-01.png)
+![Currency configuration: display mode and the CNY to USD rate](/assets/screenshots/boss/gateway-currency-01.webp)
 
 The page holds exactly two fields: **Currency display mode** and **CNY to USD rate**. In the screenshot the mode is CNY, so all amounts show in yuan; switching to USD changes every place that converts. Click **Save** when done.
 

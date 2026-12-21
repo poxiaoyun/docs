@@ -11,7 +11,7 @@ tags:
 
 成本分析把消费按**维度**拆开，回答「钱主要花在哪个计量项、哪个区域、哪个工作空间或哪位成员身上」。整体趋势看 [成本总览](/billing/cost-overview)。
 
-![成本分析：顶部可选时间范围和分析维度（计量项 / 区域 / 工作空间 / 租户成员），下方是消费构成趋势与消费分布](/assets/screenshots/billing/cost-analysis-01.png)
+![成本分析：顶部可选时间范围和分析维度（计量项 / 区域 / 工作空间 / 租户成员），下方是消费构成趋势与消费分布](/assets/screenshots/billing/cost-analysis-01.webp)
 
 ## 打开方式
 

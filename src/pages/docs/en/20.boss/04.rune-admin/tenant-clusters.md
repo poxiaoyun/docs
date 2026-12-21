@@ -43,7 +43,7 @@ Click **AI Platform** in the top bar, then **Tenant Clusters** in the sidebar.
 | Enabled clusters | Which clusters are enabled. It may show **Loading enabled clusters**, **No clusters enabled**, **View all N enabled clusters**, or **Load more clusters** |
 | Created at | When the tenant was created |
 
-![Tenant Clusters: one row per tenant, with the enabled clusters shown as chips and an expand action](/assets/screenshots/boss/rune-tenant-clusters-01.png)
+![Tenant Clusters: one row per tenant, with the enabled clusters shown as chips and an expand action](/assets/screenshots/boss/rune-tenant-clusters-01.webp)
 
 ## Tenant details: cluster by enablement status
 

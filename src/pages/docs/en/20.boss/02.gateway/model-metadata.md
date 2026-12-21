@@ -50,7 +50,7 @@ A fixed note at the top of the page reads "Model configuration only manages mode
 
 The list has **no price column**. Above it you can filter by **Type** and **Provider**. The menu at the end of each row offers **Edit** and **Delete**.
 
-![Model list: model name, type, provider, categories, context, parameter scale, channels](/assets/screenshots/boss/gateway-modelmeta-01.png)
+![Model list: model name, type, provider, categories, context, parameter scale, channels](/assets/screenshots/boss/gateway-modelmeta-01.webp)
 
 This page maintains **metadata only**. The **Channels** column shows which channels carry the model; to see which models are actually callable, go to [Channel Management](/boss/gateway/channels); to see prices, go to [Rate Plans](/boss/gateway/rate-plans).
 
@@ -75,7 +75,7 @@ This page maintains **metadata only**. The **Channels** column shows which chann
 
 When you edit a model that channels already reference, a read-only **Channels** block appears, listing those channels and their priorities so you can judge the impact. It is hidden when nothing references the model.
 
-![Create model configuration form: basic info (name, type, provider, description, categories, tags, context, parameter scale, icon)](/assets/screenshots/boss/gateway-modelmeta-02.png)
+![Create model configuration form: basic info (name, type, provider, description, categories, tags, context, parameter scale, icon)](/assets/screenshots/boss/gateway-modelmeta-02.webp)
 
 The form has a single **Basic info** section. **Model name** is required and everything else can be filled in later; the **Parameter scale** input shows a `B` unit suffix; **Categories** and **Custom tags** are both multi-value and are used for filtering the list.
 

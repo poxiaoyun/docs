@@ -13,7 +13,7 @@ Catalog & Pricing answers two questions: **what the platform sells** (services, 
 
 After reading this page you can create a billing service, add SKUs under a product, configure a price timeline for a SKU or meter, evaluate a price, assemble and withdraw offers, and wire up webhook notifications for a business service.
 
-![Catalog & Pricing service list: description and Create billing product at the top; the table lists name, description, catalog scale and webhook status](/assets/screenshots/billing/catalog-01.png)
+![Catalog & Pricing service list: description and Create billing product at the top; the table lists name, description, catalog scale and webhook status](/assets/screenshots/billing/catalog-01.webp)
 
 :::tip Remember the hierarchy first
 ```
@@ -67,7 +67,7 @@ Each row in the service list is one billing service:
 
 3. Click **Save**. You land on the new service's **Products & SKUs** tab to add products and SKUs.
 
-![Create billing product dialog: product ID, name and description](/assets/screenshots/billing/catalog-service-create-01.png)
+![Create billing product dialog: product ID, name and description](/assets/screenshots/billing/catalog-service-create-01.webp)
 
 The product ID maps to the page URL and the `service` field in usage reports, so align it with the reporting side first; a wrong ID means creating a new service and migrating.
 
@@ -89,7 +89,7 @@ The toolbar searches by product / SKU name, ID or attributes, filters by product
 | Edit product | Only display name and description can change; ID and owning service are fixed |
 | Delete product | Blocked while SKUs exist; the dialog explains why and asks you to delete SKUs first |
 
-![Create product dialog: owning service is fixed; enter Product ID, name and description](/assets/screenshots/billing/catalog-product-create-01.png)
+![Create product dialog: owning service is fixed; enter Product ID, name and description](/assets/screenshots/billing/catalog-product-create-01.webp)
 
 ### SKUs
 
@@ -117,7 +117,7 @@ The toolbar searches by product / SKU name, ID or attributes, filters by product
 3. Optionally check **Go to the pricing workbench after creation** to open the SKU detail immediately; otherwise the list refreshes in place.
 4. Click **Create SKU**.
 
-![Products & SKUs: each product card lists its SKUs with name/ID, description, attributes and realtime price](/assets/screenshots/billing/catalog-products-01.png)
+![Products & SKUs: each product card lists its SKUs with name/ID, description, attributes and realtime price](/assets/screenshots/billing/catalog-products-01.webp)
 
 - Editing a SKU only changes display name, description and attributes; SKU ID and owning product are fixed.
 - A SKU still covered by an **active** price rule cannot be deleted; delete the rule or let it expire in the timeline first.
@@ -136,7 +136,7 @@ The **Usage-based billing** tab lists meters for the current service. A meter is
 | Realtime price | Unit price summary from active rules (for example `¥1.20 / card-hour`); unpriced meters show a placeholder such as `undefined / GiB` |
 | Actions | Edit / delete |
 
-![Meters list: meter, rule count, unit, pricing source, declared dimensions and realtime price](/assets/screenshots/billing/catalog-meters-01.png)
+![Meters list: meter, rule count, unit, pricing source, declared dimensions and realtime price](/assets/screenshots/billing/catalog-meters-01.webp)
 
 ### Create a meter
 
@@ -165,7 +165,7 @@ Click a meter name to open its detail page with ID, metric, unit, pricing source
 - **Rule pricing**: shows the price timeline / rule list (the same components as the SKU pricing workbench);
 - **Reported by service**: explains that amounts come from usage reports; no platform price rules are maintained.
 
-![Meter detail and price timeline: metering info above, active rules grouped by condition below](/assets/screenshots/billing/catalog-meter-timeline-01.png)
+![Meter detail and price timeline: metering info above, active rules grouped by condition below](/assets/screenshots/billing/catalog-meter-timeline-01.webp)
 
 ### Meter templates
 
@@ -173,13 +173,13 @@ The **Meter templates** tab on the catalog home maintains reusable templates (co
 
 Templates only prefill the creation form: they can be picked across services, still freely edited after applying, and modifying or deleting a template never affects existing meters, price rules or historical usage.
 
-![Meter template list: name/ID, suggested service, metric/unit, pricing source and preset dimensions](/assets/screenshots/billing/catalog-presets-01.png)
+![Meter template list: name/ID, suggested service, metric/unit, pricing source and preset dimensions](/assets/screenshots/billing/catalog-presets-01.webp)
 
 ## Price rules and timeline
 
 The SKU detail page and rule-priced meter detail page share the same pricing workbench with two views: **Timeline** and **Rule list**.
 
-![SKU detail price timeline: condition tag groups, timeline and rule bars marking active and overridden rules](/assets/screenshots/billing/catalog-sku-timeline-01.png)
+![SKU detail price timeline: condition tag groups, timeline and rule bars marking active and overridden rules](/assets/screenshots/billing/catalog-sku-timeline-01.webp)
 
 ### Reading the timeline
 
@@ -233,7 +233,7 @@ An **Offer** bundles SKUs into a sellable package with a fixed cycle and fixed a
 
 Selling price is either **standard price → bundle price** when the item has a fixed agreed amount (both are shown when they differ), or **billed at catalog price per period**. Sales status is **On sale** or **Withdrawn**.
 
-![Offer list: offer, product, bundle items, selling price (standard/bundle) and sales status](/assets/screenshots/billing/catalog-offers-01.png)
+![Offer list: offer, product, bundle items, selling price (standard/bundle) and sales status](/assets/screenshots/billing/catalog-offers-01.webp)
 
 ### Create / edit an offer
 
@@ -252,7 +252,7 @@ Selling price is either **standard price → bundle price** when the item has a 
 4. An offer can contain several items, but **all items must belong to the same product**; crossing products is rejected with a message saying all items of an offer must belong to the same product.
 5. Click **Create offer** / **Save changes**; editing also shows the first-period amount and a price preview.
 
-![Create offer dialog: offer name and bundle items (product type, included SKU, quantity, cycle, fixed amount per period)](/assets/screenshots/billing/catalog-offer-create-01.png)
+![Create offer dialog: offer name and bundle items (product type, included SKU, quantity, cycle, fixed amount per period)](/assets/screenshots/billing/catalog-offer-create-01.webp)
 
 ### Publish / withdraw / delete
 
@@ -281,7 +281,7 @@ Billing pushes events to the business service in the **Billing → service** dir
 | Signing secret / bearer token | Shared with the receiver; **credentials are not shown after saving** — only the endpoint is returned, and you re-enter them when editing |
 | Keep existing authentication | Update only the endpoint and keep existing secret/token; switching auth mode clears unused credentials |
 
-![Preferences: basic information, business notifications (configured, auth mode, endpoint) and notification events](/assets/screenshots/billing/catalog-settings-01.png)
+![Preferences: basic information, business notifications (configured, auth mode, endpoint) and notification events](/assets/screenshots/billing/catalog-settings-01.webp)
 
 ### Notification events
 

@@ -84,7 +84,7 @@ Opening an enabled tenant shows four tabs:
 | Flavor Access | Which flavors this tenant may use in this cluster |
 | Workspace | Workspaces under this tenant and their quotas |
 
-![Tenant Resources: the tenant list on the left and the overview, quota, flavor access and workspace tabs on the right](/assets/screenshots/boss/rune-tenant-quota-01.png)
+![Tenant Resources: the tenant list on the left and the overview, quota, flavor access and workspace tabs on the right](/assets/screenshots/boss/rune-tenant-quota-01.webp)
 
 :::info Tenant quota increases go through Resource Approvals
 Requests submitted by tenants on the console's **[Compute Clusters](/rune/console/tenant-clusters)** page are approved or rejected under the cluster's **[Resource Approvals](/boss/rune-admin/resource-approvals)** page; limits here update after approval.

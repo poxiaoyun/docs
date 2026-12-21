@@ -44,7 +44,7 @@ Four stat cards sit at the top of the page:
 | New This Month | How many were added this month |
 | Hits in 7 Days | How often these words were hit in the last 7 days |
 
-![Sensitive word management: four stat cards, keyword search and category filter, the term table below](/assets/screenshots/boss/gateway-lexicon-01.png)
+![Sensitive word management: four stat cards, keyword search and category filter, the term table below](/assets/screenshots/boss/gateway-lexicon-01.webp)
 
 The top row holds the four stat cards, then a search box and the **All Categories** dropdown, then three more filters: **Risk Level**, **Tag** and **Updated At**. The **Term**, **Category** and **Tags** columns are blurred in the screenshot — this page only explains how the columns work, since the actual terms should not appear in public documentation.
 

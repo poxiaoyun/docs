@@ -45,7 +45,7 @@ So: **your changes are lost when you refresh the page.** If you want to keep usi
 
 :::
 
-![Dynamic dashboard: the YAML editor on the left with Reset, the dashboard rendered live from it on the right](/assets/screenshots/boss/cluster-dynamic-dashboard-01.png)
+![Dynamic dashboard: the YAML editor on the left with Reset, the dashboard rendered live from it on the right](/assets/screenshots/boss/cluster-dynamic-dashboard-01.webp)
 
 This dashboard is configuration-driven: the YAML editor on the left defines data sources, charts and groups, and the right side renders them live. **Reset** discards your edits and `YAML Configuration` titles the editor.
 

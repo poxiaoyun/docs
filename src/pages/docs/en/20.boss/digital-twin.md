@@ -50,7 +50,7 @@ Click **Digital Twin** in the top navigation bar.
 
 The three highlights are **3D data hall**, **Device topology** and **Hardware monitoring**: they answer "what does the room look like", "where is this machine connected", and "are temperature and power normal right now".
 
-![Digital Twin entry page: title row with the authorisation label and the open button at the top right, capability text on the left and a 3D data hall screenshot on the right](/assets/screenshots/boss/digital-twin-01.png)
+![Digital Twin entry page: title row with the authorisation label and the open button at the top right, capability text on the left and a 3D data hall screenshot on the right](/assets/screenshots/boss/digital-twin-01.webp)
 
 ## Reading the authorisation state
 

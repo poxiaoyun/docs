@@ -37,7 +37,7 @@ tags:
 
 3. 只改文字时，改完点击卡片底部的 **确定**。
 
-![网关设置：产品标题与产品描述两项，点确定保存](/assets/screenshots/boss/settings-chatapp-01.png)
+![网关设置：产品标题与产品描述两项，点确定保存](/assets/screenshots/boss/settings-chatapp-01.webp)
 
 这是全套设置页里最短的一页：只有 **产品标题** 与 **产品描述** 两个输入框，改完点 **确定**。标题就是 [聚合网关](../../15.airouter/index.md) 左上角显示的产品名——演示环境里它是「模型网关」。
 

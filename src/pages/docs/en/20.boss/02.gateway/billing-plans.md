@@ -46,7 +46,7 @@ The page is split into two parts:
 - **Bottom half**: the plan table for the selected program. With nothing selected it reads "Choose a program above to view and maintain its plans."
 - Two buttons sit in the top right corner: **Create program** and **Create plan**.
 
-![Plans page: program cards on top, the selected program’s plan table below](/assets/screenshots/boss/gateway-billing-plans-01.png)
+![Plans page: program cards on top, the selected program’s plan table below](/assets/screenshots/boss/gateway-billing-plans-01.webp)
 
 ## Creating and editing a program
 

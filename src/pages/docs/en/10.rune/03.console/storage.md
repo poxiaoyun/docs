@@ -28,7 +28,7 @@ Think of a storage volume as a USB drive: the inference service, fine-tuning job
 
 Three guide cards at the top explain the three usages: **shared storage**, **parallel file systems** and **data cache warm-up**.
 
-![Storage list: four stat cards on top (usage, volumes, files, storage types) with the volume table below](/assets/screenshots/rune/storage-01.png)
+![Storage list: four stat cards on top (usage, volumes, files, storage types) with the volume table below](/assets/screenshots/rune/storage-01.webp)
 
 Each row is one volume, with columns for name, status, **storage class**, usage, file count and read/write permission. Both volumes in this screenshot are still unattached, so their status reads **Unmounted**.
 
@@ -36,7 +36,7 @@ Each row is one volume, with columns for name, status, **storage class**, usage,
 1. Click **Create Storage Volume** at the top right of the list.
 2. Fill in the form:
 
-   ![Create Storage Volume form: name, storage class, capacity, read/write permission, scenario and description](/assets/screenshots/rune/storage-02.png)
+   ![Create Storage Volume form: name, storage class, capacity, read/write permission, scenario and description](/assets/screenshots/rune/storage-02.webp)
 
    | Field | What to enter | Notes |
    | --- | --- | --- |

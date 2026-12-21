@@ -27,7 +27,7 @@ The Rune console is where you use the AI platform in a browser: deploying models
 - The **Home** group is open to all members; **Compute Services, Model Development, Data Services and Utility Tools** require your tenant role to be **Administrator** or **Developer**.
 - The tenant must also have **enabled the current cluster**; otherwise the content area is replaced by an activation notice (see [Prerequisites](/rune/guide/prerequisites)).
 
-![Console overview: region and workspace selectors, sidebar menus, alerts bell on the right](/assets/screenshots/rune/console-01.png)
+![Console overview: region and workspace selectors, sidebar menus, alerts bell on the right](/assets/screenshots/rune/console-01.webp)
 
 Both selectors are global: switching the **region** swaps the pool of machines, and switching the **workspace** swaps the office. The quota cards on the workspace overview report the current workspace's usage, so the numbers follow the selector.
 

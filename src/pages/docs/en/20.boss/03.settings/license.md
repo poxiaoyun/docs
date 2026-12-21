@@ -29,7 +29,7 @@ This page shows the current entitlement status and expiry date, and lets you pas
 | License Status | Whether the entitlement is healthy, when it expires, which company it was issued to, and so on |
 | Product Quota Status | Usage and limits per feature; click a feature name to see its resource details |
 
-![License management: cluster fingerprint, license status (serial, company, email, edition, issue and expiry dates) and product quota status](/assets/screenshots/boss/settings-license-01.png)
+![License management: cluster fingerprint, license status (serial, company, email, edition, issue and expiry dates) and product quota status](/assets/screenshots/boss/settings-license-01.webp)
 
 The expiry date is the second-to-last row of the **License status** card (25 Feb 2027 in the screenshot), with the **issue date** above it. The **cluster fingerprint**, **serial number** and **email** are blurred — the fingerprint identifies the machine to the issuer and does not belong in public docs. The lower **Product quota status** block lists usage per feature (24 / 30 nodes here), and the bar turns amber then red as a quota fills up.
 

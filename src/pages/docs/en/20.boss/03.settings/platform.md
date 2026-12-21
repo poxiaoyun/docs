@@ -31,7 +31,7 @@ Two cards, each with **its own OK button** — save the card you edited:
 | Title and Logo | Platform title, subtitle, copyright holder, logo |
 | Platform top bar configuration | Default language, document entry, theme switch, language switch |
 
-![Platform Settings: the Title and Logo card (logo, title, subtitle, copyright holder) and the top-bar configuration card](/assets/screenshots/boss/settings-platform-01.png)
+![Platform Settings: the Title and Logo card (logo, title, subtitle, copyright holder) and the top-bar configuration card](/assets/screenshots/boss/settings-platform-01.webp)
 
 ## Set the title and logo
 

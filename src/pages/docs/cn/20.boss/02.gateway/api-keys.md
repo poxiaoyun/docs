@@ -48,7 +48,7 @@ API 密钥是调用网关的**门禁卡**：调用方每次请求模型都必须
 列表里密钥只显示前 6 位，后面固定用 12 个星号遮住。点右侧的**复制按钮**复制到的是**完整密钥**，所以别把页面截图发给不该看到的人。
 :::
 
-![API 密钥列表：名称、API 密钥、状态、所有者、RPM、TPM(K)、访问 IP 白名单、过期时间](/assets/screenshots/boss/gateway-token-01.png)
+![API 密钥列表：名称、API 密钥、状态、所有者、RPM、TPM(K)、访问 IP 白名单、过期时间](/assets/screenshots/boss/gateway-token-01.webp)
 
 Boss 的 API 密钥和普通用户的 [API 密钥](../../15.airouter/token.md) 长得几乎一样，只多一列 **所有者**——因为这一页管的是整个平台的密钥，得看清每一把属于谁。
 
@@ -69,7 +69,7 @@ Boss 的 API 密钥和普通用户的 [API 密钥](../../15.airouter/token.md) �
 
 3. 点击 **确认**。创建成功后页面返回列表。
 
-![「创建 API 密钥」表单：名称、所有者、RPM、TPM(K)、访问 IP 白名单](/assets/screenshots/boss/gateway-token-02.png)
+![「创建 API 密钥」表单：名称、所有者、RPM、TPM(K)、访问 IP 白名单](/assets/screenshots/boss/gateway-token-02.webp)
 
 创建表单比用户侧多一个必填的 **所有者**，其余字段（名称、RPM、TPM(K)、访问 IP 白名单、永不过期）含义完全一致。
 

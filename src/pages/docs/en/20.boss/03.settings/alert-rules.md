@@ -11,7 +11,7 @@ tags:
 
 This page manages all platform built-in alert rules, configured **per cluster**: each template may have only one rule in a cluster. Rules cover groups such as platform components, Kubernetes, operating system, hardware and accelerators.
 
-![Platform alert rules list: Add alert rule at the top; the table lists each cluster's rule name, group, alert template, duration, notify interval, channels and status](/assets/screenshots/boss/alert-rules-01.png)
+![Platform alert rules list: Add alert rule at the top; the table lists each cluster's rule name, group, alert template, duration, notify interval, channels and status](/assets/screenshots/boss/alert-rules-01.webp)
 
 ## How to open it
 

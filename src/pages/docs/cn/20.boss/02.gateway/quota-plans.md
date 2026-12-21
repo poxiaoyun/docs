@@ -51,7 +51,7 @@ tags:
 
 行末菜单有 **编辑**、**绑定**、**删除**。
 
-![额度计划列表：名称、主体、计量额度、周期、Token 上限、绑定数、状态、自动绑定](/assets/screenshots/boss/gateway-quota-plans-01.png)
+![额度计划列表：名称、主体、计量额度、周期、Token 上限、绑定数、状态、自动绑定](/assets/screenshots/boss/gateway-quota-plans-01.webp)
 
 页面顶部写着这一页的定位：额度计划是管理员设置的用量硬上限，只限量、不定价，与套餐点数同时生效；由订阅投影出来的计划不会出现在这里。
 

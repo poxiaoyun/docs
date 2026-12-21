@@ -66,7 +66,7 @@ tags:
 | 编辑告警规则 | 打开规则弹窗修改参数与渠道 |
 | 删除 | 带确认框；删除后该模板可以重新创建规则 |
 
-![告警页：上方是规则表与添加告警规则按钮，下方是告警历史](/assets/screenshots/boss/rune-alerts-01.png)
+![告警页：上方是规则表与添加告警规则按钮，下方是告警历史](/assets/screenshots/boss/rune-alerts-01.webp)
 
 ## 添加告警规则
 

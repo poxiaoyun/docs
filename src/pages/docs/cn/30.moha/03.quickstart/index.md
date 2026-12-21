@@ -21,7 +21,7 @@ tags:
 
 :::
 
-![登录后落到的魔哈首页，也就是这条路径的起点](/assets/screenshots/moha/home-overview-01.png)
+![登录后落到的魔哈首页，也就是这条路径的起点](/assets/screenshots/moha/home-overview-01.webp)
 
 下面三页是一份连贯的操作清单：先把账号和客户端准备好（快速开始），再确认个人设置在哪（账号设置），最后把访问令牌拿到手（访问令牌）。三步走完就能用命令行下载第一个模型。
 

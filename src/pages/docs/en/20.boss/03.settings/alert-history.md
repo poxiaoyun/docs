@@ -11,7 +11,7 @@ tags:
 
 **Alert History** records every firing and recovery of platform alerts for post-incident review: which rule fired, on which cluster/target, when, and how many times.
 
-![Platform alert history: search and filters above; table lists cluster, alert scope, rule name, status, severity, occurred time, trigger count and description](/assets/screenshots/boss/alert-history-01.png)
+![Platform alert history: search and filters above; table lists cluster, alert scope, rule name, status, severity, occurred time, trigger count and description](/assets/screenshots/boss/alert-history-01.webp)
 
 ## How to open it
 

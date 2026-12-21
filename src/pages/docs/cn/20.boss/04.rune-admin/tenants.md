@@ -83,7 +83,7 @@ tags:
 | 规格授权 | 这个租户在这个集群能用的资源规格 |
 | 工作空间 | 这个租户下的工作空间及其配额 |
 
-![租户资源：左侧是租户列表，右侧是租户的概览 / 配额 / 规格授权 / 工作空间四个页签](/assets/screenshots/boss/rune-tenant-quota-01.png)
+![租户资源：左侧是租户列表，右侧是租户的概览 / 配额 / 规格授权 / 工作空间四个页签](/assets/screenshots/boss/rune-tenant-quota-01.webp)
 
 :::info 租户配额上限调整走「资源审批」
 租户在控制台 **[算力集群](/rune/console/tenant-clusters)** 提交的资源申请不会出现在本页的配额编辑里，而是在集群左侧的 **[资源审批](/boss/rune-admin/resource-approvals)** 页面通过或拒绝；批准后这里的配额上限随之更新。

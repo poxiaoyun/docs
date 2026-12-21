@@ -11,7 +11,7 @@ tags:
 
 Access Management groups cluster external entries by **access mode**: **IP access** (Service NodePort) and **domain access** (Ingress domain). It does not maintain separate network resources; it reorganizes existing Service ports and Ingress domains into lists for administrators to review and configure.
 
-![Access Management IP access: IP access management button and IP access / Domain access tabs at the top; table lists name, type, tenant, namespace, access address, hostname and NodePort](/assets/screenshots/boss/rune-access-01.png)
+![Access Management IP access: IP access management button and IP access / Domain access tabs at the top; table lists name, type, tenant, namespace, access address, hostname and NodePort](/assets/screenshots/boss/rune-access-01.webp)
 
 ## How to open it
 
@@ -32,7 +32,7 @@ Open a cluster, then click **Access Management** under **Operations Management**
 - **Domain management** at the top right configures the cluster Ingress gateway: **base domains** (multiple, comma separated) and **port mapping** (for example `http:30080,https:30443`).
 - You can also inspect or set each entry's access mode (Controller, domain, system service).
 
-![Access Management domain access: Domain management button at the top; table lists domain, tenant, namespace, Ingress gateway and related services](/assets/screenshots/boss/rune-access-02.png)
+![Access Management domain access: Domain management button at the top; table lists domain, tenant, namespace, Ingress gateway and related services](/assets/screenshots/boss/rune-access-02.webp)
 
 :::tip Why a new address does not show immediately
 Access addresses are generated from node IP / hostname and base domain settings and need the controller to reconcile. Use refresh on the list after saving.

@@ -54,7 +54,7 @@ tags:
 | 启用登录 / 停用登录 | 只对当前状态相反的行出现；停用时会弹确认框，说明「停用阻止后续登录，不撤销已有会话」 |
 | 删除 | 只在**已停用**的行出现；后端只允许删除没有账号绑定、也没有其他应用引用的配置 |
 
-![第三方认证列表：名称、第三方登录状态、Client ID，右上角添加入口](/assets/screenshots/boss/identity-providers-01.png)
+![第三方认证列表：名称、第三方登录状态、Client ID，右上角添加入口](/assets/screenshots/boss/identity-providers-01.webp)
 
 ## 新建一个第三方认证
 

@@ -139,7 +139,7 @@ Switch to the **Request Logs** tab to see every call made under your account:
 
 When troubleshooting failures, **Request ID** and **Result** are the two most useful columns: give the request ID to an administrator and they can locate the call directly.
 
-![The Request Logs tab: time range and four filter inputs on top, calls listed by time in the table](/assets/screenshots/airouter/token-03.png)
+![The Request Logs tab: time range and four filter inputs on top, calls listed by time in the table](/assets/screenshots/airouter/token-03.webp)
 
 Above is the **Request Logs** page. It is a tab of the same page as **API Keys**, so switching does not reload anything. The account had no calls that day, so the table is empty; normally every request is listed newest first.
 

@@ -64,7 +64,7 @@ Actions on each row:
 
 **Create application** at the top right creates a new one.
 
-![Application list: name, tenant, latest public version, category, visibility, recommendation score, cover and creation time](/assets/screenshots/boss/rune-products-01.png)
+![Application list: name, tenant, latest public version, category, visibility, recommendation score, cover and creation time](/assets/screenshots/boss/rune-products-01.webp)
 
 The list spreads the same set of applications across **tenants**, so reading the **tenant** column first stops you editing the wrong object. An empty **latest public version** means the application has no public version yet, so users cannot see anything to deploy.
 

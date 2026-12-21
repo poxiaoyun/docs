@@ -42,7 +42,7 @@ The page is a single card. **Not every field appears** — it depends on the cha
 If the platform opened only email or only mobile, the switch at the top of the card does not appear and you see just that one field.
 :::
 
-![Sign-up page: the registration-method switch (email / mobile number) on top, then username, the selected contact field, verification code and the agreement checkbox, with Create account at the bottom](/assets/screenshots/account/sign-up-01.png)
+![Sign-up page: the registration-method switch (email / mobile number) on top, then username, the selected contact field, verification code and the agreement checkbox, with Create account at the bottom](/assets/screenshots/account/sign-up-01.webp)
 
 ## How to register
 

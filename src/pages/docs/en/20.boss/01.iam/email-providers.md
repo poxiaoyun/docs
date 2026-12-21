@@ -47,7 +47,7 @@ Go to **Account Center → System Management → Email providers**. The list has
 
 Row actions are **Edit** and **Delete**. **Only a provider with no assigned purposes can be deleted** — one that still carries a purpose must be cleared first.
 
-![Email provider list: name, delivery purposes, SMTP host and sender address](/assets/screenshots/boss/email-providers-01.png)
+![Email provider list: name, delivery purposes, SMTP host and sender address](/assets/screenshots/boss/email-providers-01.webp)
 
 ## Add an email provider
 

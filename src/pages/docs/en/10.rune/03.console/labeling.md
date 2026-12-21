@@ -30,7 +30,7 @@ Three guide cards at the top:
 | Labeling task | Annotate samples with boxes, classes or transcripts; progress lives in the project |
 | Data export | Export annotated results back to datasets for reuse |
 
-![Data Labeling list: three guide cards at the top (data import / labeling tasks / data export), followed by the Create Data Labeling button, search box and instance list](/assets/screenshots/rune/labeling-01.png)
+![Data Labeling list: three guide cards at the top (data import / labeling tasks / data export), followed by the Create Data Labeling button, search box and instance list](/assets/screenshots/rune/labeling-01.webp)
 
 ## Create a labeling instance
 

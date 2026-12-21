@@ -34,7 +34,7 @@ Channel Management and Model Configuration manage parts; Gateway Configuration m
 
 Two buttons sit at the bottom: **Reset** and **Save Changes**. Save is greyed out until something changes; **Reset** restores the form to the last configuration loaded from the server.
 
-![Gateway configuration: routing (channel routing policy, preferred / blocked providers), core switches (including usage reporting, balance pre-check and session affinity), security and caching](/assets/screenshots/boss/gateway-config-01.png)
+![Gateway configuration: routing (channel routing policy, preferred / blocked providers), core switches (including usage reporting, balance pre-check and session affinity), security and caching](/assets/screenshots/boss/gateway-config-01.webp)
 
 The page is one long form. The **Enable Content Moderation** switch belongs with [Sensitive Word Management](/boss/gateway/moderation-lexicon) and [Policy Management](/boss/gateway/moderation-policies): switch it off and those rules stop applying. Remember to save at the bottom; see the last section for when changes take effect.
 

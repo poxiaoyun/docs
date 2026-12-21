@@ -14,7 +14,7 @@ One common confusion up front: **this page only lets you look and reset quota. T
 Like the "my account" page of a mobile carrier: balance, current plan and monthly data used are at the top, and the bill detail is underneath. Changing the plan or topping up happens somewhere else.
 :::
 
-![Account page: balance and top-up on the left, the current plan (allowance and weekly limit) on the right, and the top-up / consumption statements below](/assets/screenshots/airouter/billing-01.png)
+![Account page: balance and top-up on the left, the current plan (allowance and weekly limit) on the right, and the top-up / consumption statements below](/assets/screenshots/airouter/billing-01.webp)
 
 ## Before you start
 

@@ -30,7 +30,7 @@ This page is like the chat window of a messaging app: on the left is the "contac
 | Conversation | Middle | Header bar + message list + input box at the bottom |
 | **Model information** / **Parameter settings** | Right | Only shown from `1536px` wide and up; on narrow windows it collapses into icons in the conversation header |
 
-![Chat before a model is selected: model list on the left, four prompt cards in the middle, input box at the bottom](/assets/screenshots/airouter/experience-01.png)
+![Chat before a model is selected: model list on the left, four prompt cards in the middle, input box at the bottom](/assets/screenshots/airouter/experience-01.webp)
 
 This is what you see on arrival: the **Model list** on the left has only the "Public" group expanded, the middle reads "Start with a question" with the subtitle "Please select a model", and the four prompt cards are greyed out until a model is chosen. Note the right-hand panel is missing in the screenshot — below `1536px` it collapses.
 
@@ -46,7 +46,7 @@ This is what you see on arrival: the **Model list** on the left has only the "Pu
 Switching models clears the current chat history. Copy anything you need to keep first.
 :::
 
-![Chat after selecting deepseek-v4-flash: the conversation header shows the model name, key selector and Clear conversation](/assets/screenshots/airouter/experience-02.png)
+![Chat after selecting deepseek-v4-flash: the conversation header shows the model name, key selector and Clear conversation](/assets/screenshots/airouter/experience-02.webp)
 
 Once a model is selected the page comes alive: the left row is boxed, the middle header shows the model ID and "provider · channel", the right side of the header shows the **key selector** and **Clear conversation**, and the middle prompt changes to "Using deepseek-v4-flash. Enter a message to start chatting."
 
@@ -64,9 +64,9 @@ Conversations are sent under the identity of an **API key**, so confirm the sele
 - **Expired** keys are marked `Expired` and **disabled** keys are greyed out — neither can be selected, so pick another.
 - The key value is never shown in full; the page displays "first 8 characters … last 4 characters".
 
-![Opening the key selector in the conversation header; the dropdown lists the account's two keys](/assets/screenshots/airouter/experience-03.png)
+![The API key dropdown in the right-hand Parameter settings panel, listing the account's two keys](/assets/screenshots/airouter/experience-03.webp)
 
-Above is the expanded key selector: each row shows a key name and a masked value. Both `link` and `test` are selectable here, and the current one is highlighted. The key values were blurred in the screenshot.
+Above is the expanded key dropdown: each row shows a key name. Both `docs-preview` and `生产应用` are selectable here, and the current one is highlighted. Key values are never shown in full.
 
 ## Start a conversation
 
@@ -78,9 +78,9 @@ Above is the expanded key selector: each row shows a key name and a masked value
 
 With no model selected, or an empty input box, the send button is greyed out and cannot be clicked.
 
-![A complete exchange: your question above, the assistant reply with its reasoning collapsed, and token usage below](/assets/screenshots/airouter/experience-04.png)
+![A complete exchange: your question above, the assistant reply and token usage below](/assets/screenshots/airouter/experience-04.webp)
 
-A complete exchange looks like this: your message on the right, the assistant bubble on the left starting with **Hide thoughts** (the reasoning, expandable) followed by the answer, and the token usage on the last line. In multi-turn chats all of this is sent to the model together.
+A complete exchange looks like this: your message on the right, the assistant bubble on the left with the answer, and the token usage on the last line (prompt / completion / total). In multi-turn chats all of this is sent to the model together.
 
 ## Follow up (multi-turn)
 

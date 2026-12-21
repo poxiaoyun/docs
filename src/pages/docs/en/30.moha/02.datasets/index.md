@@ -23,7 +23,7 @@ Datasets use the same repository framework as models, so the way you work with t
 
 Click **Datasets** in the top navigation to open the dataset hub (the list page).
 
-![Dataset list: filter by category / domain / licence / organization on the left, with category, domain, language and size on each result card](/assets/screenshots/moha/datasets-list-01.png)
+![Dataset list: filter by category / domain / licence / organization on the left, with category, domain, language and size on each result card](/assets/screenshots/moha/datasets-list-01.webp)
 
 Dataset filters have no **Framework** — that dimension belongs to models and images — but add **Domain**. In the screenshot alpaca-gpt4-data-zh is tagged both "Transport & Logistics" and "Arabic (Algeria)".
 

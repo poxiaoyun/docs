@@ -11,7 +11,7 @@ tags:
 
 The Home page answers two questions: **how much money is left** and **where this year's spending went**. It is the first page in the tenant Billing Center (`/billing/tenants/:tenant/accounts`).
 
-![Home: the Billing Center navigation on the left; available balance and ledger metadata above, expense overview trend below](/assets/screenshots/billing/account-01.png)
+![Home: the Billing Center navigation on the left; available balance and ledger metadata above, expense overview trend below](/assets/screenshots/billing/account-01.webp)
 
 ## How to open it
 

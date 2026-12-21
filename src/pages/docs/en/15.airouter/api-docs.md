@@ -14,7 +14,7 @@ Follow this page and your program can call the platform's models; you only need 
 This page is like access-card instructions: first where to get the card (an API key), then where the door is (the service address), then how to tap the card (the auth header). After that you just follow the door numbers (endpoint paths).
 :::
 
-![API reference page: grouped endpoints with request examples](/assets/screenshots/airouter/api-docs-01.png)
+![API reference page: grouped endpoints with request examples](/assets/screenshots/airouter/api-docs-01.webp)
 
 ## Before you start
 

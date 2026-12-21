@@ -60,7 +60,7 @@ Actions in the result area:
 | Clear logs | Empty the current result |
 | View context | Open the lines before and after one entry |
 
-![Log management page: choose All logs or Node logs at the top, set the time range and count, then query; live mode and download are supported](/assets/screenshots/boss/cluster-logs-01.png)
+![Log management page: choose All logs or Node logs at the top, set the time range and count, then query; live mode and download are supported](/assets/screenshots/boss/cluster-logs-01.webp)
 
 The page works as "scope first, results second": pick a tab, set the time range and count, click **Query**; turn on **live logs** if you want to watch it scroll. The screenshot shows "No logs found", meaning nothing matched in that window — switch to **All logs** or widen the range.
 

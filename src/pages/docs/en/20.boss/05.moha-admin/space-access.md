@@ -11,7 +11,7 @@ tags:
 
 **Space Access** configures how Moha Spaces are reached per cluster and whether TLS is enabled. It decides whether a running space is accessed directly by domain/IP or through the apiserver proxy, and whether HTTPS is used.
 
-![Space Access list: per cluster shows cluster name, access mode, Ingress gateway, domain/IP, TLS enabled, TLS certificate and TLS private key](/assets/screenshots/boss/moha-space-access-01.png)
+![Space Access list: per cluster shows cluster name, access mode, Ingress gateway, domain/IP, TLS enabled, TLS certificate and TLS private key](/assets/screenshots/boss/moha-space-access-01.webp)
 
 ## How to open it
 

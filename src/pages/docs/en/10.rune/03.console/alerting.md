@@ -49,7 +49,7 @@ There is a bell icon in the top-right corner of the page:
 
 When there is nothing to show, the drawer says "No alert notifications" or "No unread alerts".
 
-![Alert inbox drawer: unread count, All / Unread only switch, one message with severity and details](/assets/screenshots/rune/alerting-01.png)
+![Alert inbox drawer: unread count, All / Unread only switch, one message with severity and details](/assets/screenshots/rune/alerting-01.webp)
 
 :::warning Deleting a message does not fix the problem
 The inbox is only a copy of the notification. Deleting affects your inbox alone; if the rule is still there and the metric still exceeds the threshold, the next alert will arrive anyway.
