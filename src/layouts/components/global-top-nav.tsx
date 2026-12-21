@@ -21,11 +21,11 @@ export type TopNavLink = {
 /** 站点一级栏目。桌面端渲染成顶栏胶囊，移动端复用成抽屉里的切换器（同一个真源）。 */
 export const TOP_NAV_LINKS: TopNavLink[] = [
   { key: 'home', path: '/', label: { cn: '首页', en: 'Home' } },
-  { key: 'moha', path: '/moha', label: { cn: '魔哈仓库', en: 'Moha' } },
-  { key: 'rune', path: '/rune', label: { cn: 'Rune 智算平台', en: 'Rune AI Platform' } },
-  { key: 'airouter', path: '/airouter', label: { cn: '聚合网关', en: 'AIrouter' } },
-  { key: 'billing', path: '/billing', label: { cn: '结算中心', en: 'Billing' } },
-  { key: 'boss', path: '/boss', label: { cn: 'Boss 运营平台', en: 'Boss Operations Platform' } },
+  { key: 'rune', path: '/rune', label: { cn: '智算平台（Rune AI）', en: 'Rune AI' } },
+  { key: 'airouter', path: '/airouter', label: { cn: '聚合网关（AIRouter）', en: 'AIRouter' } },
+  { key: 'moha', path: '/moha', label: { cn: '魔哈社区（Moha）', en: 'Moha' } },
+  { key: 'billing', path: '/billing', label: { cn: '费用中心（Billing）', en: 'Billing' } },
+  { key: 'boss', path: '/boss', label: { cn: '运营平台（BOSS）', en: 'BOSS' } },
   { key: 'ecosystem', path: '/ecosystem', label: { cn: '生态文档', en: 'Ecosystem' } },
 ];
 
@@ -52,10 +52,11 @@ export function GlobalTopNav() {
   const pillStyles = (active: boolean) => ({
     opacity: active ? 1 : 0.78,
     fontWeight: active ? 700 : 600,
-    fontSize: '1rem',
+    fontSize: { lg: '0.9rem', xl: '1rem' },
+    whiteSpace: 'nowrap',
     textTransform: 'none',
     borderRadius: 999,
-    px: 2.5,
+    px: { lg: 1, xl: 2.5 },
     py: 0.75,
     bgcolor: active ? 'color-mix(in srgb, currentColor 12%, transparent)' : 'transparent',
     '&:hover': {
@@ -94,7 +95,7 @@ export function GlobalTopNav() {
 
       <Stack
         direction="row"
-        spacing={1}
+        spacing={{ lg: 0.25, xl: 1 }}
         alignItems="center"
         sx={{
           display: { xs: 'none', lg: 'flex' },

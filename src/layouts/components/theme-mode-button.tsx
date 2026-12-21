@@ -34,18 +34,19 @@ function SunIcon() {
 export function ThemeModeButton({ sx, ...other }: IconButtonProps) {
   const settings = useSettingsContext();
   const { t, i18n } = useTranslation('theme');
-  const { colorScheme, setMode } = useColorScheme();
+  const { colorScheme } = useColorScheme();
 
   const locale = i18n.language.startsWith('en') ? 'en' : 'cn';
   const isDark = colorScheme === 'dark';
   const nextMode = isDark ? 'light' : 'dark';
-  const tooltip = locale === 'en'
-    ? isDark
-      ? 'Switch to light mode'
-      : 'Switch to dark mode'
-    : isDark
-      ? '切换到浅色模式'
-      : '切换到暗黑模式';
+  const tooltip =
+    locale === 'en'
+      ? isDark
+        ? 'Switch to light mode'
+        : 'Switch to dark mode'
+      : isDark
+        ? '切换到浅色模式'
+        : '切换到暗黑模式';
 
   // 按钮上写的是**当前**模式（明亮/暗黑），不是「点一下会变成什么」——
   // 和右边语言按钮的「中文 ZH」一样属于状态展示；动作交给 tooltip 说明。
@@ -60,7 +61,6 @@ export function ThemeModeButton({ sx, ...other }: IconButtonProps) {
         transition={transitionTap()}
         aria-label={tooltip}
         onClick={() => {
-          setMode(nextMode);
           settings.setState({ mode: nextMode });
         }}
         sx={[

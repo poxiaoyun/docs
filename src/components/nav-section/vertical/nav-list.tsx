@@ -23,7 +23,18 @@ export function NavList({
   const pathname = usePathname();
   const navItemRef = useRef<HTMLButtonElement>(null);
 
-  const isActive = isActiveLink(pathname, data.path, data.deepMatch ?? !!data.children);
+  // 可折叠分组（带 children 的条目）自身往往只是一个落脚路径，组内其它页面
+  // 并不一定以它为前缀（如「模型服务」下挂着 /channels、/rate-plans 等）。
+  // 只要任意后代命中当前地址，就视为该分组展开/选中，否则直达某个子页面时
+  // 分组会保持收起，用户看不到自己所在的菜单项。
+  const isDescendantActive = (items?: NavListProps['data']['children']): boolean =>
+    !!items?.some((child) => {
+      const active = isActiveLink(pathname, child.path, child.deepMatch ?? !!child.children);
+      return active || isDescendantActive(child.children);
+    });
+  const isActive =
+    isActiveLink(pathname, data.path, data.deepMatch ?? !!data.children) ||
+    isDescendantActive(data.children);
 
   const { value: open, onTrue: onOpen, onFalse: onClose, onToggle } = useBoolean(isActive);
 
