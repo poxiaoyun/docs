@@ -1,6 +1,6 @@
 ---
 title: Authentication Policy
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: Decide who may sign up, which sign-in methods are offered, how strict passwords must be, whether authenticators are required, and whether login shows a CAPTCHA.
 tags:
   - boss
@@ -63,6 +63,14 @@ The **Allow provider signup** switch on a third-party provider only takes effect
 :::warning Do not turn everything off
 With password login, email code login and SMS code login all off, users have no local way in. Only provider sign-in remains, and if that provider breaks, administrators are locked out too. Always confirm one working path before saving.
 :::
+
+## Session lifetime
+
+**Session lifetime (hours)** controls how long a session stays valid before the user must sign in again:
+
+| Field | How to fill | Notes |
+| --- | --- | --- |
+| Session lifetime (hours) | Number | `0` uses the backend default; changing it does not end existing sessions, and new sign-ins pick up the new value |
 
 ## Password rules
 

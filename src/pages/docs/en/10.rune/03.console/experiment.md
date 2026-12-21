@@ -1,15 +1,15 @@
 ---
-title: 'Metrics'
-updated: '2026-10-21'
+title: 'Metrics Service'
+updated: '2026-12-21'
 description: 'Deploy an experiment tracking service in the console, get its access address, and record training metrics into it.'
 tags:
   - rune
   - console
 ---
 
-# Metrics
+# Metrics Service
 
-**Metrics** is the instance type in the Rune console dedicated to running **experiment tracking services**, most commonly tools like MLflow. While you train a model, you record each run's parameters, metrics, and model files into it, and afterwards you can compare the results of different runs on one web page.
+**Metrics Service** is the instance type in the Rune console dedicated to running **experiment tracking services**, most commonly tools like MLflow. While you train a model, you record each run's parameters, metrics, and model files into it, and afterwards you can compare the results of different runs on one web page.
 
 When you finish this page you can do three things: **deploy a metrics service**, **get its access address**, and **record metrics into it during training**.
 

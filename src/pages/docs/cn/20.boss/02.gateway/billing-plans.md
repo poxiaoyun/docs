@@ -1,13 +1,13 @@
 ---
-title: 套餐
-updated: '2026-10-21'
+title: 套餐管理
+updated: '2026-12-21'
 description: '维护可售的计划与套餐：设计档位、点数、周期与权益，并理解点数怎么折算成用量。'
 tags:
   - boss
   - gateway
 ---
 
-# 套餐
+# 套餐管理
 
 套餐是**提前买下的一包用量**：付一笔钱，换一段时间内的一批点数，调用时先扣点数。这一页维护「卖什么」——先建计划（一组套餐的容器），再在计划下面建一档档套餐。
 
@@ -148,5 +148,5 @@ tags:
 
 - [费率方案](/boss/gateway/rate-plans)：点数靠它折算，套餐引用的方案不能停用
 - [订阅管理](/boss/gateway/billing-subscriptions)：把套餐开给某个人
-- [计费账户](/boss/gateway/billing-accounts)：点数用完之后从哪个余额扣
+- [租户计费](/boss/gateway/billing-accounts)：点数用完之后从哪个余额扣
 - [计价异常](/boss/gateway/usage-events)：未定价用量在这里补价

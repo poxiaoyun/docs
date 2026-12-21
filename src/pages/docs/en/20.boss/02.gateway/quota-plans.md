@@ -133,7 +133,7 @@ So "the account still holds money but the call is blocked" is a normal outcome o
 
 ## Related
 
-- [Billing Accounts](/boss/gateway/billing-accounts): where money is actually charged, beyond the cap
+- [Tenant Billing](/boss/gateway/billing-accounts): where money is actually charged, beyond the cap
 - [Plans](/boss/gateway/billing-plans): credits and overage charging
 - [Rate Plans](/boss/gateway/rate-plans): prices, unrelated to caps
 - [Call Logs](/boss/gateway/audit): how much one subject actually used

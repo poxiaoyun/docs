@@ -1,10 +1,10 @@
 ---
-title: 'Logs'
-updated: '2026-10-21'
+title: 'Logging Service'
+updated: '2026-12-21'
 description: 'Read instance and workspace logs: filter by time and content, follow live, and recover when the stream drops.'
 ---
 
-# Logs
+# Logging Service
 
 Logs record every line an instance prints while it runs, which makes them the most direct place to investigate a problem. When an inference service errors out, a fine-tuning job will not start, or a dev environment refuses to come up, logs are the first thing to open.
 

@@ -1,18 +1,18 @@
 ---
-title: 'Home'
-updated: '2026-10-21'
-description: 'What to look at first after signing in: use Home to judge whether the current workspace has compute, storage, or instance problems.'
+title: 'Workspace Overview'
+updated: '2026-12-21'
+description: 'What to look at first in the console: use Workspace Overview to judge whether the current workspace has compute, storage, or instance problems.'
 tags:
   - rune
   - console
   - dashboard
 ---
 
-# Home
+# Workspace Overview
 
-Home is the page that opens by default after you sign in to the Rune console. It gives you the whole picture within the **current region + current workspace** at a glance: how many instances there are, how much quota is left, how much storage is used, and whether anything needs attention. You do not have to walk through every menu — this page alone tells you whether there is anything to deal with today.
+Workspace Overview is the first page under the **Home** group in the Rune console. It gives you the whole picture within the **current region + current workspace** at a glance: how many instances there are, how much quota is left, how much storage is used, and whether anything needs attention. You do not have to walk through every menu — this page alone tells you whether there is anything to deal with today.
 
-:::tip Treat Home as your car's dashboard
+:::tip Treat Workspace Overview as your car's dashboard
 It does not drive the car; it tells you the fuel level (quota), the water temperature (resource utilization), and the warning lights (things to look at). When you see an anomaly, click through to handle it.
 :::
 
@@ -20,11 +20,11 @@ It does not drive the car; it tells you the fuel level (quota), the water temper
 
 - You are signed in and a tenant is selected.
 - **Region** and **Workspace** are selected in the top-left. When no workspace is selected, the page shows a single line: Select a region and workspace to view overview data.
-- There is no permission restriction; every member can view Home.
+- There is no permission restriction; every member can view Workspace Overview.
 
 ## What the blocks are, top to bottom
 
-When Home opens, use the screenshot below to get your bearings:
+When Workspace Overview opens, use the screenshot below to get your bearings:
 
 ![Home: the attention banner and six overview cards sit on top, resource quota and average utilization in the middle, data storage and volume usage below](/assets/screenshots/rune/dashboard-01.png)
 

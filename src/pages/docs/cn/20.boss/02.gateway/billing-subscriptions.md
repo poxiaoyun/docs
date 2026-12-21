@@ -21,7 +21,7 @@ tags:
 
 - 权限：需要平台管理员账号（能进入 Boss 管理控制台）。
 - 需要先有可用的 [套餐](/boss/gateway/billing-plans)；没有套餐就开不了订阅。
-- 要开通的人必须已有 [计费账户](/boss/gateway/billing-accounts)（注册、建密钥或打开过费用页后会自动生成）。
+- 要开通的人必须已有 [租户计费](/boss/gateway/billing-accounts)（注册、建密钥或打开过费用页后会自动生成）。
 
 ## 认识概念
 
@@ -127,6 +127,6 @@ tags:
 ## 相关
 
 - [套餐](/boss/gateway/billing-plans)：订阅的是这里的某一档
-- [计费账户](/boss/gateway/billing-accounts)：订阅的余额与流水
+- [租户计费](/boss/gateway/billing-accounts)：订阅的余额与流水
 - [费率方案](/boss/gateway/rate-plans)：套餐点数据此折算
 - [调用日志](/boss/gateway/audit)：每次调用扣了多少点数

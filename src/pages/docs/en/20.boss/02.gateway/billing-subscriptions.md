@@ -127,6 +127,6 @@ It does not wait for the cycle to end and does not refund unused credits. After 
 ## Related
 
 - [Plans](/boss/gateway/billing-plans): the tier a subscription is for
-- [Billing Accounts](/boss/gateway/billing-accounts): balance and ledger behind a subscription
+- [Tenant Billing](/boss/gateway/billing-accounts): balance and ledger behind a subscription
 - [Rate Plans](/boss/gateway/rate-plans): plan credits are converted with it
 - [Call Logs](/boss/gateway/audit): how many credits each call deducted

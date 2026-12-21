@@ -1,6 +1,6 @@
 ---
 title: Model Gateway
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: How a model call flows through the Model Gateway, how the money is priced and charged, and what each menu controls.
 tags:
   - boss
@@ -44,16 +44,18 @@ Every provider behind the gateway is represented on the platform as a **channel*
 
 ## The five menu groups
 
-After you click **Model Gateway** in the top navigation bar of the BOSS console, the sidebar menu is split into five groups with 16 pages in total.
+After you click **Model Gateway** in the top navigation bar of the BOSS console, the sidebar groups pages under **Model Gateway** (Performance / Operations / Channel dashboards), **Model Services**, **User Management**, **Security Services** and **Platform Settings**.
 
 | Group | Page | What this page solves for you | Details |
 | --- | --- | --- | --- |
-| Model Gateway | Dashboard | Request volume, success rate, token usage and gateway health | [Dashboard](/boss/gateway/operations) |
+| Model Gateway | Performance Dashboard | Gateway performance: RPM / TPM, success rate, TTFT, error breakdown, middleware and runtime resources | [Performance Dashboard](/boss/gateway/operations) |
+| Model Gateway | Operations Dashboard | Usage and income by tenant / user / model / API key / app / tool | [Operations Dashboard](/boss/gateway/operations-dashboard) |
+| Model Gateway | Channel Dashboard | Channel connectivity, traffic shares, latency and fallback flows | [Channel Dashboard](/boss/gateway/channel-dashboard) |
 | Model Services | Channel Management | Connect model providers and decide where requests go out | [Channel Management](/boss/gateway/channels) |
 | Model Services | Model Configuration | Maintain a model's name, type, vendor and context as metadata | [Model Configuration](/boss/gateway/model-metadata) |
 | Model Services | Rate Plans | Price your models; the only price source on the platform | [Rate Plans](/boss/gateway/rate-plans) |
-| Model Services | Billing Accounts | See each person's balance and add credit, adjust or refund | [Billing Accounts](/boss/gateway/billing-accounts) |
-| Model Services | Plan Packages | Maintain the programs and plan tiers you sell | [Plan Packages](/boss/gateway/billing-plans) |
+| Model Services | Tenant Billing | Per-tenant members, available balance, rate plan and overage policy | [Tenant Billing](/boss/gateway/billing-accounts) |
+| Model Services | Plan Management | Maintain the programs and plan tiers you sell | [Plan Management](/boss/gateway/billing-plans) |
 | Model Services | Subscription Management | Grant a plan to a person, cancel it, toggle auto-renew | [Subscription Management](/boss/gateway/billing-subscriptions) |
 | Model Services | Pricing Exceptions | Handle calls that could not be priced, and reprice them | [Pricing Exceptions](/boss/gateway/usage-events) |
 | Model Services | Quota Plans | Set hard usage caps for a user or an API key | [Quota Plans](/boss/gateway/quota-plans) |
@@ -66,7 +68,7 @@ After you click **Model Gateway** in the top navigation bar of the BOSS console,
 | Platform Settings | Currency Configuration | Whether amounts display in CNY or USD | [Currency Configuration](/boss/gateway/currency-settings) |
 
 :::info Menu label and page title sometimes differ
-The sidebar says **Plan Packages** but the page title reads "Plans"; the sidebar says **Subscription Management** but the page title reads "Subscriptions". Both refer to the same page, so a different title does not mean you opened the wrong one.
+Menu labels now match page titles: **Tenant Billing** lists tenants by billing organization, and **Plan Management** maintains plans and packages. Account top-ups and refunds live in the Billing Center / tenant account pages.
 :::
 
 ## The billing chain in one picture
@@ -87,8 +89,8 @@ flowchart LR
 | Step | Page | What it is responsible for |
 | --- | --- | --- |
 | Pricing | [Rate Plans](/boss/gateway/rate-plans) | Declares the input, output, cache and per-request prices of each model, or of a model on one channel |
-| Wallet | [Billing Accounts](/boss/gateway/billing-accounts) | Each person's default account: balance, frozen amount, credit limit, account rate |
-| Package | [Plan Packages](/boss/gateway/billing-plans) | Bundles "how many credits, what price, how long" into a sellable plan |
+| Wallet | [Tenant Billing](/boss/gateway/billing-accounts) | Each tenant's rate plan and overage policy; account funds and top-ups live in the Billing Center |
+| Package | [Plan Management](/boss/gateway/billing-plans) | Bundles "how many credits, what price, how long" into a sellable plan |
 | Activation | [Subscription Management](/boss/gateway/billing-subscriptions) | Grants a plan to one person; its credits are then deducted first |
 | Metering | [Call Logs](/boss/gateway/audit) | Cost per call, which price layer was used, and credits deducted by a plan |
 | Fallback | [Pricing Exceptions](/boss/gateway/usage-events) | Calls that matched no price, or failed to price; reprice them one by one here |
@@ -106,7 +108,7 @@ A price of `0` means **free**. A model with no price at all is **not priced**, a
   2. In **Channel Management**, create a channel and **enable** it (models without a price are rejected);
   3. In **Model Configuration**, fill in the model's display metadata (optional, does not affect pricing);
   4. In **API Keys**, hand a key to the caller;
-  5. Use the **Dashboard** and **Call Logs** to check the result, and go to **Pricing Exceptions** to reprice anything that could not be priced.
+  5. Use the **Performance / Operations dashboards** and **Call Logs** to check the result, and go to **Pricing Exceptions** to reprice anything that could not be priced.
 
 ## Core concepts
 
@@ -115,7 +117,7 @@ A price of `0` means **free**. A model with no price at all is **not priced**, a
 | Channel | One model provider the gateway is connected to; requests leave through it |
 | Model configuration | A model's "business card": its name, type and context length. It neither prices the model nor decides the route |
 | Rate plan | The price list. The platform has one default plan, and models without their own price are billed by it |
-| Billing account | Each person's default wallet, where the balance lives |
+| Tenant billing | Each tenant's rate plan and overage policy; the Billing Center owns account funds |
 | Plan | A pack of credits bought in advance; 1 credit = CNY 0.01 |
 | Subscription | The plan currently active for one person, which decides how credits are deducted during that period |
 | Pricing exception | A call that produced no cost (missing price or failure) and needs a manual reprice |

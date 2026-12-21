@@ -1,6 +1,6 @@
 ---
 title: Resource Pool
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: Divide a cluster's machines into resource pools shared by different teams — create a pool, read its capacity, move node membership and delete it.
 tags:
   - boss
@@ -49,7 +49,7 @@ Status labels at the top of the right column help you judge whether the pool is 
 | Sync | Whether node membership has synchronised successfully |
 | Node health | Whether the machines in the pool are Ready and under no pressure |
 
-The **capacity snapshot** gives the node count, allocatable CPU, allocatable memory and physical device supply; the **node and accelerator tree** below expands as Node → device so you can check membership machine by machine.
+**Capacity overview** shows node count and allocatable resources; **Details** opens **Node waterline details** with allocated vs. allocatable CPU cores, memory GiB and accelerator cards, plus vGPU compute % and vGPU memory for vGPU pools. Allocated means committed requests, not live usage; accelerator cards count whole-card requests only and exclude vGPU shares. The **node and accelerator tree** below expands as Node → device for membership and monitoring.
 
 ![Resource pool management: the Default pool pinned on top, pools listed on the left, capacity snapshot and node / accelerator tree on the right](/assets/screenshots/boss/cluster-pools-01.png)
 
@@ -65,8 +65,14 @@ The header reads "partition cluster nodes and inspect capacity, health and curre
    | Display name | For example `Inference pool` | The name shown in the UI |
    | Unique ID | For example `pool-inference` | Unique identifier in the system, cannot be changed after creation |
    | Description | For example "Dedicated to inference" | Optional, one sentence about the purpose |
+| Pool type | **Whole-card pool** or **vGPU pool** | Whole-card keeps node accelerator mode; a vGPU pool declares shared mode for joined nodes |
+| Accelerator type | NVIDIA / Huawei Ascend / Iluvatar / Hygon DCU / Alibaba PPU | Required for vGPU pools; vendors without shared-mode values are disabled |
 
 3. Click **OK** to save.
+
+:::info Pool type and accelerator type are immutable
+To change type, create a new pool and migrate nodes one by one.
+:::
 
 :::info No machine selection at creation
 The create form has **no** node selection step. A new pool starts empty, and machine membership is adjusted one by one under **Node Membership**.

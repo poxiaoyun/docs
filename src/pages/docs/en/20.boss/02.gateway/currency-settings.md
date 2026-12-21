@@ -61,7 +61,7 @@ Three kinds of place display amounts:
 | --- | --- |
 | Price items in [Rate Plans](/boss/gateway/rate-plans) | Unit prices display in the chosen currency |
 | Cost and Standard columns in [Call Logs](/boss/gateway/audit) | Per-call cost and unit price display in the chosen currency; USD amounts may be labelled as a reference price |
-| Model ranking on the [Dashboard](/boss/gateway/operations) | The cost column displays in the chosen currency |
+| Model ranking on the [Performance Dashboard](/boss/gateway/operations) | The cost column displays in the chosen currency |
 
 Prices themselves are always stored in CNY, so enter them in CNY and never convert by hand.
 
@@ -94,4 +94,4 @@ After saving, open a price item in [Rate Plans](/boss/gateway/rate-plans) or a r
 
 - [Rate Plans](/boss/gateway/rate-plans): prices are entered there and displayed per this setting
 - [Call Logs](/boss/gateway/audit): costs display per this setting
-- [Dashboard](/boss/gateway/operations): the cost ranking follows this setting
+- [Performance Dashboard](/boss/gateway/operations): the cost ranking follows this setting

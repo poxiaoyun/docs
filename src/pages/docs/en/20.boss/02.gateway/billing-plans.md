@@ -1,6 +1,6 @@
 ---
-title: Plans
-updated: '2026-10-21'
+title: Plan Management
+updated: '2026-12-21'
 description: 'Maintain the programs and plan tiers you sell: design tiers, credits, cycles and benefits, and understand how credits convert into usage.'
 tags:
   - boss
@@ -148,5 +148,5 @@ A deleted program or plan cannot be restored. Subscriptions block the deletion o
 
 - [Rate Plans](/boss/gateway/rate-plans): credits are converted with it, and a plan in use cannot be disabled
 - [Subscription Management](/boss/gateway/billing-subscriptions): grant a plan to a person
-- [Billing Accounts](/boss/gateway/billing-accounts): which balance is charged once credits run out
+- [Tenant Billing](/boss/gateway/billing-accounts): which balance is charged once credits run out
 - [Pricing Exceptions](/boss/gateway/usage-events): reprice usage that could not be priced

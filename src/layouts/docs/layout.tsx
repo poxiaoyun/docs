@@ -54,7 +54,10 @@ export function DocsLayout({ children, slotProps, ...other }: DashboardLayoutPro
           sx: {
             // 断点必须跟顶栏自己的高度切换断点一致（HeaderContainer 用的是 layoutQuery = lg），
             // 写成 md 会在 900~1200px 之间多留 8px 空白。
-            pt: { xs: 'var(--layout-header-mobile-height)', lg: 'var(--layout-header-desktop-height)' },
+            pt: {
+              xs: 'var(--layout-header-mobile-height)',
+              lg: 'var(--layout-header-desktop-height)',
+            },
             ...slotProps?.main?.sx,
           },
         },
@@ -84,9 +87,7 @@ function mapDocsNavData(
   });
 
   const filteredSections = product
-    ? sections.filter((section) =>
-        section.items.some((item) => item.product === product)
-      )
+    ? sections.filter((section) => section.items.some((item) => item.product === product))
     : sections;
 
   return filteredSections.map((section) => ({
@@ -102,6 +103,7 @@ function getProductFromPath(pathname: string): DocsSidebarItem['product'] | unde
   if (segments[0] === 'moha') return 'moha';
   if (segments[0] === 'rune') return 'rune';
   if (segments[0] === 'airouter') return 'airouter';
+  if (segments[0] === 'billing') return 'billing';
   if (segments[0] === 'boss') return 'boss';
   if (segments[0] === 'ecosystem') return 'ecosystem';
 

@@ -1,6 +1,6 @@
 ---
 title: Scheduler Management
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: Adjust a cluster's job scheduling policy visually — load a recommended configuration, arrange stages and plugins, preview, then save.
 tags:
   - boss
@@ -67,6 +67,21 @@ On narrow screens the page warns that it is not suitable for phone use — pleas
 - A **Saved successfully** message appears after **Save**.
 - Check **Scheduling** to see whether queues and job stages changed as expected.
 - If the policy does not take effect after saving, click **Refresh** first to see whether another change overwrote it.
+
+## Defragmentation (Descheduler)
+
+Besides the **Default scheduler**, Scheduler Management also includes a **Defragmentation** scheduler (requires the descheduler system app to be deployed):
+
+| Setting | Meaning |
+| --- | --- |
+| Defragmentation switch | Turning it off stops new defragmentation runs while keeping configuration |
+| Trigger mode | **Cron schedule** or **Fixed interval** (e.g. `10m`, `30m`, `1h`) |
+| Target nodes | Pick accelerator node labels or type a label selector such as `nvidia.com/gpu.present=true`; empty means all nodes |
+| Resource and threshold (%) | Set thresholds per resource; only Pods requesting that accelerator resource are evicted |
+| Protect PVC Pods | When on, Pods mounting persistent volumes are not evicted |
+| Excluded namespaces | Comma-separated namespaces whose Pods are not evicted |
+
+The page offers **Preview** and **Save**. Without descheduler it asks you to deploy it; versions below 0.36 lack the HighNodeUtilization strategy.
 
 ## Common questions
 

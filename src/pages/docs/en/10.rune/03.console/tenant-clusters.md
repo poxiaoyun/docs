@@ -1,16 +1,16 @@
 ---
-title: 'Tenant Clusters'
-updated: '2026-10-21'
-description: 'Enter a cluster from the tenant area, handle cluster activation requests, and find the quota, flavor and workspace tabs.'
+title: 'Compute Clusters'
+updated: '2026-12-21'
+description: 'Enter Compute Clusters from the tenant area, handle activation and resource requests, and find the quota, flavor and workspace tabs.'
 tags:
   - rune
   - console
   - tenant
 ---
 
-# Tenant Clusters
+# Compute Clusters
 
-"Tenant Clusters" is the list of clusters your tenant can use, and the only entry point to **quota, flavor, and workspace**.
+"Compute Clusters" is the list of clusters your tenant can use, and the only entry point to **quota, flavor, and workspace**.
 Many people hunt through the console sidebar for these three and never find them — they are not there, they live in the tenant area.
 After reading this page you will be able to enter a cluster correctly, read the activation state, and know what the four tabs manage.
 
@@ -19,7 +19,7 @@ A **tenant** is your company's account space, a **cluster** is a data center the
 The order is: enable the cluster, allocate quota, create workspaces, and only then create instances.
 :::
 
-![Tenant Clusters page: Overview / Members / Tenant Clusters / Workbench under Tenant Management on the left, one cluster per table row (type + name) on the right](/assets/screenshots/rune/tenant-clusters-01.png)
+![Compute Clusters page: Overview / Members / Compute Clusters in tenant settings, one cluster per table row with resource counts](/assets/screenshots/rune/tenant-clusters-01.png)
 
 ## Core concepts
 
@@ -35,21 +35,31 @@ The order is: enable the cluster, allocate quota, create workspaces, and only th
 
 1. Click the avatar in the top-right to open the account drawer.
 2. Click **Tenant <your tenant name>** in the menu — this is the entry into the tenant.
-3. Once inside, click **Tenant Clusters** in the left navigation.
+3. Once inside, open the **Compute Resources** group and click **Compute Clusters**.
 4. To switch to another tenant, use **Switch tenant** at the bottom of the drawer.
 
 ![Account drawer: the tenant menu entry and the Switch tenant button at the bottom](/assets/screenshots/rune/tenant-drawer-01.png)
 
 :::info Overview and members are not on this page
 Inside the tenant area the left navigation also offers **Overview** and **Members** (administrators only). Those belong to account management; see [Tenant Management](/account/iam/tenant).
-This page only covers **Tenant Clusters** on the Rune side.
+This page only covers **Compute Clusters** on the Rune side.
 :::
 
-## The tenant cluster list
+## The compute cluster list
 
-The list is simple: a single **Name** column holding the cluster name. Click the name to open that cluster's detail page.
+Each row is an activated (or pending) cluster with **Name / Quota types / Flavors / Workspaces / Resource request** columns: the first three show counts and open a preview of quotas, flavors or workspaces; click the name to open the cluster detail.
 
 If the list is empty, this tenant has no usable or pending cluster yet, and an activation request is needed first.
+
+## Request resources (raise quota limits)
+
+Tenant administrators can click **Request resources** at the top right of the list:
+
+1. Choose the cluster to request resources in.
+2. Fill in new upper limits. Unchanged resources are submitted at their current limits; a limit cannot be lower than current usage; if another resource pool's limit is below its usage, the dialog asks you to raise it first.
+3. Confirm the manifest and click **Submit**.
+
+Only one pending request is allowed per cluster; a second attempt is rejected. The **Resource request** column shows **Pending / Approved / Rejected**; open it to inspect the manifest. Platform administrators approve or reject it in the BOSS cluster page **Resource approvals**.
 
 ## Cluster activation
 
@@ -111,7 +121,7 @@ Workspace membership follows tenant membership. To give a colleague access, go t
 
 | Symptom | Likely cause | What to do |
 | --- | --- | --- |
-| No "Quota / Flavor / Workspace" entry in the left sidebar | They are tabs on a cluster, not top-level menus | Avatar → tenant → **Tenant Clusters** → click the cluster |
+| No "Quota / Flavor / Workspace" entry in the left sidebar | They are tabs on a cluster, not top-level menus | Avatar → tenant → **Compute Clusters** → click the cluster |
 | Only "Overview" appears inside a cluster | You are not an Administrator or Developer | Ask the tenant administrator |
 | The whole content area says the cluster is not enabled | The tenant has not enabled this cluster | An administrator fills in the reason and applies |
 | Creating a workspace reports no resource quota | The tenant has no quota in this cluster yet | Ask the platform administrator to allocate tenant quota first |
@@ -120,7 +130,8 @@ Workspace membership follows tenant membership. To give a colleague access, go t
 ## Related
 
 - [Quota](/rune/console/quota)
-- [Flavor](/rune/console/flavor)
+- [Resource Flavors](/rune/console/flavor)
+- [Resource approvals (BOSS)](/boss/rune-admin/resource-approvals)
 - [Workspace](/rune/console/workspace)
 - [Prerequisites](/rune/guide/prerequisites)
 - [Tenant Management](/account/iam/tenant)

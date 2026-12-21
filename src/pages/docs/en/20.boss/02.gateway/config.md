@@ -1,6 +1,6 @@
 ---
 title: 'Gateway Configuration'
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: 'Set the gateway''s global switches, billing switches, IP whitelist, caching and channel fallback, and know when each change takes effect.'
 tags:
   - boss
@@ -40,10 +40,12 @@ The page is one long form. The **Enable Content Moderation** switch belongs with
 
 ## Routing Configuration
 
-Decides who wins when several channels are available.
+Decides who wins and how traffic splits when several channels are available.
 
 | Field | How to fill it | Notes |
 | --- | --- | --- |
+| Channel routing policy | Follow startup config / Priority / Round-robin / Weighted load balancing | How traffic splits across channels serving one model; **takes effect immediately after saving**. In weighted mode the priority value becomes the weight (≤ 0 counts as 1) |
+| Session affinity | On / Off | When on (round-robin and weighted modes), long-context sessions prefer the same healthy channel to avoid cross-channel cache misses; no effect in priority mode |
 | Preferred Providers | Type a provider identifier and press Enter; several allowed | When several providers can serve a model, prefer these |
 | Blocked Providers | Type a provider identifier and press Enter; several allowed | Providers here are disabled globally, even if their channels are enabled |
 
@@ -77,7 +79,7 @@ Only switch them off for debugging or an emergency, and restore them as soon as 
 :::
 
 :::info Why "Allow Overdraft" is greyed out
-It is fixed off. The page explains that global overdraft stays off and that whether someone may keep calling is decided by the **balance pre-check and the account credit limit**. To relax the limit for one person, set a credit limit in [Billing Accounts](/boss/gateway/billing-accounts).
+It is fixed off. The page explains that global overdraft stays off and that whether someone may keep calling is decided by the **balance pre-check and the account credit limit**. To relax the limit for one person, set a credit limit in [Tenant Billing](/boss/gateway/billing-accounts).
 :::
 
 :::info Catalog price fallback is a stopgap
@@ -190,5 +192,5 @@ The rebuild hits the database all at once and can cause a short spike. Do it off
 - [Channel Management](/boss/gateway/channels): the targets of routing and fallback
 - [Sensitive Word Management](/boss/gateway/moderation-lexicon): the word list behind moderation
 - [Policy Management](/boss/gateway/moderation-policies): the handling rules behind moderation
-- [Billing Accounts](/boss/gateway/billing-accounts): settlement and credit limits
+- [Tenant Billing](/boss/gateway/billing-accounts): settlement and credit limits
 - [Currency Configuration](/boss/gateway/currency-settings): the display currency of amounts

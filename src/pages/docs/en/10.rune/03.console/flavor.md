@@ -1,13 +1,13 @@
 ---
-title: 'Flavor'
-updated: '2026-10-21'
+title: 'Resource Flavors'
+updated: '2026-12-21'
 description: 'Understand the flavor list: it decides how big a machine you can pick when creating an instance, and how to filter by type and resource.'
 tags:
   - rune
   - console
 ---
 
-# Flavor
+# Resource Flavors
 
 A flavor answers "**how big a machine can I request**". One flavor is a packaged combination of resources — how many CPU cores, how much memory, whether there is an accelerator — and you simply pick one from a dropdown when creating an instance; the platform allocates that combination.
 
@@ -27,7 +27,7 @@ Both must be satisfied before an instance can be created.
 ## Where to see flavors
 
 1. Click the avatar in the top-right and click **Tenant <your tenant name>**.
-2. Click **Tenant Clusters** on the left to open the cluster list.
+2. Click **Compute Clusters** on the left to open the cluster list.
 3. Click the **cluster name** you want to inspect.
 4. Click the **Flavor** tab at the top of the page.
 
@@ -67,6 +67,6 @@ Even if a flavor appears in the list, that does not guarantee you can deploy it 
 
 ## Related
 
-- [Tenant Clusters](/rune/console/tenant-clusters)
+- [Compute Clusters](/rune/console/tenant-clusters)
 - [Quota](/rune/console/quota)
 - [Create Workloads](/rune/guide/workloads)

@@ -1,5 +1,5 @@
 ---
-title: 魔哈Hub设置
+title: 魔哈社区设置
 updated: '2026-10-21'
 description: '帮你改魔哈Hub 的显示信息，以及空间的访问方式、域名 / IP 与 TLS 证书。'
 tags:

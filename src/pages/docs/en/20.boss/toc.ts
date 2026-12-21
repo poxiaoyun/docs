@@ -2,36 +2,15 @@ import type { DocsSidebarSection } from '../../toc';
 
 // ----------------------------------------------------------------------
 // Categories mirror the real Boss console sidebar
-// (XiaoShi-Rune-Console/src/routes/navs/boss.tsx + locales/langs/*/navbar.json).
-//
-// Conventions (kept in sync with 10.rune/toc.ts):
-//   1. subheader = the product's own group name, taken from the UI source strings; it never
-//      repeats an item title in the same section — before this change the sections
-//      "Model Gateway / Moha Repository Management / Rune Admin" each held a single item
-//      with the very same title, so the sidebar showed the same word twice;
-//   2. each board's landing page comes first, labelled "<Board> Overview" so it differs
-//      from the section label;
-//   3. `children` is only used when the group node's path is a path prefix of its children —
-//      the sidebar decides "active" and auto-expands by path prefix, so a non-prefix parent
-//      collapses on refresh and hides the current page. Only "Account Center" qualifies here;
-//   4. Cluster Status / Resource Management / Operations Management are the three sub-menus of
-//      the cluster detail page (getClusterNavData). Their pages sit in the same directory and
-//      none of their paths is a prefix of another, so the grouping is carried by subheaders
-//      with a "Rune Admin ·" prefix marking the parent;
-//   5. landing pages whose path prefixes sibling items must set deepMatch: false
-//      (/boss, /boss/gateway, /boss/moha-admin, /boss/rune-admin, /boss/settings),
-//      otherwise they stay highlighted everywhere;
-//   6. every section needs at least one top-level item with `product`, otherwise the layout's
-//      filteredSections silently drops the whole section;
-//   7. every top-level item carries an `icon` — depth=1 rows are laid out with an icon gutter,
-//      so a missing icon shifts that title 34px left and makes one list look ragged. Names come
-//      from the 27 two-tone glyphs in public/assets/icons/navbar; an icon is not repeated inside
-//      one subheader section (they are compared on a single screen) but may be reused across them.
+// (packages/shared/src/routes/navs/boss/boss.tsx + locales/langs/*/navbar.json).
+// Same conventions as 10.rune/toc.ts: subheader is the product group label,
+// landing pages come first and differ from the group label, path prefixes use
+// children, each section has at least one product-bearing item, and every
+// top-level item carries an icon.
 // ----------------------------------------------------------------------
 
 export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
   {
-    // Real group: Overview (Overview / Home)
     subheader: 'BOSS Console',
     items: [
       {
@@ -49,7 +28,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Real group: Account Center (Users / Tenants)
     subheader: 'Account Center',
     items: [
       {
@@ -66,8 +44,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Real group: System Management (Authentication Policy / Third-party Authentication /
-    // Email Providers / SMS Providers); the product shows it only under /boss/iam paths
     subheader: 'System Management',
     items: [
       {
@@ -86,12 +62,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Real groups: Model Gateway (Dashboard), Model Services (Channel Management /
-    // Model Configuration), User Management (Token Management / Call Logs),
-    // Security Services (Content Moderation / Hit Records),
-    // Platform Settings (Gateway Configuration / Currency Configuration).
-    // All of their pages sit flat under /boss/gateway, so the grouping cannot be expressed with
-    // `children` (no path prefix) and the items are listed in product order instead.
     subheader: 'Model Gateway',
     items: [
       {
@@ -101,12 +71,18 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
         deepMatch: false,
         product: 'boss',
       },
-      { title: 'Dashboard', path: '/boss/gateway/operations', icon: 'ic-analytics' },
+      { title: 'Performance Dashboard', path: '/boss/gateway/operations', icon: 'ic-analytics' },
+      {
+        title: 'Operations Dashboard',
+        path: '/boss/gateway/operations-dashboard',
+        icon: 'ic-dashboard',
+      },
+      { title: 'Channel Dashboard', path: '/boss/gateway/channel-dashboard', icon: 'ic-subpaths' },
       { title: 'Channel Management', path: '/boss/gateway/channels', icon: 'ic-external' },
       { title: 'Model Configuration', path: '/boss/gateway/model-metadata', icon: 'ic-product' },
       { title: 'Rate Plans', path: '/boss/gateway/rate-plans', icon: 'ic-invoice' },
-      { title: 'Billing Accounts', path: '/boss/gateway/billing-accounts', icon: 'ic-banking' },
-      { title: 'Plan Catalog', path: '/boss/gateway/billing-plans', icon: 'ic-ecommerce' },
+      { title: 'Tenant Billing', path: '/boss/gateway/billing-accounts', icon: 'ic-banking' },
+      { title: 'Plan Management', path: '/boss/gateway/billing-plans', icon: 'ic-ecommerce' },
       { title: 'Subscriptions', path: '/boss/gateway/billing-subscriptions', icon: 'ic-calendar' },
       { title: 'Pricing Exceptions', path: '/boss/gateway/usage-events', icon: 'ic-kanban' },
       { title: 'Quota Plans', path: '/boss/gateway/quota-plans', icon: 'ic-params' },
@@ -116,15 +92,10 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
       { title: 'Moderation Policies', path: '/boss/gateway/moderation-policies', icon: 'ic-job' },
       { title: 'Hit Records', path: '/boss/gateway/sensitive-hits', icon: 'ic-order' },
       { title: 'Gateway Configuration', path: '/boss/gateway/config', icon: 'ic-menu-item' },
-      {
-        title: 'Currency Configuration',
-        path: '/boss/gateway/currency-settings',
-        icon: 'ic-dashboard',
-      },
+      { title: 'Currency Configuration', path: '/boss/gateway/currency-settings', icon: 'ic-tour' },
     ],
   },
   {
-    // Real group: Asset Management (Models / Datasets / Images / Spaces)
     subheader: 'Asset Management',
     items: [
       {
@@ -141,7 +112,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Real group: Data Sync (Mirror Site)
     subheader: 'Data Sync',
     items: [
       {
@@ -153,27 +123,26 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Real group: Security Audit (Audit Logs)
     subheader: 'Security Audit',
     items: [
       { title: 'Audit Logs', path: '/boss/moha-admin/audit', icon: 'ic-file', product: 'boss' },
     ],
   },
   {
-    // Real group: System Settings (Announcements / Banners)
     subheader: 'System Settings',
     items: [
       {
-        title: 'Announcements',
-        path: '/boss/moha-admin/announcements',
-        icon: 'ic-mail',
+        title: 'Image Push',
+        path: '/boss/moha-admin/image-push',
+        icon: 'ic-label',
         product: 'boss',
       },
+      { title: 'Space Access', path: '/boss/moha-admin/space-access', icon: 'ic-lock' },
+      { title: 'Announcements', path: '/boss/moha-admin/announcements', icon: 'ic-mail' },
       { title: 'Banners', path: '/boss/moha-admin/banners', icon: 'ic-blog' },
     ],
   },
   {
-    // Real group: AI Platform (Cluster Management / Tenant Clusters / Application)
     subheader: 'AI Platform',
     items: [
       {
@@ -184,16 +153,11 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
         product: 'boss',
       },
       { title: 'Cluster Management', path: '/boss/rune-admin/clusters', icon: 'ic-subpaths' },
-      {
-        title: 'Tenant Clusters',
-        path: '/boss/rune-admin/tenant-clusters',
-        icon: 'ic-dashboard',
-      },
-      { title: 'Application', path: '/boss/rune-admin/applications', icon: 'ic-label' },
+      { title: 'Tenant Clusters', path: '/boss/rune-admin/tenant-clusters', icon: 'ic-dashboard' },
+      { title: 'Applications', path: '/boss/rune-admin/applications', icon: 'ic-label' },
     ],
   },
   {
-    // Cluster detail sub-menu 1: Cluster Status (Cluster / Node / Accelerator dashboards)
     subheader: 'AI Platform · Cluster Status',
     items: [
       {
@@ -208,7 +172,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
         path: '/boss/rune-admin/accelerator-status',
         icon: 'ic-product',
       },
-      // No product menu entry; kept as a docs-only page for the cluster metrics YAML editor
       {
         title: 'Dynamic Dashboard',
         path: '/boss/rune-admin/dynamic-dashboard',
@@ -217,7 +180,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Cluster detail sub-menu 2: Resource Management (Resource Pool / Flavor / Tenant Resources)
     subheader: 'AI Platform · Resource Management',
     items: [
       {
@@ -226,17 +188,22 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
         icon: 'ic-folder',
         product: 'boss',
       },
-      { title: 'Flavor', path: '/boss/rune-admin/flavors', icon: 'ic-params' },
+      { title: 'Resource Flavors', path: '/boss/rune-admin/flavors', icon: 'ic-params' },
       { title: 'Tenant Resources', path: '/boss/rune-admin/tenants', icon: 'ic-invoice' },
+      {
+        title: 'Resource Approvals',
+        path: '/boss/rune-admin/resource-approvals',
+        icon: 'ic-order',
+      },
     ],
   },
   {
-    // Cluster detail sub-menu 3: Operations Management (Workloads / Storage Cluster /
-    // System Apps / Scheduling / Scheduler Management / Log Management / Alerts)
     subheader: 'AI Platform · Operations Management',
     items: [
       { title: 'Workloads', path: '/boss/rune-admin/resources', icon: 'ic-job', product: 'boss' },
-      { title: 'Storage Cluster', path: '/boss/rune-admin/storage-cluster', icon: 'ic-folder' },
+      { title: 'Access Management', path: '/boss/rune-admin/access', icon: 'ic-external' },
+      { title: 'Storage Management', path: '/boss/rune-admin/storage-cluster', icon: 'ic-folder' },
+      { title: 'Data Warmup', path: '/boss/rune-admin/warmup', icon: 'ic-ecommerce' },
       { title: 'System Apps', path: '/boss/rune-admin/systems', icon: 'ic-product' },
       { title: 'Scheduling', path: '/boss/rune-admin/scheduling', icon: 'ic-kanban' },
       { title: 'Scheduler Management', path: '/boss/rune-admin/schedulers', icon: 'ic-menu-item' },
@@ -245,9 +212,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     ],
   },
   {
-    // Real group: Platform (System Members / Platform Settings / AI Platform Settings /
-    // Moha Hub Settings / Gateway Settings / License) plus the two entries that only exist in
-    // the top bar (Alert Channels / Digital Twin)
     subheader: 'Platform',
     items: [
       {
@@ -264,8 +228,21 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
       { title: 'Gateway Settings', path: '/boss/settings/chatapp', icon: 'ic-blog' },
       { title: 'License', path: '/boss/settings/license', icon: 'ic-lock' },
       { title: 'Platform Audit', path: '/boss/settings/platform-audit', icon: 'ic-file' },
-      { title: 'Alert Channels', path: '/boss/settings/alert-channels', icon: 'ic-mail' },
       { title: 'Digital Twin', path: '/boss/digital-twin', icon: 'ic-subpaths' },
+    ],
+  },
+  {
+    subheader: 'Platform Alerts',
+    items: [
+      {
+        title: 'Platform Alerts Overview',
+        path: '/boss/settings/alerts',
+        icon: 'ic-analytics',
+        product: 'boss',
+      },
+      { title: 'Alert Rules', path: '/boss/settings/alert-rules', icon: 'ic-invoice' },
+      { title: 'Alert History', path: '/boss/settings/alert-history', icon: 'ic-order' },
+      { title: 'Alert Channels', path: '/boss/settings/alert-channels', icon: 'ic-mail' },
     ],
   },
 ];

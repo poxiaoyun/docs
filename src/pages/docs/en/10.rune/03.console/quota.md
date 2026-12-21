@@ -1,6 +1,6 @@
 ---
 title: 'Quota'
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: 'Read tenant and workspace quota: how guaranteed quota differs from the quota limit, and what each usage state means.'
 tags:
   - rune
@@ -38,14 +38,14 @@ If a higher layer does not give it to you, the lower layer cannot use it. So whe
 ## Before you start
 
 - Viewing quota requires the **Administrator** or **Developer** role; changing a **workspace quota** is restricted to a **tenant administrator**.
-- Open the tenant from the avatar menu first, then go to **Tenant Clusters**, as shown below.
+- Open the tenant from the avatar menu first, then go to **Compute Clusters**, as shown below.
 
 ## Where to open quota
 
-Quota is not in the console's three sidebar groups. The path is "avatar → tenant → Tenant Clusters → cluster → Quota tab":
+Quota is not in the console's five business sidebar groups. The path is "avatar → tenant → Compute Clusters → cluster → Quota tab":
 
 1. Click the avatar in the top-right and click **Tenant <your tenant name>**.
-2. Click **Tenant Clusters** on the left to open the cluster list.
+2. Click **Compute Clusters** on the left to open the cluster list.
 3. Click the **cluster name** you want to inspect.
 4. Click the **Quota** tab at the top of the page.
 
@@ -76,6 +76,10 @@ The filter bar has only two controls: a **Type** dropdown and a search box. Ther
 :::tip Progress bar colours
 The bar shows the occupied ratio: the closer to the limit, the more alarming the colour. Yellow is your cue to clean up or request more quota.
 :::
+
+## Asking the platform to adjust quotas
+
+A tenant administrator clicks **Request resources** at the top right of the **Compute Clusters** list, picks a cluster and fills in new limits (not below current usage), confirms the manifest and submits. A platform administrator approves or rejects it in BOSS **Resource approvals**. Only one pending request is allowed per cluster. See [Compute Clusters](/rune/console/tenant-clusters).
 
 ## Reading and adjusting workspace quota
 
@@ -125,6 +129,6 @@ Before deleting a quota, confirm no instance still depends on it; a deleted quot
 
 ## Related
 
-- [Tenant Clusters](/rune/console/tenant-clusters)
-- [Flavor](/rune/console/flavor)
+- [Compute Clusters](/rune/console/tenant-clusters)
+- [Resource Flavors](/rune/console/flavor)
 - [Workspace](/rune/console/workspace)

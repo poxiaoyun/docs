@@ -1,6 +1,6 @@
 ---
 title: Flavor
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: Define "how many cores / how much memory / how many cards" plans, and decide whether they are globally available or need per-tenant authorisation.
 tags:
   - boss
@@ -67,7 +67,11 @@ Filters stack, so "GPU + NVIDIA + A100" narrows down to that family of flavors.
    | Limit | The maximum this flavor grants, **required** | For example `2` for CPU, `4Gi` for memory, `1` for cards |
    | Node label | Restricts the flavor to machines carrying a label | Only on accelerator items; key and value must be filled together |
 
+The flavor name is generated from the resource configuration and pool and can still be edited. Configuring **shared memory** requires **memory** and shared memory cannot exceed memory capacity.
+
 4. Choose a **resource pool** (optional): once set, the flavor only lands on machines in that pool.
+
+**Node selector** entries narrow scheduling by node labels (key/value candidates come from cluster nodes) and override same-name conditions in the resource configuration.
 5. Decide **Globally available** under **Usage scope**:
 
    | Switch | Effect |
