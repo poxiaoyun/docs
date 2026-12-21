@@ -24,6 +24,8 @@ import { useMarkdownToc } from './use-markdown-toc';
 import { BossHomeCards } from '../../sections/boss/boss-home-cards';
 import { MohaHomeCards } from '../../sections/moha/moha-home-cards';
 import { RuneHomeCards } from '../../sections/rune/rune-home-cards';
+import { BillingHomeCards } from '../../sections/billing/billing-home-cards';
+import { AirouterHomeCards } from '../../sections/airouter/airouter-home-cards';
 
 // ----------------------------------------------------------------------
 
@@ -66,6 +68,7 @@ export default function DocsViewer() {
   const toc = useMarkdownToc(content);
 
   const productHome = getProductHomeType(pathname);
+  const navHome = getNavHomeType(pathname);
   const locale = lang;
 
   // 语言相关的 head 标签（canonical / hreflang / og:locale / html lang）。
@@ -233,6 +236,11 @@ export default function DocsViewer() {
   const isBossHomePage = productHome === 'boss';
   const isProductHomePage = isMohaHomePage || isRuneHomePage || isBossHomePage;
 
+  // 聚合网关 / 费用中心：首屏加卡片导航，正文（含目录）保留 —— 这两个分区的
+  // index.md 是真正的说明文档，不能像 rune/moha/boss 那样整页换成卡片。
+  const isAirouterHomePage = navHome === 'airouter';
+  const isBillingHomePage = navHome === 'billing';
+
   // 旧路径兼容：聚合网关原本挂在 /rune/chatapp 下，老链接与外部引用继续可用。
   const legacyRedirect = legacyPathRedirect(pathname);
 
@@ -298,6 +306,8 @@ export default function DocsViewer() {
               {isMohaHomePage && <MohaHomeCards />}
               {isRuneHomePage && <RuneHomeCards />}
               {isBossHomePage && <BossHomeCards />}
+              {isAirouterHomePage && <AirouterHomeCards />}
+              {isBillingHomePage && <BillingHomeCards />}
               {!isProductHomePage && (
                 <Markdown
                   isIndex={isIndex}
@@ -346,6 +356,14 @@ function getProductHomeType(pathname: string): 'rune' | 'moha' | 'boss' | null {
   if (normalized === 'moha') return 'moha';
   if (normalized === 'boss') return 'boss';
 
+  return null;
+}
+
+/** 首屏加卡片导航、但正文仍保留的分区首页（与整页换成卡片的 productHome 区分）。 */
+function getNavHomeType(pathname: string): 'airouter' | 'billing' | null {
+  const normalized = pathname.replace(/\/+$/, '') || '/';
+  if (normalized === 'airouter') return 'airouter';
+  if (normalized === 'billing') return 'billing';
   return null;
 }
 
