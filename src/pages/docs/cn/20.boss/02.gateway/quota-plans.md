@@ -115,7 +115,7 @@ tags:
 | 机制 | 管什么 | 用完之后 |
 | --- | --- | --- |
 | [套餐点数](/boss/gateway/billing-plans) | 先扣谁的钱 | 看订阅上的 **超额扣费** 开关：开则扣余额，关则拒绝 |
-| [计费账户](/boss/gateway/billing-accounts) | 钱够不够 | 余额不足且超出信用额度时拒绝 |
+| [租户计费](/boss/gateway/billing-accounts) | 钱够不够 | 余额不足且超出信用额度时拒绝 |
 | 额度计划 | 用量能到多少 | 到达上限即拒绝，与余额无关 |
 
 所以可能出现「账户里还有钱，但被额度计划拦住」的情况——这不是计费出错。
@@ -133,7 +133,7 @@ tags:
 
 ## 相关
 
-- [计费账户](/boss/gateway/billing-accounts)：额度之外真正扣钱的地方
+- [租户计费](/boss/gateway/billing-accounts)：额度之外真正扣钱的地方
 - [套餐](/boss/gateway/billing-plans)：点数与超额扣费
 - [费率方案](/boss/gateway/rate-plans)：价格，与额度无关
 - [调用日志](/boss/gateway/audit)：查看某个对象实际用了多少

@@ -1,6 +1,6 @@
 ---
-title: 'Storage'
-updated: '2026-10-21'
+title: 'File Storage'
+updated: '2026-12-21'
 description: 'Manage storage volumes as network drives: create, expand, upload files, and import data from external sources.'
 tags:
   - rune
@@ -23,8 +23,10 @@ Think of a storage volume as a USB drive: the inference service, fine-tuning job
 - Storage backend: the cluster must have an available storage class so you can select one during creation.
 
 ## Where to find it
-1. In the left menu, find the **Workbench** group.
+1. In the left menu, find the **Data Services** group.
 2. Click **Storage**.
+
+Three guide cards at the top explain the three usages: **shared storage**, **parallel file systems** and **data cache warm-up**.
 
 ![Storage list: four stat cards on top (usage, volumes, files, storage types) with the volume table below](/assets/screenshots/rune/storage-01.png)
 
@@ -42,7 +44,7 @@ Each row is one volume, with columns for name, status, **storage class**, usage,
    | Storage Class | Pick one from the dropdown | Determines where files are actually stored; cannot be changed after creation |
    | Capacity | For example enter `20` and select `Gi` | Value must be at least 1; units are `Mi`, `Gi`, `Ti`, default `Gi` |
    | Read & Write Permission | Default **Read & Write** | If you choose **Read-only**, instances that mount it can read but cannot write |
-   | Scenario | Default **Not Set** | A classification label: **Models**, **Datasets**, **Metrics**, or **Evaluation results**. It does not change how the volume behaves, but apps filter volumes by scenario when you pick one, so a wrong label hides the volume from those apps |
+   | Scenario | Default **Not Set** | A classification label: **Models**, **Datasets**, **Metrics**, **Evaluation results** or **Images**. It does not change how the volume behaves, but apps filter volumes by scenario when you pick one, so a wrong label hides the volume from those apps |
    | Description | Optional | One sentence about what this drive holds |
 
 3. Click **Confirm**.
@@ -63,7 +65,7 @@ What each list column means:
 
 | Column | Description |
 | --- | --- |
-| Name | The storage volume name, with a small icon showing the scenario (Models / Datasets / Metrics / Evaluation results); the description is below |
+| Name | The storage volume name, with a small icon showing the scenario (Models / Datasets / Metrics / Evaluation results / Images); the description is below |
 | Status | Unmounted / Mounted; before it is ready, the creation status is shown |
 | Storage Class | The storage class chosen at creation; it decides which kind of storage the files actually live on |
 | Usage/Capacity | Used / capacity with a percentage; when usage is high, the **Expand** entry appears here |
@@ -91,6 +93,7 @@ Click a storage volume name to open its detail page. The top has three tabs: **O
 
 ### Overview
 - You can edit **Capacity**, **Read & Write Permission**, and **Volume Type** right here (capacity can still only grow).
+- Volumes published by Data Warmup show **Origin: Data Warmup** with repository source, revision, sub-path and covered node count. These volumes **do not support editing or expansion**; they can only be viewed and deleted.
 - Shows **S3 Accounts**: S3 Endpoint, Bucket, Access Key, and Secret Key, each with one-click copy. The Secret Key is masked by default; click the eye icon to reveal it. With this information you can also read and write this drive from the command line or any other S3 tool.
 - On the right you can render a `README.md` from the storage volume. If there is none, it prompts **Create README**; upload a `README.md` and its content appears.
 

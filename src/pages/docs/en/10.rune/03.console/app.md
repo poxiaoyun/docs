@@ -1,20 +1,20 @@
 ---
-title: 'Apps'
-updated: '2026-10-21'
-description: 'Deploy general-purpose apps and understand the extra PVC list this instance type has.'
+title: 'Application Containers'
+updated: '2026-12-21'
+description: 'Deploy containerized apps or databases and understand the extra PVC list this instance type has.'
 tags:
   - rune
   - console
 ---
 
-# Apps
+# Application Containers
 
-App instances are for **deploying general-purpose applications**: tools with a web interface, internal services, and ready-made apps packaged by others. Like the other features it is an instance, only it behaves more like "a whole application" than "one model service". This page covers how to deploy one and how to read the **PVC List** that other instance types do not have.
+Application containers are for **deploying containerized applications or databases**: tools with a web interface, internal services, databases, and ready-made apps packaged by others. Like the other features it is an instance, only it behaves more like "a whole application" than "one model service". This page covers how to deploy one and how to read the **PVC List** that other instance types do not have.
 
-:::tip Do not confuse Marketplace with Apps
+:::tip Do not confuse the App Market with Application Containers
 
 - **Marketplace** is a shelf of templates. It holds templates made by others and consumes no resources by itself.
-- **Apps** are the running entities you deploy from that shelf. They really do consume compute and storage.
+- **Application containers** are the running entities you deploy from that shelf. They really do consume compute and storage.
 
 Pick from the shelf first, then manage the result in the app list.
 
@@ -27,16 +27,16 @@ Pick from the shelf first, then manage the result in the app list.
 - To keep an app's data long term, create a **Storage** volume first, see [Storage](/rune/console/storage).
 - Make sure the quota is sufficient, especially if you plan to deploy an app that uses accelerators.
 
-## Deploy an app instance
+## Deploy an application container
 
-Start on the list page. This workspace already has one app instance:
+Start on the list page. This workspace already has one application container:
 
-![Application Instances list: each row shows name, application, resource flavor, status, creation time (creator in small text below) and alerts, with the create button in the top-right](/assets/screenshots/rune/app-01.png)
+![Application Containers list: each row shows name, application, resource flavor, status, creation time (creator in small text below) and alerts, with the create button in the top-right](/assets/screenshots/rune/app-01.png)
 
 The `test-app` row is **Paused**, meaning it was stopped manually; click **Start** in the row menu whenever you need it running again.
 
-1. In the left **Workbench** group, click **Application Instances**.
-2. Click **Create Apps** at the top right to open the template selection page.
+1. In the left **Compute Services** group, click **Application Containers**.
+2. Click **Create Application Containers** at the top right to open the template selection page.
 
 ![App template picker: one card per template with a tool tag, a version dropdown and a Deploy button](/assets/screenshots/rune/app-02.png)
 
@@ -84,21 +84,19 @@ The port must match the port the app actually listens on (many apps use `80`, ot
 
 ## Confirm it worked
 
-Back in the **Application Instances** list:
+Back in the **Application Containers** list:
 
 1. You can see the instance, and its **Status** column first shows **Pending** or **Installing**, then changes to **Running** or **Healthy**.
-2. Click the instance name to open the detail page; the **Overview** tab has basic information, the container group list, and the PVC list, and the **Alerts** tab lets you configure alert rules.
+2. Click the instance name to open the detail page; the **Overview** tab has basic information, the container group list, and the storage volume list with actual mount status, and the **Alerts** tab lets you configure alert rules.
 3. When the app exposes an access entry, the external address appears in the access address area; open it to reach the app.
 
 :::warning What if the status shows "Processing failed"
 Common causes are an image pull failure, a wrong port, or insufficient quota. Open the detail page and check **Events** and **Logs**, fix the parameters, and click **Edit** to resubmit. You do not need to delete and recreate the instance.
 :::
 
-## The alerts column and tab
+## The Alerts tab
 
-Application Instances has one column the other types do not: **Alerts**, which shows whether any alert is firing for the instance; clicking it jumps to the **Alerts** tab of the detail page.
-
-The **Alerts** tab has two blocks:
+Application container details also have an **Alerts** tab with two blocks:
 
 | Block | Content |
 | --- | --- |
@@ -109,7 +107,7 @@ How to configure a rule and where alerts are sent is covered in [Alerts](/rune/c
 
 ## What the PVC list is
 
-The **Overview** tab of an app instance has one extra section, the **PVC List**, which lists the persistent storage this app uses. It pairs with the **Storage Mount** you chose in the template: however many volumes you mounted, that is how many appear here, with their names and current status.
+The **Overview** tab of an application container has one extra section, the **PVC List**, which lists the persistent storage this app uses. It pairs with the **Storage Mount** you chose in the template: however many volumes you mounted, that is how many appear here, with their names and current status.
 
 To put files in or download files from them, open the file manager of the matching storage volume under [Storage](/rune/console/storage).
 
@@ -125,7 +123,7 @@ From the row action menu in the list or the **Actions** menu on the detail page:
 | Delete | After a second confirmation, deletes the instance and releases resources; cannot be undone |
 
 :::warning Confirm your data is backed up before deleting
-Deleting an app instance also cleans up its runtime environment, and this **cannot be undone**. Persistent data survives only if it lives in a mounted storage volume.
+Deleting an application container also cleans up its runtime environment, and this **cannot be undone**. Persistent data survives only if it lives in a mounted storage volume.
 :::
 
 ## FAQ

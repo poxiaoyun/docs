@@ -113,5 +113,5 @@ tags:
 
 - [费率方案](/boss/gateway/rate-plans)：根治缺价的地方
 - [调用日志](/boss/gateway/audit)：已计价调用的费用与选价层
-- [计费账户](/boss/gateway/billing-accounts)：补价之后钱从哪个账户结算
+- [租户计费](/boss/gateway/billing-accounts)：补价之后钱从哪个账户结算
 - [渠道管理](/boss/gateway/channels)：模型映射与启用前的定价校验

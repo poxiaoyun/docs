@@ -1,6 +1,6 @@
 ---
 title: 'Login'
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: How each of the three sign-in methods works, when the security check appears, and what the errors mean.
 ---
 
@@ -11,8 +11,8 @@ or only one of them. This page explains what to fill in for each, when the **Sec
 and how to read the messages when sign-in does not work.
 
 :::tip Two steps, but it often feels like one
-First you prove who you are, then you enter one company's space. When your account belongs to a single tenant,
-or the platform remembers the last tenant, the second step happens automatically — so one click usually does it.
+First you prove who you are, then you enter the platform. By default the flow branches on the number of enabled companies:
+with one enabled company you go straight to the portal console; with several you pick one on the **Select your company** page first.
 :::
 
 ## Before you start
@@ -92,8 +92,9 @@ Typically after several wrong passwords on the same account, or when signing in 
 
 - If your account has MFA enabled, a **Verify sign-in** step comes first: choose a **Verification method** (Authenticator / Email / SMS), fill in the code,
   or click **Use a recovery code** below to enter a recovery code instead. See [Multi-Factor Authentication (MFA)](/account/auth/mfa).
-- If you belong to several tenants and the platform has not remembered the last one, you stop at **Select your tenant**; see [Select / Register Tenant](/account/auth/select-tenant).
-- With a single tenant you land on that tenant's home directly.
+- With **more than one enabled company (tenant)** you stop at **Select your company** first (see [Select / Register Tenant](/account/auth/select-tenant)), then enter the portal console;
+- With exactly one enabled company you enter the portal console `/console` directly; with none you return to the portal home; disabled companies are not counted.
+- When the sign-in URL carries an explicit business target (`back`), you return to that page instead of the default branching.
 - If the session expires while you are idle, the page shows **Your session has expired. Please sign in again.** — sign in again.
 
 ## What to do when sign-in fails
@@ -114,7 +115,7 @@ Messages appear below the form or at the top of the page. Common cases:
 Click your avatar in the top-right corner and click **Logout** at the bottom of the drawer. The local session is cleared and you return to the sign-in page.
 
 :::info The tenant selection page has its own exit
-Before you enter the platform (while on the tenant selection page), the bottom link is **Sign out**, which does the same thing.
+Before you enter the platform (while on the company selection page), the bottom link is **Sign out**, which does the same thing.
 :::
 
 ## Related

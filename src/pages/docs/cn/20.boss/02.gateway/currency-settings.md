@@ -61,7 +61,7 @@ tags:
 | --- | --- |
 | [费率方案](/boss/gateway/rate-plans) 的价格明细 | 单价按所选货币显示 |
 | [调用日志](/boss/gateway/audit) 的费用与标准列 | 每条记录的费用、单价按所选货币显示，美元金额可能标注为「参考价」 |
-| [数据看板](/boss/gateway/operations) 的模型排行 | 排行里的费用列按所选货币显示 |
+| [性能看板](/boss/gateway/operations) 的模型排行 | 排行里的费用列按所选货币显示 |
 
 价格本身始终以人民币存储，你录入时照常填人民币即可，不需要换算成美元。
 
@@ -94,4 +94,4 @@ tags:
 
 - [费率方案](/boss/gateway/rate-plans)：价格在这里录入，按货币配置显示
 - [调用日志](/boss/gateway/audit)：费用按货币配置展示
-- [数据看板](/boss/gateway/operations)：费用排行随货币配置变化
+- [性能看板](/boss/gateway/operations)：费用排行随货币配置变化

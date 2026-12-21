@@ -1,6 +1,6 @@
 ---
 title: 'Alerts'
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: 'Where to see alerts, how to attach alert rules to an instance, how to read alert history, and what to check when no alert arrives.'
 tags:
   - rune
@@ -76,7 +76,13 @@ Alerts are configured **per instance**, and every instance type has this tab (In
 
 5. Click **Confirm** and the rule appears in the **Alert rules** table.
 
-The rule table has the columns **rule name / condition / duration / notify interval / channels / status**. The row menu offers:
+The rule table has the columns **rule name / condition / duration / notify interval / channels / status**.
+
+:::info Deployment-managed rules are read-only
+Some rules are managed by the platform deployment (marked as managed): they are read-only and cannot be edited, paused or deleted. Contact a platform administrator to change them.
+:::
+
+The row menu offers:
 
 | Action | Effect |
 | --- | --- |

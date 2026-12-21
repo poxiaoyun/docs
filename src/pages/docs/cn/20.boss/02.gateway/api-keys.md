@@ -125,7 +125,7 @@ RPM 和 TPM 只能填**整数**，输入框不接受 `e`、`E`、`+`、`-`、`.`
 
 ## 这张卡上没有余额
 
-需要区分清楚：API 密钥只负责**认证和限流**，它本身不带「额度」「余额」，也不在这里绑定账户或专属费率。表单里没有「已用额度」「剩余额度」这类字段。要看费用和余额，去 [调用日志](/boss/gateway/audit) 与 [计费账户](/boss/gateway/billing-accounts)。
+需要区分清楚：API 密钥只负责**认证和限流**，它本身不带「额度」「余额」，也不在这里绑定账户或专属费率。表单里没有「已用额度」「剩余额度」这类字段。要看费用和余额，去 [调用日志](/boss/gateway/audit) 与 [租户计费](/boss/gateway/billing-accounts)。
 
 ## 结果确认
 
@@ -145,5 +145,5 @@ RPM 和 TPM 只能填**整数**，输入框不接受 `e`、`E`、`+`、`-`、`.`
 
 - [渠道管理](/boss/gateway/channels)：配置请求实际出去的线路
 - [调用日志](/boss/gateway/audit)：查看某把密钥的实际使用情况与费用
-- [计费账户](/boss/gateway/billing-accounts)：密钥背后的人在哪里扣钱
+- [租户计费](/boss/gateway/billing-accounts)：密钥背后的人在哪里扣钱
 - [网关配置](/boss/gateway/config)：全局限流与安全设置

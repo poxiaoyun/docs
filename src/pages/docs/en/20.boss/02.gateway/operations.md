@@ -1,118 +1,65 @@
 ---
-title: Dashboard
-updated: '2026-10-21'
-description: 'See gateway health at a glance: requests, success rate, tokens, cost and uptime.'
+title: Performance Dashboard
+updated: '2026-12-21'
+description: 'The gateway performance dashboard: request rate, success rate, TTFT, error breakdown, tool calls, middleware and runtime resources.'
 tags:
   - boss
   - gateway
 ---
 
-# Dashboard
+# Performance Dashboard
 
-The Dashboard is the gateway's **operations instrument panel**. It aggregates request volume, success rate, token usage, cost, response speed and channel health over a period of time into metric cards, trend charts and rankings, so you can tell in seconds whether the gateway is healthy today.
+The Performance Dashboard watches **how the gateway itself performs**: request throughput, success rate, time to first token, where errors occur, and whether Redis, the database or async queues are under pressure. Unlike the [Operations Dashboard](/boss/gateway/operations-dashboard), which tracks usage and revenue, this page tracks system performance.
 
-By the end you will be able to filter the data by time and dimension, understand what each chart means, and know where to go when a number looks wrong.
+## How to open it
 
-:::tip The Dashboard is the car's instrument cluster
-When you drive you do not stare at the engine — you watch the speedometer and the fuel gauge. This page is the gateway's instrument cluster: it gives you conclusions, not individual calls. To inspect one specific call, go to [Call Logs](/boss/gateway/audit).
-:::
+Click **Model Gateway** in the top navigation, then **Performance Dashboard** under the **Model Gateway** group on the left.
 
-## Before you start
+## Time range and refresh
 
-- Permission: you need a platform administrator account (one that can enter the BOSS console).
-- No prior configuration is needed; the page reads from calls that have already happened.
+- Ranges: **Last 1 hour / 6 hours / 24 hours / 7 days / Custom**, up to 7 days.
+- **Auto refresh** at the top right supports 10s / 30s / 1m; you can also refresh manually.
 
-## Open the Dashboard
+## Top metrics
 
-1. Click **Model Gateway** in the top navigation bar.
-2. Click **Dashboard**.
-
-The page refreshes automatically every **30 seconds**, and you can also refresh it manually at any time.
-
-![Dashboard: time range plus tenant / channel / model filters and time granularity, with six metric cards below](/assets/screenshots/boss/gateway-operations-01.png)
-
-Compared with the user-facing [usage analysis](../../15.airouter/usage-statistics.md) page, this one adds **Tenant**, **Channel** and **Model** filters, so you can look at the whole platform or drill into one tenant. Below the filter bar sit six metric cards, each carrying a period-over-period delta.
-
-## How to filter
-
-| Filter | Notes |
+| Metric | Definition |
 | --- | --- |
-| Time range | Today / 7 days / 30 days / Custom |
-| Start Time, End Time | Only editable when **Custom** is selected |
-| Tenant | Show only one tenant's calls |
-| Channel | Show only one channel's calls |
-| Model | Show only one model's calls |
-| Time bucket | Read-only, derived from the time range; shows **Hourly** or **Daily** |
+| RPM | Requests completed in the last minute (in-flight excluded) |
+| TPM | Output tokens in the last minute |
+| Success rate | Last 5 minutes: successful / (completed − cancelled) |
+| TTFT P95 | First-token latency P95 in the last 5 minutes, streaming requests only |
+| Sensitive-word hits | Hits in the last minute |
+| In-flight requests | Requests currently being processed |
+| TCM | Tool calls per minute |
 
-The two buttons on the toolbar:
+## Traffic, latency and errors
 
-- **Refresh data**: pulls the data again immediately.
-- **Reset Filters**: clears the tenant, channel and model filters and puts the time range back to **Today**.
+- **Requests and error rate / traffic**: request rate and error rate over time;
+- **Latency**: end-to-end P95 and time to first token;
+- **Tokens**: input tokens and output tokens;
+- **Error breakdown**: upstream failures, client errors, upstream rate limits and gateway rate limits — tells you which stage failed;
+- **Upstream providers**: requests and P95 latency per provider.
 
-The time bucket is derived automatically; you never set it by hand:
+## Tool calls and middleware
 
-| Time range | Bucket |
-| --- | --- |
-| Today | Hourly |
-| 7 days / 30 days | Daily |
-| Custom | Hourly when the span is 240 hours or less, otherwise daily |
+- **Tool call trend**: tool usage by type, helping spot tool-call bottlenecks;
+- **Middleware**: Redis (memory, connections, cache hit rate, cache P95, limiter P95), database (active connections, total open connections, SQL P95), async queue backlog trend;
+- **Runtime resources**: gateway CPU usage / cores, memory usage / working set.
 
-## The six metric cards
+When there is no data the page shows "No data" rather than zero.
 
-The row of cards across the top of the page, from left to right:
-
-| Card | Meaning |
-| --- | --- |
-| Requests | Total requests in the range, with a "vs previous" change rate |
-| Success rate | Share of successful requests, expressed as a change in percentage points |
-| Token usage | Total tokens consumed in the range, abbreviated with K / M and similar |
-| Sensitive hits | Number of requests that tripped content moderation |
-| TTFT | Time to first token, showing the max over the **last 1 minute**; lower is better |
-| Active API Keys | How many keys made calls during the period |
-
-:::info What "No previous data" means
-If there is no comparable data before the selected range, the success-rate card shows **No previous data**. It means there is no period-over-period figure to compute for that item — it is not an error.
-:::
-
-TTFT is the time from sending a request to receiving the first character — the closest thing to the "is it laggy?" that a user actually feels. Values under 1 second are written as `300ms`; anything longer switches to seconds, such as `1.5s`.
-
-## Charts and rankings
-
-**Call trend**: at the current bucket size, shows the request volume (a single-series bar chart) for each time slot.
-
-**Model usage**: a stacked bar chart split by model, taking up to the top 10 models and merging the rest into **Other models**.
-
-The lower part of the page has three columns:
-
-| Card | Content |
-| --- | --- |
-| Model ranking | Sorted by request volume; lists each model's requests, tokens and cost |
-| User usage ranking | The top 10 users, showing requests and tokens with a share progress bar |
-| TTFT trend + Gateway health | See below |
-
-**TTFT historical latency trend**: a line chart with two lines — **Max TTFT** and **TTFT P95**. The first shows the slowest case; the second shows what most requests experience.
-
-**Gateway health**: shows availability (a percentage with a progress bar) plus three details — **Upstream channels** as "healthy / total", the number of **Rate limit events**, and the number of **Abnormal requests**.
-
-## No details and no export on this page
-
-The Dashboard only gives aggregates. It has **no per-record table and no export**. To see a single call, how much one person used, or why a request failed, query [Call Logs](/boss/gateway/audit).
-
-## Confirm it worked
-
-Once you pick a time range, the metric cards and charts show numbers and change as you change the filters — that means the data loaded correctly. To check whether a channel or a model is serving normally, filter by **Channel** or **Model** first and then read the request volume and success-rate trend.
-
-## FAQ
+## Troubleshooting
 
 | Symptom | Likely cause | What to do |
 | --- | --- | --- |
-| The charts are blank | No calls in the selected range | Widen the time range or clear the filters |
-| Want to filter by token or by user | The page only offers tenant / channel / model | Use those three, or query precisely by user and token in Call Logs |
-| Numbers do not match Call Logs | The Dashboard aggregates by bucket, the log is per record | Trends here, detail there — the difference in granularity is expected |
-| Cannot find an export button | The Dashboard does not export | Query the Call Logs page if you need detail data |
+| Metric cards show no data | No gateway traffic in range or missing collection | Widen the range and check monitoring |
+| Success rate drops while upstream looks fine | Error breakdown is dominated by client errors or gateway limits | Read the error breakdown first |
+| TTFT high but total latency moderate | Slow first token or streaming-only TTFT scope | Evaluate with the streaming-only TTFT definition |
+| Middleware curves look sparse | Downsampling alignment | Expected |
 
 ## Related
 
-- [Call Logs](/boss/gateway/audit): inspect the details of every call
-- [Channel Management](/boss/gateway/channels): deal with unhealthy channels here
-- [Gateway Configuration](/boss/gateway/config): adjust global rate limits and other runtime parameters
+- [Operations Dashboard](/boss/gateway/operations-dashboard)
+- [Channel Dashboard](/boss/gateway/channel-dashboard)
+- [Gateway Configuration](/boss/gateway/config)
+- [Channel Management](/boss/gateway/channels)

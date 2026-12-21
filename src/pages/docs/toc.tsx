@@ -11,6 +11,8 @@ import { MOHA_SIDEBAR_SECTIONS as MOHA_SIDEBAR_SECTIONS_EN } from './en/30.moha/
 import { RUNE_SIDEBAR_SECTIONS as RUNE_SIDEBAR_SECTIONS_CN } from './cn/10.rune/toc';
 import { BOSS_SIDEBAR_SECTIONS as BOSS_SIDEBAR_SECTIONS_CN } from './cn/20.boss/toc';
 import { MOHA_SIDEBAR_SECTIONS as MOHA_SIDEBAR_SECTIONS_CN } from './cn/30.moha/toc';
+import { BILLING_SIDEBAR_SECTIONS as BILLING_SIDEBAR_SECTIONS_EN } from './en/18.billing/toc';
+import { BILLING_SIDEBAR_SECTIONS as BILLING_SIDEBAR_SECTIONS_CN } from './cn/18.billing/toc';
 import { AIROUTER_SIDEBAR_SECTIONS as AIROUTER_SIDEBAR_SECTIONS_EN } from './en/15.airouter/toc';
 import { AIROUTER_SIDEBAR_SECTIONS as AIROUTER_SIDEBAR_SECTIONS_CN } from './cn/15.airouter/toc';
 import { ECOSYSTEM_SIDEBAR_SECTIONS as ECOSYSTEM_SIDEBAR_SECTIONS_EN } from './en/40.ecosystem/toc';
@@ -25,7 +27,7 @@ export type DocsSidebarItem = {
   path: string;
   icon?: string;
   deepMatch?: boolean;
-  product?: 'rune' | 'airouter' | 'boss' | 'moha' | 'ecosystem' | 'faq';
+  product?: 'rune' | 'airouter' | 'billing' | 'boss' | 'moha' | 'ecosystem' | 'faq';
   children?: DocsSidebarItem[];
 };
 
@@ -67,6 +69,7 @@ const OVERVIEW_SIDEBAR_SECTIONS_CN: DocsSidebarSection[] = [
           { title: '多因素认证 (MFA)', path: '/account/auth/mfa' },
           { title: '选择/注册租户', path: '/account/auth/select-tenant' },
           { title: '角色与权限', path: '/account/auth/roles' },
+          { title: '授权 Rune Harness 登录', path: '/account/auth/rune-harness' },
           { title: '个人设置', path: '/account/iam' },
           { title: '基本信息', path: '/account/iam/profile' },
           { title: '账户安全', path: '/account/iam/security' },
@@ -113,6 +116,7 @@ const OVERVIEW_SIDEBAR_SECTIONS_EN: DocsSidebarSection[] = [
           { title: 'Multi-Factor Authentication (MFA)', path: '/account/auth/mfa' },
           { title: 'Select / Register Tenant', path: '/account/auth/select-tenant' },
           { title: 'Roles and Permissions', path: '/account/auth/roles' },
+          { title: 'Authorize Rune Harness', path: '/account/auth/rune-harness' },
           { title: 'Personal settings', path: '/account/iam' },
           { title: 'General', path: '/account/iam/profile' },
           { title: 'Security', path: '/account/iam/security' },
@@ -134,6 +138,7 @@ export function getDocsSidebarSections(lang?: string): DocsSidebarSection[] {
     ...(isEnglish ? OVERVIEW_SIDEBAR_SECTIONS_EN : OVERVIEW_SIDEBAR_SECTIONS_CN),
     ...(isEnglish ? RUNE_SIDEBAR_SECTIONS_EN : RUNE_SIDEBAR_SECTIONS_CN),
     ...(isEnglish ? AIROUTER_SIDEBAR_SECTIONS_EN : AIROUTER_SIDEBAR_SECTIONS_CN),
+    ...(isEnglish ? BILLING_SIDEBAR_SECTIONS_EN : BILLING_SIDEBAR_SECTIONS_CN),
     ...(isEnglish ? BOSS_SIDEBAR_SECTIONS_EN : BOSS_SIDEBAR_SECTIONS_CN),
     ...(isEnglish ? MOHA_SIDEBAR_SECTIONS_EN : MOHA_SIDEBAR_SECTIONS_CN),
     ...(isEnglish ? ECOSYSTEM_SIDEBAR_SECTIONS_EN : ECOSYSTEM_SIDEBAR_SECTIONS_CN),

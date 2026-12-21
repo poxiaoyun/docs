@@ -148,5 +148,5 @@ The page loads its data once when you open it and caches it for the session. The
 - [Overview](/boss)
 - [Account Center](/boss/iam)
 - [Model Gateway](/boss/gateway)
-- [Dashboard](/boss/gateway/operations)
+- [Performance Dashboard](/boss/gateway/operations)
 - [Rune Admin](/boss/rune-admin)

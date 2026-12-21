@@ -1,6 +1,6 @@
 ---
 title: 'Channel Management'
-updated: '2026-10-21'
+updated: '2026-12-21'
 description: 'Connect model providers to the gateway: create a channel, pick the protocol, fill in endpoint and keys, bind models and verify it works.'
 tags:
   - boss
@@ -217,7 +217,31 @@ A deleted channel cannot be restored, and calls that relied on it lose that line
 | Endpoint did not change after switching provider | Editing never overwrites an existing endpoint | Change the address manually |
 | The model works but tool calls do not | Capability detection does not match reality | Add a per-model JSON entry under **Advanced capability overrides** |
 
+## Test connection and capability probe
+
+**Test connection** on the channel edit page probes the upstream and opens the Upstream model probe dialog:
+
+| Column / state | Meaning |
+| --- | --- |
+| Reachable / unreachable | Whether upstream is reachable and how long it took |
+| Upstream list | Whether each supported model was returned by upstream (returned / missing / upstream-only) |
+| Capability source | Declared by upstream / inferred from name / manual / unknown |
+
+- Click capability tags in the dialog (filled = on, hollow = off), then **Write capability overrides** to put the result into the overrides JSON; it takes effect after you **save the channel**.
+- Writing only changes the selected models' override fields; invalid existing JSON must be fixed first.
+- Models whose modality upstream did not declare need manual confirmation before selecting.
+
+## Automatic failover
+
+The **Automatic failover** switch decides whether upstream errors move to another channel:
+
+- On: on 5xx, 401/402/403, 404, 408, 429 or network errors, retry the same channel once by default, then move to the next candidate channel;
+- Off: return the upstream error to the caller without switching;
+- Request-level errors such as 400 never switch channels.
+
 ## Related
+
+- [Channel Dashboard](/boss/gateway/channel-dashboard): channel status, traffic shares and fallback flows
 
 - [Rate Plans](/boss/gateway/rate-plans): a channel's models must be priced there first
 - [Model Configuration](/boss/gateway/model-metadata): display metadata and context length

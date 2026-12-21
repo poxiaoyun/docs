@@ -113,5 +113,5 @@ This page only handles usage that **produced no amount**. Calls that were priced
 
 - [Rate Plans](/boss/gateway/rate-plans): where missing prices are fixed for good
 - [Call Logs](/boss/gateway/audit): cost and price layer of priced calls
-- [Billing Accounts](/boss/gateway/billing-accounts): which account settles the money after repricing
+- [Tenant Billing](/boss/gateway/billing-accounts): which account settles the money after repricing
 - [Channel Management](/boss/gateway/channels): model mapping and the price check before enabling

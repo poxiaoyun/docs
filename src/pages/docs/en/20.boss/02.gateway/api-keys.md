@@ -125,7 +125,7 @@ A deleted key stops working immediately and cannot be restored. Confirm that no 
 
 ## There is no balance on this card
 
-Be clear about the boundary: an API key only handles **authentication and rate limiting**. It carries no allowance or balance, and you cannot bind an account or a dedicated rate here. The form has no "used" or "remaining" fields. For costs and balances, go to [Call Logs](/boss/gateway/audit) and [Billing Accounts](/boss/gateway/billing-accounts).
+Be clear about the boundary: an API key only handles **authentication and rate limiting**. It carries no allowance or balance, and you cannot bind an account or a dedicated rate here. The form has no "used" or "remaining" fields. For costs and balances, go to [Call Logs](/boss/gateway/audit) and [Tenant Billing](/boss/gateway/billing-accounts).
 
 ## Confirming the result
 
@@ -145,5 +145,5 @@ Back on the **API Keys** list, the new key appears with a masked value in the **
 
 - [Channel Management](/boss/gateway/channels): configure the line requests actually take
 - [Call Logs](/boss/gateway/audit): how one key was used and what it cost
-- [Billing Accounts](/boss/gateway/billing-accounts): where the key's owner is charged
+- [Tenant Billing](/boss/gateway/billing-accounts): where the key's owner is charged
 - [Gateway Configuration](/boss/gateway/config): global rate limiting and security

@@ -194,7 +194,7 @@ tags:
 
 ## 相关
 
-- [计费账户](/boss/gateway/billing-accounts)：价格算出来的钱从哪个账户扣
+- [租户计费](/boss/gateway/billing-accounts)：价格算出来的钱从哪个账户扣
 - [套餐计划](/boss/gateway/billing-plans)：用哪份方案把金额折成点数
 - [计价异常](/boss/gateway/usage-events)：没命中价格的调用在这里补价
 - [调用日志](/boss/gateway/audit)：看每次调用用了哪一层价格

@@ -194,8 +194,8 @@ If no new prices arrive, the dialog notes that the table still shows the last re
 
 ## Related
 
-- [Billing Accounts](/boss/gateway/billing-accounts): which account the money comes out of
-- [Plan Packages](/boss/gateway/billing-plans): which plan converts amounts into credits
+- [Tenant Billing](/boss/gateway/billing-accounts): which account the money comes out of
+- [Plan Management](/boss/gateway/billing-plans): which plan converts amounts into credits
 - [Pricing Exceptions](/boss/gateway/usage-events): calls that matched no price are repriced here
 - [Call Logs](/boss/gateway/audit): which price layer each call used
 - [Currency Configuration](/boss/gateway/currency-settings): the display currency of amounts
