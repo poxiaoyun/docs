@@ -21,11 +21,11 @@ export type TopNavLink = {
 /** 站点一级栏目。桌面端渲染成顶栏胶囊，移动端复用成抽屉里的切换器（同一个真源）。 */
 export const TOP_NAV_LINKS: TopNavLink[] = [
   { key: 'home', path: '/', label: { cn: '首页', en: 'Home' } },
-  { key: 'rune', path: '/rune', label: { cn: '智算平台（Rune AI）', en: 'Rune AI' } },
-  { key: 'airouter', path: '/airouter', label: { cn: '聚合网关（AIRouter）', en: 'AIRouter' } },
-  { key: 'moha', path: '/moha', label: { cn: '魔哈社区（Moha）', en: 'Moha' } },
-  { key: 'billing', path: '/billing', label: { cn: '费用中心（Billing）', en: 'Billing' } },
-  { key: 'boss', path: '/boss', label: { cn: '运营平台（BOSS）', en: 'BOSS' } },
+  { key: 'rune', path: '/rune', label: { cn: '智算平台', en: 'Rune AI' } },
+  { key: 'airouter', path: '/airouter', label: { cn: '聚合网关', en: 'AIRouter' } },
+  { key: 'moha', path: '/moha', label: { cn: '魔哈社区', en: 'Moha' } },
+  { key: 'billing', path: '/billing', label: { cn: '费用中心', en: 'Billing' } },
+  { key: 'boss', path: '/boss', label: { cn: '运营平台', en: 'BOSS' } },
   { key: 'ecosystem', path: '/ecosystem', label: { cn: '生态文档', en: 'Ecosystem' } },
 ];
 
