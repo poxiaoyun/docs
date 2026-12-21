@@ -17,9 +17,10 @@
       data-color-scheme 定下来；等 React 起来，MUI 接管同名属性，视觉上不跳变。
 
       两条约束，改之前先想清楚：
-      1. 底色走 <style> 规则而不是 element.style。写内联样式的话，用户之后点顶栏切回
-         明亮模式，<html> 上那层黑不会自己消失（MUI 只管属性和 color-scheme，不管
-         background-color）。属性选择器则随属性自动翻转。
+      1. 底色与 color-scheme 都走 <style> 规则而不是 element.style。写内联样式的话，
+         用户之后点顶栏切回明亮模式，<html> 上那层黑 / 深色 color-scheme 不会自己消失
+         （MUI 切换时只改 data-color-scheme 属性，不碰内联样式）。属性选择器则随属性
+         自动翻转，浏览器原生控件/滚动条也跟着变。
       2. 存储键与取值优先级必须和 MUI 一致：themeConfig.modeStorageKey = 'theme-mode'，
          存过就用存的，没存过才用默认，'system' 交给 matchMedia。否则老读者手动选的
          明亮模式会被这里的默认值盖掉。
@@ -30,9 +31,11 @@
     <style>
       html {
         background-color: #ffffff;
+        color-scheme: light;
       }
       html[data-color-scheme='dark'] {
         background-color: #000000;
+        color-scheme: dark;
       }
     </style>
     <script>
@@ -48,7 +51,6 @@
           }
           var root = document.documentElement;
           root.setAttribute('data-color-scheme', scheme);
-          root.style.colorScheme = scheme;
         } catch (e) {}
       })();
     </script>

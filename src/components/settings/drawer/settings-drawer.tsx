@@ -1,6 +1,6 @@
 import type { SettingsState, SettingsDrawerProps } from '../types';
 
-import { useEffect, useCallback } from 'react';
+import { useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 import { hasKeys, varAlpha } from 'minimal-shared/utils';
 
@@ -35,7 +35,7 @@ export function SettingsDrawer({ sx, defaultSettings }: SettingsDrawerProps) {
   const { t } = useTranslation('theme');
 
   const settings = useSettingsContext();
-  const { mode, setMode, colorScheme } = useColorScheme();
+  const { mode, colorScheme } = useColorScheme();
 
   // Visible options by default settings
   const visibility = {
@@ -50,16 +50,9 @@ export function SettingsDrawer({ sx, defaultSettings }: SettingsDrawerProps) {
     compactLayout: hasKeys(defaultSettings, ['compactLayout']),
   };
 
-  useEffect(() => {
-    if (mode !== undefined && mode !== settings.state.mode) {
-      settings.setState({ mode });
-    }
-  }, [mode, settings]);
-
   const handleReset = useCallback(() => {
     settings.onReset();
-    setMode(null);
-  }, [setMode, settings]);
+  }, [settings]);
 
   const renderHead = () => (
     <Box
@@ -113,7 +106,6 @@ export function SettingsDrawer({ sx, defaultSettings }: SettingsDrawerProps) {
         ) : null
       }
       onChangeOption={() => {
-        setMode(colorScheme === 'light' ? 'dark' : 'light');
         settings.setState({ mode: colorScheme === 'light' ? 'dark' : 'light' });
       }}
     />
