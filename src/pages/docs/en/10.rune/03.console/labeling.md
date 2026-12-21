@@ -30,6 +30,8 @@ Three guide cards at the top:
 | Labeling task | Annotate samples with boxes, classes or transcripts; progress lives in the project |
 | Data export | Export annotated results back to datasets for reuse |
 
+![Data Labeling list: three guide cards at the top (data import / labeling tasks / data export), followed by the Create Data Labeling button, search box and instance list](/assets/screenshots/rune/labeling-01.png)
+
 ## Create a labeling instance
 
 1. Click **Create data labeling** at the top right.
@@ -39,7 +41,7 @@ Three guide cards at the top:
 
 ## List and detail
 
-Columns include **Name / Labeling engine / Resource flavor / Status / Created at / Access**; the **Access** column offers Web and SSH shortcuts.
+Columns include **Name / Application / Replicas / CPU / Memory / Accelerators / Access / Status / Created at**; the **Access** column offers Web and SSH shortcuts. Before any instance exists the list shows "No data" while the three guide cards stay visible to explain the flow.
 
 Click an instance for the shared detail tabs: **Overview / Resources / Monitoring / Logs / Events / Alerts**, with **Actions** at the top right for edit, start/stop, scale, save as preset and delete.
 

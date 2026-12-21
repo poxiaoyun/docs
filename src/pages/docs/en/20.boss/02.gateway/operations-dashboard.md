@@ -11,6 +11,8 @@ tags:
 
 The Operations Dashboard looks at the Model Gateway from a **business operations** angle: who consumes tokens, how much money came in, how many subscribers exist, and which tools and applications people use. Unlike the [Performance Dashboard](/boss/gateway/operations), which watches system health, this page watches usage and revenue.
 
+![Operations Dashboard: time range at the top, six metric cards (total users, active users, total tokens, token spend, top-up income, subscribers) and the token trend chart below](/assets/screenshots/boss/gateway-operations-dashboard-01.png)
+
 ## How to open it
 
 Click **Model Gateway** in the top navigation, then **Operations Dashboard** under the **Model Gateway** group on the left.

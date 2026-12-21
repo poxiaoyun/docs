@@ -11,6 +11,8 @@ tags:
 
 **Platform Alerts** is a dedicated top-level BOSS entry that gathers built-in alerts from all clusters in one place: what is firing now, how severe it is, and how many instances and nodes are affected. Click **Platform Alerts** in the top navigation; the sidebar has **Overview / Alert Rules / Alert History / Alert Channels**.
 
+![Platform Alerts Overview: attention banner and filters on top, metric cards (firing alerts, critical, warning, resolved in 24h, affected instances, enabled rules), then the firing alert list and impact overview](/assets/screenshots/boss/platform-alerts-01.png)
+
 ## What the overview shows
 
 Top banner: when everything is fine it reads "The platform is running normally; no alerts need attention"; otherwise it shows the attention count, severity split and affected instances.
@@ -26,7 +28,7 @@ Top banner: when everything is fine it reads "The platform is running normally; 
 
 ## Alert list
 
-Filter by **severity** (All / Critical / Warning / Info) and **status** (All / Firing / Recently resolved), and search. Each row shows alert name, severity, status, target, rule, current value, cluster and firing time; refresh manually at any time.
+The **In progress** list on the left filters by **severity** (All / Critical / Warning / Info) and **status** (All / Firing / Recently resolved), and searches rule name, summary or cluster; each row shows the alert summary, cluster and node, rule ID, duration and severity. On the right, **Impact overview** summarizes affected clusters and instances, longest duration, handling progress and recent activity. The page refreshes every 30 seconds, and you can refresh manually.
 
 :::tip Platform alerts vs. application alerts
 - **Platform alerts** (here): built-in rules configured per cluster template, covering platform and cluster health.

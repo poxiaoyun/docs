@@ -11,6 +11,8 @@ tags:
 
 Tenant administrators can submit **resource requests** (raising tenant quota limits) on the **Compute Clusters** page. Platform administrators review them here: inspect the manifest and choose **Approve** or **Reject**.
 
+![Resource Approvals list: per-tenant resource status, created time and View request action](/assets/screenshots/boss/rune-resource-approvals-01.png)
+
 ## How to open it
 
 Open a cluster, then click **Resource Approvals** under **Resource Management** on the left.
@@ -23,6 +25,8 @@ Open a cluster, then click **Resource Approvals** under **Resource Management** 
 | Status | Pending / Approved / Rejected; "None" when no request exists |
 | Created at | Submission time |
 | Manifest | **View request** opens a dialog comparing current limits, current usage and requested new limits |
+
+![Resource manifest dialog: compares current limits, current usage and requested new limits item by item](/assets/screenshots/boss/rune-resource-approvals-02.png)
 
 ## Approve or reject
 

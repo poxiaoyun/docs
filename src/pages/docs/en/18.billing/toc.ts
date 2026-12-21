@@ -1,9 +1,14 @@
 import type { DocsSidebarSection } from '../../toc';
 
 // ----------------------------------------------------------------------
-// Mirrors the Billing (结算中心) navigation:
-//   Tenant side (Billing Center): Home / Expenses (subscriptions, orders, bills, transactions) / Costs
-//   BOSS side (Operations Console): Overview + Tenant Accounts; Product Catalog: Catalog & Pricing
+// Categories mirror the real Billing Center navigation on both surfaces:
+//   tenant side: Home / Expenses (My Subscriptions, Purchase Orders, Bill Details,
+//     Fund Flows) / Cost (Cost Overview, Cost Analysis)
+//   BOSS side: Operations Console (Operations Overview, Tenant Accounts);
+//     Product Catalog (Catalog & Pricing)
+// Same conventions as 10.rune/toc.ts: subheader is the product group label,
+// landing page first, each section has at least one product-bearing item,
+// and every top-level item carries an icon.
 // ----------------------------------------------------------------------
 
 export const BILLING_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
@@ -11,31 +16,58 @@ export const BILLING_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     subheader: 'Billing Center',
     items: [
       {
-        title: 'Billing Overview',
+        title: 'Billing Center Overview',
         path: '/billing',
         icon: 'ic-banking',
         deepMatch: false,
         product: 'billing',
       },
       {
-        title: 'Account Home',
+        title: 'Home',
         path: '/billing/account',
         icon: 'ic-dashboard',
       },
+    ],
+  },
+  {
+    subheader: 'Expenses',
+    items: [
       {
-        title: 'Subscriptions & Orders',
-        path: '/billing/subscriptions-orders',
+        title: 'My Subscriptions',
+        path: '/billing/subscriptions',
         icon: 'ic-calendar',
+        product: 'billing',
       },
       {
-        title: 'Bills & Transactions',
-        path: '/billing/bills-transactions',
-        icon: 'ic-invoice',
+        title: 'Purchase Orders',
+        path: '/billing/orders',
+        icon: 'ic-order',
       },
       {
-        title: 'Costs Overview & Analysis',
-        path: '/billing/costs',
+        title: 'Bill Details',
+        path: '/billing/bills',
+        icon: 'ic-file',
+      },
+      {
+        title: 'Fund Flows',
+        path: '/billing/transactions',
+        icon: 'ic-banking',
+      },
+    ],
+  },
+  {
+    subheader: 'Cost',
+    items: [
+      {
+        title: 'Cost Overview',
+        path: '/billing/cost-overview',
         icon: 'ic-analytics',
+        product: 'billing',
+      },
+      {
+        title: 'Cost Analysis',
+        path: '/billing/cost-analysis',
+        icon: 'ic-tour',
       },
     ],
   },
@@ -43,15 +75,26 @@ export const BILLING_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
     subheader: 'Operations Console',
     items: [
       {
-        title: 'Overview & Tenant Accounts',
+        title: 'Operations Overview',
         path: '/billing/admin',
-        icon: 'ic-params',
+        icon: 'ic-dashboard',
         product: 'billing',
       },
+      {
+        title: 'Tenant Accounts',
+        path: '/billing/admin-tenants',
+        icon: 'ic-user',
+      },
+    ],
+  },
+  {
+    subheader: 'Product Catalog',
+    items: [
       {
         title: 'Catalog & Pricing',
         path: '/billing/admin-catalog',
         icon: 'ic-product',
+        product: 'billing',
       },
     ],
   },

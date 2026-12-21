@@ -81,6 +81,8 @@ Besides the **Default scheduler**, Scheduler Management also includes a **Defrag
 | Protect PVC Pods | When on, Pods mounting persistent volumes are not evicted |
 | Excluded namespaces | Comma-separated namespaces whose Pods are not evicted |
 
+![Defragmentation scheduler: without descheduler deployed it shows an empty state and deploy entry; once deployed you configure trigger mode, nodes, resource thresholds and excluded namespaces](/assets/screenshots/boss/cluster-schedulers-defrag-01.png)
+
 The page offers **Preview** and **Save**. Without descheduler it asks you to deploy it; versions below 0.36 lack the HighNodeUtilization strategy.
 
 ## Common questions

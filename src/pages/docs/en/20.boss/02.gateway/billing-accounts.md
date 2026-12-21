@@ -1,7 +1,7 @@
 ---
 title: Tenant Billing
 updated: '2026-12-21'
-description: 'Manage gateway billing policy per tenant: rate plan assignment, overage switch, members and available balance.'
+description: 'View tenant members, rate plan and balance by Billing organization, and assign a rate plan to a tenant.'
 tags:
   - boss
   - gateway
@@ -9,69 +9,55 @@ tags:
 
 # Tenant Billing
 
-**Tenant Billing** is the gateway page that maintains billing policy **per tenant**: which rate plan a tenant uses, whether it may continue with overage charges after plan credits run out, who its members are, and its available balance.
+**Tenant Billing** shows gateway billing information by **Billing organization (tenant)**: which users belong to the tenant, which rate plan it currently uses, and its account balance. Rate plans and overage policy belong to the tenant; money stays with Billing.
 
-This page does not move money: **opening accounts, top-ups and refunds live in the [Billing Center](/billing/admin)**; here you only manage billing policy and a balance overview.
-
-:::tip Why per tenant rather than per person
-Usage is billed to the tenant: a tenant is the billing organization, and its members share the tenant's rate plan and overage policy. Per-user usage, keys and costs are in [Call Logs](/boss/gateway/audit) and the [Operations Dashboard](/boss/gateway/operations-dashboard).
-:::
+![Tenant Billing list: columns for account, users, rate plan and balance, with Assign rate plan in the row menu](/assets/screenshots/boss/gateway-billing-accounts-01.png)
 
 ## How to open it
 
-Click **Model Gateway** in the top navigation, then **Tenant Billing** under the **Model Services** group on the left.
+Click **Model Gateway** in the top navigation, then **Tenant Billing** under the **Model Services** group on the left. The page note reads: **Shown by Billing organization. Rate plans and overage policy belong to tenants; funds remain managed by Billing.**
 
 ## Reading the list
 
 | Column | Meaning |
 | --- | --- |
-| Tenant account | Tenant name and avatar; click to view members |
-| Members | Member count; open to see member faces |
-| Rate plan | Rate plan used by the tenant; falls back to the platform default when none is assigned |
-| Available balance | Current available balance (from the Billing Center account) |
+| Account | Tenant name and avatar; click to view tenant info |
+| Users | Member avatars and count; open to see the member list |
+| Rate plan | Rate plan used by the tenant; shows the platform default price when no own plan is assigned |
+| Balance | Current available balance (from the Billing Center; negative balances show in red) |
 
-Search by tenant name. The row menu offers **Assign rate plan**.
+Search by account name. The row menu offers **Assign rate plan**.
+
+## Assign a rate plan
+
+Use **Assign rate plan** in the row menu, pick an available rate plan in the dialog and save. The rate plan decides which prices this tenant's calls use.
 
 :::info When a tenant has no own rate plan
-The page says "This tenant does not have its own rate plan yet. Clone the platform plan to this tenant on the Rate Plans page first." Clone it in [Rate Plans](/boss/gateway/rate-plans) and come back.
+The rate plan column shows the platform default price. Clone a plan for this tenant under [Rate Plans](/boss/gateway/rate-plans), then come back to assign it.
 :::
 
-## Assigning a rate plan
-
-Use **Assign rate plan** in the row menu, pick a rate plan in the dialog and save. The rate plan decides which prices this tenant's calls use.
-
-## Overage policy
-
-Each tenant has an **Overage charging** switch:
-
-| Option | Meaning |
-| --- | --- |
-| Allow overage | The part beyond plan credits is charged to the account balance at the tenant rate |
-| Reject when credits run out | Calls are rejected after plan credits are exhausted, even if the balance is positive |
-
-The pre-request balance gate is a separate switch in **Gateway Configuration**; see [Gateway Configuration](/boss/gateway/config).
-
-## How it differs from the Billing Center
+## Division of work with Billing Center and Subscriptions
 
 | Action | Where |
 | --- | --- |
-| Open account, top up, refund, adjust | [Billing Center operations console](/billing/admin) |
-| Tenant bills, transactions and costs | Tenant-side [Billing Center](/billing) |
-| Change rate plan or overage policy | This page |
+| Open account, top up, refund, adjust | [Billing Center → Tenant Accounts](/billing/admin-tenants) |
+| Tenant bills, transactions, costs | Tenant [Billing Center](/billing/account) |
+| Change tenant rate plan | This page |
+| Toggle overage charging for one subscription | [Subscriptions](/boss/gateway/billing-subscriptions) |
 | Per-call cost details | [Call Logs](/boss/gateway/audit) |
 
 ## Troubleshooting
 
 | Symptom | Likely cause | What to do |
 | --- | --- | --- |
-| A tenant is missing | Account not opened yet, or list not loaded | Open it in the [Billing Center](/billing/admin), then refresh |
-| Rate plan shows the platform default | Tenant has no own plan assigned | Clone the platform plan to it and assign |
-| Overage change has no effect | Balance gate switch in gateway config not set | Check [Gateway Configuration](/boss/gateway/config) |
-| Available balance shows `-` | Account data not loaded or not opened | Refresh; open the account in the Billing Center if needed |
+| A tenant is missing | The tenant has no Billing account yet or the list has not loaded | Open the account in [Billing Center → Tenant Accounts](/billing/admin-tenants) and refresh |
+| Rate plan shows the platform default | No own plan assigned | Clone a plan in [Rate Plans](/boss/gateway/rate-plans) and assign it here |
+| Balance shows a red negative number | Account is in arrears | Inspect and top up in [Tenant Accounts](/billing/admin-tenants) |
+| Balance shows `-` | Balance data not loaded or no account yet | Refresh; open an account in the Billing Center if needed |
 
 ## Related
 
 - [Rate Plans](/boss/gateway/rate-plans)
 - [Plan Management](/boss/gateway/billing-plans)
 - [Subscriptions](/boss/gateway/billing-subscriptions)
-- [Billing Center operations console](/billing/admin)
+- [Billing Center → Tenant Accounts](/billing/admin-tenants)

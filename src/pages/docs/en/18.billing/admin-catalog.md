@@ -11,6 +11,8 @@ tags:
 
 Catalog & Pricing sits under **Product Catalog → Catalog & Pricing** in the BOSS Billing Center. It maintains **what the platform sells and how to price it**. Boundaries follow **services**: a service owns products, SKUs, meters, offers and price-rule timelines.
 
+![Catalog & Pricing: description and Create billing product button above; service list (name, description, catalog scale, webhook) and meter template entry below](/assets/screenshots/billing/catalog-01.png)
+
 :::tip Four layers first
 - **Service**: boundary of a billing product line, such as cloud compute or model service.
 - **Product**: a business product line under a service.
@@ -21,8 +23,8 @@ Catalog & Pricing sits under **Product Catalog → Catalog & Pricing** in the BO
 ## Service list
 
 - Built-in services carry a **Built-in** label and cannot be deleted;
-- You can **create a service**, edit basic info, and review notification settings;
-- Search by service name.
+- You can **create a billing product** (new service), edit basic info, and review notification settings;
+- Search by service name; the top of the page also has **Service list** and **Meter templates** tabs.
 
 Click a service to open its catalog. Tabs include **Products & SKUs**, **Usage-based billing** (meters) and **Offers**, plus reusable **meter presets**.
 
@@ -30,54 +32,55 @@ Click a service to open its catalog. Tabs include **Products & SKUs**, **Usage-b
 
 ### Products
 
-- **Create product**: enter product ID (immutable after creation), name and description.
-- A product with SKUs cannot be deleted; delete SKUs first.
-- Product cards summarize their SKU count.
+- **Create product**: fill in product ID (immutable after creation), name and description.
+- Deletion is rejected while SKUs still belong to the product; delete SKUs first.
+- Each product card summarizes its SKU count.
 
 ### SKUs
 
-- **Create SKU**: choose the owning product, enter SKU ID, display name, description and technical attributes (key-value map).
-- After creation you can enter the pricing workspace to configure catalog price rules.
-- A SKU still covered by active price rules cannot be deleted; expire those rules first.
-- Filter by product and search by name, ID or attributes.
+- **Create SKU**: pick the owning product, fill SKU ID, display name and description, and maintain technical attributes (key-value map).
+- After creation you can open the pricing workbench for its list-price rules.
+- A SKU still covered by an active price rule cannot be deleted; expire the rule first.
+- Filter by product and search SKU name/ID/attributes.
 
 ## Meters
 
-A meter defines how usage is counted: metric identifier, raw unit, pricing source and allowed dimensions. Pricing source is one of:
+A meter defines "how usage is metered": Metric identifier, raw unit, pricing source and allowed dimensions. Two pricing sources exist:
 
 | Source | Meaning |
 | --- | --- |
-| Rule-based | Platform computes the amount from price rules |
-| Producer-reported | Uses the total amount reported by the producer |
+| Rule pricing | Platform computes the amount from price rules |
+| Reported by service | Uses the amount in the usage report directly |
 
-Metric, unit and pricing source are immutable after creation. A meter with price rules cannot be deleted. You can quick-fill from **meter presets** when creating one; presets are input aids and are not bound to the meter.
+Metric, unit and pricing source are immutable after creation; a meter with price rules cannot be deleted. **Meter presets** only help fill the form and are not bound to created meters.
 
 ## Price rule timeline
 
-Prices are not edited in place: you add a new time-ranged record with start and end times while keeping old records for audit. The timeline view lays out a SKU's or meter's prices over time and supports price preview/evaluation.
+Prices are not edited in place; each change adds a new interval with explicit effective and expiry times so old records remain traceable. The timeline view spreads a SKU's or meter's prices over time and supports preview/evaluation.
 
 ## Offers
 
-- An offer contains several items; all items must belong to the **same product**;
-- Configure fixed quantity per period (monthly / yearly / custom 1–36 months) and a fixed recurring amount;
-- Offers can be withdrawn and restored: withdrawing stops new subscriptions while existing subscriptions continue on agreed terms;
+- An offer contains multiple items, all of which must belong to the **same product**;
+- Configure fixed-period quantity (monthly / yearly / custom 1–36 months) and fixed per-period amount;
+- Supports publish / withdraw: withdrawing stops new subscriptions while existing subscriptions continue under original terms;
 - Deleting an offer does not affect existing subscriptions.
 
-## Business notifications (webhook)
+## Business notifications (Webhook)
 
-Each service can configure a callback URL and credentials. Billing notifies the business service on **order paid** and **debt status change**; failed notifications can be inspected and retried from order detail.
+Each service can configure a notification endpoint and auth credentials. Billing calls the receiving service on **order payment** and **arrears status change**; failed notifications show retry state in order details and can be resent.
 
 ## Troubleshooting
 
 | Symptom | Likely cause | What to do |
 | --- | --- | --- |
-| Cannot delete product/SKU/meter | It still has SKUs or active price rules | Remove children or expire rules first |
-| Cannot save an edited ID | IDs are immutable after creation | Create a new one and withdraw/delete the old one |
-| Offer save fails | Items span multiple products | Pick items from one product only |
-| Business service receives no notifications | Notification not configured, or URL/signature mismatch | Configure notification in service settings and verify the signature formula |
+| Cannot delete product/SKU/meter | SKUs or active price rules still exist | Delete lower levels or expire rules first |
+| ID cannot be changed after creation | IDs are immutable | Create a new one and withdraw/delete the old |
+| Offer fails to save | Items span different products | Pick SKUs under one product only |
+| Business service receives no notification | Notification not configured, or endpoint/signature wrong | Configure notification in service settings and verify the signature formula |
 
 ## Related
 
-- [Overview & Tenant Accounts](/billing/admin)
-- [Billing Overview](/billing)
-- [Subscriptions & Orders](/billing/subscriptions-orders)
+- [Operations Overview](/billing/admin)
+- [Tenant Accounts](/billing/admin-tenants)
+- [Billing Center Overview](/billing)
+- [My Subscriptions](/billing/subscriptions)

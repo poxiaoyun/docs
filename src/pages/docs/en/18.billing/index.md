@@ -22,60 +22,64 @@ The tenant side (Billing Center) and the BOSS side (Operations Console) read and
 Balance changes you see here are the same ledger used by Model Gateway usage charges.
 :::
 
-## Two entry points
+## Two entry points and sidebars
 
 | Surface | Top bar / entry | Left menu |
 | --- | --- | --- |
-| Tenant · Billing Center | Top bar **Billing Center**; or **Fund Management → Fund Account** in tenant settings | Home, Expenses (My Subscriptions, Purchase Orders, Bills, Transactions), Costs (Cost Overview, Cost Analysis) |
-| BOSS · Operations Console | Top navigation **Billing Center** in BOSS | Operations Console (Operations Overview, Tenant Accounts), Product Catalog (Catalog & Pricing) |
+| Tenant · Billing Center | Top bar **Billing Center**; or **Fund Management → Fund Account** in tenant settings | Home, Enterprise Organization, **Expenses** (My Subscriptions, Purchase Orders, Bills, Transactions), **Costs** (Cost Overview, Cost Analysis) |
+| BOSS · Operations Console | Top navigation **Billing Center** in BOSS | **Operations Console** (Operations Overview, Tenant Accounts), **Product Catalog** (Catalog & Pricing) |
 
-:::info Before an account is opened only "Activate financial services" is shown
-If the tenant has not activated financial services, entering the Billing Center shows only **Activate financial services**. The full Home / Expenses / Costs menu appears after the account is opened.
+:::info Before activation only "Activate financial services" appears
+Until a tenant activates financial services, entering the Billing Center only shows the **Activate financial services** entry; the full Home, Expenses and Costs menus appear after activation. **Enterprise Organization** jumps to tenant settings and is not a Billing Center page.
 :::
 
 ## Before you start
 
-- Tenant side requires access to the tenant (tenant admin or an authorized member).
-- BOSS side requires a platform administrator account.
-- If the account is not opened yet, click **Activate financial services** on the Billing Center home.
+- The tenant side needs an account able to enter the current tenant (tenant administrator or authorized member).
+- The BOSS side needs a platform administrator account.
+- For a tenant not yet activated, click **Activate financial services** on the Billing Center home first.
 
-## Key concepts
+## Concepts
 
-| Term | Plain meaning |
+| Term | Plain explanation |
 | --- | --- |
-| Account | The tenant's fund account in the Billing Center; one account per tenant |
-| Account balance | Posted balance, including temporarily frozen funds |
-| Available balance | Money actually usable now: account balance − pre-authorized holds |
+| Account | The tenant's fund account in the Billing Center; one ledger per tenant |
+| Account balance | Posted balance, including temporarily frozen amounts |
+| Available balance | Money usable right now: account balance − pre-authorized holds |
 | Outstanding amount | Amount not yet settled |
-| Top-up | Adding funds to the account; view-only on the tenant side, performed by BOSS administrators |
-| Subscription | A recurring service entitlement (plan, bundle, etc.) that can auto-renew |
-| Purchase order | One purchase action with payment status and line items |
-| Bill | Usage and charges aggregated for a billing period |
-| Transaction | Every income or expense line, summarizable monthly or daily |
-| Cost | Spending aggregated by time, service, meter, cluster, member and other dimensions |
+| Top-up | Adds funds to the account; the tenant-side entry is disabled and only BOSS administrators can perform it |
+| Subscription | Service entitlement purchased per period (for example a plan or specification bundle), optionally auto-renewed |
+| Purchase order | One order created by each purchase action, with payment status and line items |
+| Bill | Usage and charges collected by billing period |
+| Transaction | Each income or expense line, summarized monthly or daily |
+| Cost | Spending aggregated by time, service, region, workspace, member and other dimensions |
 
 ## Page map
 
-| What you need | Where to go |
+| What you want | Where to go |
 | --- | --- |
-| Is there enough balance, how much was spent this month | [Account Home](/billing/account) |
-| What did I buy, which orders are unpaid or failed | [Subscriptions & Orders](/billing/subscriptions-orders) |
-| Why was this charged, every income/expense line | [Bills & Transactions](/billing/bills-transactions) |
-| Cost trends, expense breakdown, per-dimension analysis | [Costs Overview & Analysis](/billing/costs) |
-| Platform spend/top-ups, tenant onboarding, pricing | [Overview & Tenant Accounts](/billing/admin) / [Catalog & Pricing](/billing/admin-catalog) |
+| Is the balance enough, how much did we spend this month | [Home](/billing/account) |
+| What did I buy, which orders are unpaid or failed | [My Subscriptions](/billing/subscriptions) / [Purchase Orders](/billing/orders) |
+| Why was I charged, every income and expense line | [Bills](/billing/bills) / [Transactions](/billing/transactions) |
+| Cost trends, breakdown, per-dimension analysis | [Cost Overview](/billing/cost-overview) / [Cost Analysis](/billing/cost-analysis) |
+| Platform-wide spend/top-ups, tenant activation, catalog pricing | [Operations Overview](/billing/admin) / [Tenant Accounts](/billing/admin-tenants) / [Catalog & Pricing](/billing/admin-catalog) |
 
-## Relationship to Model Gateway billing
+## How it relates to Model Gateway billing
 
-1. Model calls generate usage; Model Gateway prices it using **Rate Plans**.
-2. When the caller has an active subscription, **plan credits** are consumed first; when credits run out or there is no subscription, the subscription's overage policy decides whether the remainder is charged to the account balance.
-3. Resulting bills, orders and transactions are all visible in the Billing Center. BOSS **Model Gateway → Tenant Billing** still keeps a per-user wallet view (top-up, adjust, refund, credit limit).
+1. Model calls produce usage, and the Model Gateway calculates charges using **rate plans**.
+2. When the caller has an active subscription, **plan credits** are deducted first; when credits run out or there is no subscription, the subscription's overage policy decides whether to charge the account balance.
+3. Bills, orders and transactions all appear here; **Model Gateway → Tenant Billing** in BOSS keeps a per-tenant view of rate plans and balances.
 
 ## Related
 
-- [Account Home](/billing/account)
-- [Subscriptions & Orders](/billing/subscriptions-orders)
-- [Bills & Transactions](/billing/bills-transactions)
-- [Costs Overview & Analysis](/billing/costs)
-- [Overview & Tenant Accounts](/billing/admin)
+- [Home](/billing/account)
+- [My Subscriptions](/billing/subscriptions)
+- [Purchase Orders](/billing/orders)
+- [Bills](/billing/bills)
+- [Transactions](/billing/transactions)
+- [Cost Overview](/billing/cost-overview)
+- [Cost Analysis](/billing/cost-analysis)
+- [Operations Overview](/billing/admin)
+- [Tenant Accounts](/billing/admin-tenants)
 - [Catalog & Pricing](/billing/admin-catalog)
 - [Model Gateway](/boss/gateway)

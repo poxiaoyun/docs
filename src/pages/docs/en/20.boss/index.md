@@ -88,7 +88,7 @@ The three dashboards share one renderer and differ only by the last address segm
 3. **Add the user to the tenant with a role**: **Account Center → Tenant Management**, click the tenant, switch to **Members** and click **Add member**.
 4. **Connect compute**: **AI Platform → Cluster Management** to add clusters, then configure **resource pools** and **resource flavors** inside the cluster. See [Rune Admin](/boss/rune-admin).
 5. **Enable clusters and grant quota**: **AI Platform → Tenant Clusters** enables a cluster for a tenant; then create quotas under the cluster's **Tenant Resources**. See [Tenant Clusters](/boss/rune-admin/tenant-clusters) and [Tenant Resources & Quota](/boss/rune-admin/tenants).
-6. **Open billing accounts**: **Billing Center → Tenant Accounts** opens financial services for tenants, and configure products and pricing. See [Billing Center operations console](/billing/admin) and [Catalog & Pricing](/billing/admin-catalog).
+6. **Open billing accounts**: **Billing Center → Tenant Accounts** opens financial services for tenants, and configure products and pricing. See [Tenant Accounts](/billing/admin-tenants) and [Catalog & Pricing](/billing/admin-catalog).
 7. **Configure sign-in and notifications**: **Account Center → System Management** for authentication policy, email and SMS providers; **Platform Alerts → Alert Channels** for where alerts are sent. See [Authentication Policy](/boss/iam/authentication-policy) and [Alert Channels](/boss/settings/alert-channels).
 8. **Configure the platform as needed**: the **Platform** group holds Platform Settings, AI Platform Settings, Moha Hub Settings, Gateway Settings and more. See [Platform](/boss/settings).
 
