@@ -18,7 +18,7 @@ tags:
 | 外部存储 | 部署在集群里的存储系统实例（存储类应用） |
 | 存储类 | 集群可用的 StorageClass |
 
-![存储管理集群硬盘：顶部是创建存储集群按钮与集群硬盘 / 外部存储 / 存储类页签，表格按节点列出磁盘数、系统盘、数据盘、预热盘与总体使用情况](/assets/screenshots/boss/rune-storage-01.png)
+![存储管理集群硬盘：顶部是创建存储集群按钮与集群硬盘 / 外部存储 / 存储类页签，表格按节点列出磁盘数、系统盘、数据盘、预热盘与总体使用情况](/assets/screenshots/boss/rune-storage-01.webp)
 
 ## 打开方式
 
@@ -53,13 +53,13 @@ tags:
 
 列出集群里作为 **storage** 类别部署的存储实例（名称、版本、状态、创建时间等），可以在这里 **创建存储集群**、编辑或删除实例。刚建好时状态可能是同步中，稍后进入运行态；创建存储卷时没有可选存储组件时来这一页补装。
 
-![存储管理外部存储：列出部署在集群里的存储实例（名称、版本、状态、创建时间），右上角可创建存储集群](/assets/screenshots/boss/rune-storage-02.png)
+![存储管理外部存储：列出部署在集群里的存储实例（名称、版本、状态、创建时间），右上角可创建存储集群](/assets/screenshots/boss/rune-storage-02.webp)
 
 ## 存储类
 
 列出集群里的 StorageClass：名称、存储类型、Provisioner、容量、配置、是否公开等，供租户创建存储卷时选择。
 
-![存储管理存储类：列出集群可用的 StorageClass，包括名称、存储类型、Provisioner、容量与是否公开等](/assets/screenshots/boss/rune-storage-03.png)
+![存储管理存储类：列出集群可用的 StorageClass，包括名称、存储类型、Provisioner、容量与是否公开等](/assets/screenshots/boss/rune-storage-03.webp)
 
 ## 常见问题
 

@@ -77,7 +77,7 @@ Get-Content ~/.ssh/id_ed25519.pub
 公钥末尾没有注释就手动填一个。
 :::
 
-![访问密钥页的 SSH 密钥区块：右侧「添加 SSH 密钥」入口，列表每行显示名称、指纹、创建时间和删除操作](/assets/screenshots/account/ssh-key-01.png)
+![访问密钥页的 SSH 密钥区块：右侧「添加 SSH 密钥」入口，列表每行显示名称、指纹、创建时间和删除操作](/assets/screenshots/account/ssh-key-01.webp)
 
 ## 结果确认
 

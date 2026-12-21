@@ -11,7 +11,7 @@ tags:
 
 **Platform Alerts** is a dedicated top-level BOSS entry that gathers built-in alerts from all clusters in one place: what is firing now, how severe it is, and how many instances and nodes are affected. Click **Platform Alerts** in the top navigation; the sidebar has **Overview / Alert Rules / Alert History / Alert Channels**.
 
-![Platform Alerts Overview: attention banner and filters on top, metric cards (firing alerts, critical, warning, resolved in 24h, affected instances, enabled rules), then the firing alert list and impact overview](/assets/screenshots/boss/platform-alerts-01.png)
+![Platform Alerts Overview: attention banner and filters on top, metric cards (firing alerts, critical, warning, resolved in 24h, affected instances, enabled rules), then the firing alert list and impact overview](/assets/screenshots/boss/platform-alerts-01.webp)
 
 ## What the overview shows
 

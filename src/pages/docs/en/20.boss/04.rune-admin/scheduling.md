@@ -53,7 +53,7 @@ A queue is like a serving window in a canteen, and the quota is how much food th
 | Queue overview | Per queue: allocated resources, cap, deserved resources, guaranteed resources, weight and priority, whether reclaim is allowed |
 | Scheduling workloads | Workload, scheduling stage, queue, Gang progress, reason and last transition time |
 
-![Scheduling view: observed-at time and refresh at the top, queue overview in the middle, scheduling workload table below](/assets/screenshots/boss/rune-scheduling-01.png)
+![Scheduling view: observed-at time and refresh at the top, queue overview in the middle, scheduling workload table below](/assets/screenshots/boss/rune-scheduling-01.webp)
 
 A queue's **priority / weight** decides the order in which it receives quota; when **reclaim allowed** is on, idle quota can be borrowed temporarily by other queues. The **scheduling stage** column is the first thing to read when troubleshooting.
 

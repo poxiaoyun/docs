@@ -36,7 +36,7 @@ The names here are fairly technical, so use this table for reference:
 
 The page opens on the **Pod** tab by default, and the top bar switches between 14 resource types.
 
-![Workloads page: a vertical strip of resource tabs (pods, nodes, deployments, stateful sets, …) with filters and a list on the right](/assets/screenshots/boss/cluster-resources-01.png)
+![Workloads page: a vertical strip of resource tabs (pods, nodes, deployments, stateful sets, …) with filters and a list on the right](/assets/screenshots/boss/cluster-resources-01.webp)
 
 The Workloads page compresses a whole set of Kubernetes resources into one page, switched by the vertical tab strip on the left. **Pods** is selected in the screenshot and the URL follows as `/resources/core/v1/pods`. The tabs you will use most are **Pods**, **Nodes**, **Deployments** and **Services**.
 

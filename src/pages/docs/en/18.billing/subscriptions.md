@@ -11,7 +11,7 @@ tags:
 
 **My Subscriptions** answers "what have I bought and should it renew". It lists only the current tenant's subscriptions, not individual order lines; each purchase action lives in [Purchase Orders](/billing/orders).
 
-![My Subscriptions list: columns for subscription, service, source resource, period amount, status, auto-renewal and paid through](/assets/screenshots/billing/subscriptions-01.png)
+![My Subscriptions list: columns for subscription, service, source resource, period amount, status, auto-renewal and paid through](/assets/screenshots/billing/subscriptions-01.webp)
 
 ## How to open it
 

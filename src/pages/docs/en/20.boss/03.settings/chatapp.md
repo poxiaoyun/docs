@@ -37,7 +37,7 @@ If you change the product title to something else, that is the name users will s
 
 3. If you only changed the text, click **Confirm** at the bottom of the card.
 
-![Gateway settings: a product title and a product description, saved with Confirm](/assets/screenshots/boss/settings-chatapp-01.png)
+![Gateway settings: a product title and a product description, saved with Confirm](/assets/screenshots/boss/settings-chatapp-01.webp)
 
 This is the shortest settings page of the lot: just **Product title** and **Product description**, saved with **Confirm**. The title is the product name shown at the top left of [AIrouter](../../15.airouter/index.md) — it reads "Model Gateway" in the demo environment.
 

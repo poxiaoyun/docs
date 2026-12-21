@@ -42,7 +42,7 @@ tags:
 
 每行的操作：**编辑**、**删除**（带确认框）；勾选多行可以批量删除；右上角有刷新。
 
-![系统应用列表：名称、版本、状态、创建时间，右上角是创建系统应用](/assets/screenshots/boss/cluster-systems-01.png)
+![系统应用列表：名称、版本、状态、创建时间，右上角是创建系统应用](/assets/screenshots/boss/cluster-systems-01.webp)
 
 ## 部署一个新的系统应用
 

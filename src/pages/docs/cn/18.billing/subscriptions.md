@@ -11,7 +11,7 @@ tags:
 
 **我的订阅**回答「我已经买了什么、还要不要续」。它只列当前租户的订阅，不包含订单明细；每笔购买动作去 [订购订单](/billing/orders)。
 
-![我的订阅列表：列为订阅、服务、来源资源、每期金额、状态、自动续费与已付费至](/assets/screenshots/billing/subscriptions-01.png)
+![我的订阅列表：列为订阅、服务、来源资源、每期金额、状态、自动续费与已付费至](/assets/screenshots/billing/subscriptions-01.webp)
 
 ## 打开方式
 

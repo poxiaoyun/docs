@@ -32,7 +32,7 @@ a third-party account is a spare key that still opens the door if the first one 
 Rebinding them happens in the row dialogs on the **General** tab; see [General](/account/iam/profile).
 :::
 
-![Account security page: the Password and authentication group (password, multi-factor authentication) and the Third-party sign-in group](/assets/screenshots/account/security-01.png)
+![Account security page: the Password and authentication group (password, multi-factor authentication) and the Third-party sign-in group](/assets/screenshots/account/security-01.webp)
 
 ## Changing the password
 

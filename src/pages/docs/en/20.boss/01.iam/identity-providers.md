@@ -54,7 +54,7 @@ Go to **Account Center → System Management → Third-party authentication**. T
 | Enable sign-in / Disable sign-in | Only shown when it changes the current state; disabling asks for confirmation and states "Disabling prevents new sign-ins without revoking existing sessions" |
 | Delete | Only shown for a **disabled** provider; the backend requires no linked accounts and no other application references |
 
-![Third-party authentication list: name, provider sign-in state and Client ID, with an add action](/assets/screenshots/boss/identity-providers-01.png)
+![Third-party authentication list: name, provider sign-in state and Client ID, with an add action](/assets/screenshots/boss/identity-providers-01.webp)
 
 ## Add a provider
 

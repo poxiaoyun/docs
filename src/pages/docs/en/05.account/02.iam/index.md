@@ -27,7 +27,7 @@ Tenant management is like the company's administration desk, changing things for
 2. Click **Personal settings** in the drawer.
 3. The page is titled **Personal settings**, with a row of four tabs underneath, starting on **General**.
 
-![Top of personal settings: title, back button and four horizontal tabs (General / Security / Access keys / Preferences)](/assets/screenshots/account/profile-01.png)
+![Top of personal settings: title, back button and four horizontal tabs (General / Security / Access keys / Preferences)](/assets/screenshots/account/profile-01.webp)
 
 ## The four tabs
 

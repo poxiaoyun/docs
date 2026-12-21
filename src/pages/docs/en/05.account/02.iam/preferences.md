@@ -25,7 +25,7 @@ Every setting here applies to you alone; colleagues keep seeing whatever they ch
 1. Click your avatar in the top-right corner → **Personal settings**.
 2. Open the **Preferences** tab.
 
-![Preferences page: the three appearance mode options, six color swatches, the language preference selector, and the Save button](/assets/screenshots/account/preferences-01.png)
+![Preferences page: the three appearance mode options, six color swatches, the language preference selector, and the Save button](/assets/screenshots/account/preferences-01.webp)
 
 ## The three settings
 

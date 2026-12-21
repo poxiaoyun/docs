@@ -11,7 +11,7 @@ tags:
 
 Cost Overview **aggregates spending by time and dimension** to answer "why did this month cost more" and "which service, region or workspace drove it". It does not list single charges; for meter/member breakdown see [Cost Analysis](/billing/cost-analysis).
 
-![Cost Overview: month-to-date and forecast cost cards above; cost trend, distribution and growth ranking below](/assets/screenshots/billing/cost-overview-01.png)
+![Cost Overview: month-to-date and forecast cost cards above; cost trend, distribution and growth ranking below](/assets/screenshots/billing/cost-overview-01.webp)
 
 ## How to open it
 

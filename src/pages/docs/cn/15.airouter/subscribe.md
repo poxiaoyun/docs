@@ -14,7 +14,7 @@ description: '想买套餐但不清楚商品、套餐档位、计费周期、自
 像给手机买流量包：商品是「流量套餐」，档位是 5G / 20G / 50G，计费周期是月包还是年包。套餐里的点数是「流量」，用完之后的超额扣费开关决定「用完是断网还是继续按量扣钱」。
 :::
 
-![订阅页：Coding Plan 商品的 Plus / Ultra / Pro 三档套餐卡片，按钮分别是「当前订阅不可变更」「你当前的套餐」「升级到此档」](/assets/screenshots/airouter/subscribe-01.png)
+![订阅页：Coding Plan 商品的 Plus / Ultra / Pro 三档套餐卡片，按钮分别是「当前订阅不可变更」「你当前的套餐」「升级到此档」](/assets/screenshots/airouter/subscribe-01.webp)
 
 ## 开始之前
 

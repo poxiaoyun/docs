@@ -50,7 +50,7 @@ Then:
 4. Type that number into **Verification Code**.
 5. Click **Bind**.
 
-![Set up authenticator dialog: scan hint, QR code, copyable setup key, verification code field and Bind button](/assets/screenshots/account/mfa-01.png)
+![Set up authenticator dialog: scan hint, QR code, copyable setup key, verification code field and Bind button](/assets/screenshots/account/mfa-01.webp)
 
 ## Save the recovery codes (do not skip this)
 

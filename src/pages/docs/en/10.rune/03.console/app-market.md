@@ -30,7 +30,7 @@ Pick a template in the market, then manage the running result in the instance li
 
 Click **Create …** at the top right of any instance list (for example **Inference Service**) to open the template picker. The recommended carousel sits at the top, with the category buttons and template cards below:
 
-![Marketplace: the recommended template carousel on top, category buttons and a grid of template cards below](/assets/screenshots/rune/app-market-01.png)
+![Marketplace: the recommended template carousel on top, category buttons and a grid of template cards below](/assets/screenshots/rune/app-market-01.webp)
 
 This market holds 50 templates; the small number after each category button is how many templates are in that category.
 

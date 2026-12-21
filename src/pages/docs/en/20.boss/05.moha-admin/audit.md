@@ -57,7 +57,7 @@ There is **no** search box for users here. To track down a particular person, na
 
 The drop-down lets you pick Model, Dataset, Image, Space, Organization, Favorite, Comments, Commit, Snapshots, Image Scans, Announcements, Banners, Mirror Sites, Members, Users, Runtime Instances, Logs, Downloads, Encryption, Rating, README and more; when unsure, leave it at **All Resources**.
 
-![Audit log: five filters (start / end date, organisation, action type, resource type) above a table of operations](/assets/screenshots/boss/moha-audit-01.png)
+![Audit log: five filters (start / end date, organisation, action type, resource type) above a table of operations](/assets/screenshots/boss/moha-audit-01.webp)
 
 The audit log is an append-only trail: who, in which organisation, performed what action on which resource, and how it turned out. **Action type** and **Resource type** are enum dropdowns, and **Export** at the top right dumps the current filtered result.
 

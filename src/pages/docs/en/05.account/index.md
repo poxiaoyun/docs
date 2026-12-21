@@ -39,7 +39,7 @@ Think of the platform as an office building: signing in is swiping your card at 
 
 The first step of the whole flow is the sign-in page:
 
-![Sign-in page: product introduction and four capability cards on the left; the sign-in card on the right with the sign-in method switch, account field, password field, terms checkbox and Login button](/assets/screenshots/account/login-01.png)
+![Sign-in page: product introduction and four capability cards on the left; the sign-in card on the right with the sign-in method switch, account field, password field, terms checkbox and Login button](/assets/screenshots/account/login-01.webp)
 
 Whether you have to pick a tenant after signing in depends on how many tenants you belong to; see [Select / Register Tenant](/account/auth/select-tenant).
 

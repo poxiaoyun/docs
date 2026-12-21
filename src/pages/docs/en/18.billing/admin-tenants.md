@@ -11,7 +11,7 @@ tags:
 
 **Tenant Accounts** lists settlement account status for every tenant on the platform. It is where platform administrators open accounts, top up tenants and inspect their bills.
 
-![Tenant Accounts list: the top has the Open account button and status tabs (Opened / In arrears / Frozen / Unopened / All tenants); the table lists account, status, available balance, outstanding amount, total consumption, time zone and opened time](/assets/screenshots/billing/admin-tenants-01.png)
+![Tenant Accounts list: the top has the Open account button and status tabs (Opened / In arrears / Frozen / Unopened / All tenants); the table lists account, status, available balance, outstanding amount, total consumption, time zone and opened time](/assets/screenshots/billing/admin-tenants-01.webp)
 
 ## How to open it
 

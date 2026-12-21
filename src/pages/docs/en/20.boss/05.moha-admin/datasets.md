@@ -63,7 +63,7 @@ Each row of the list shows:
 | Recommendation Index | The score set by an administrator; hover to see the recommendation reason |
 | Updated At | The time of the most recent change |
 
-![Dataset management: five stat cards on top, advanced search plus organisation / visibility / category filters, then the list](/assets/screenshots/boss/moha-datasets-01.png)
+![Dataset management: five stat cards on top, advanced search plus organisation / visibility / category filters, then the list](/assets/screenshots/boss/moha-datasets-01.webp)
 
 The datasets, models, images and spaces pages share one layout: five stat cards (total, capacity, public, encrypted, downloads), a filter bar and the list. The **current page only** note on the cards matters — those numbers are not a global total and change as you page through.
 

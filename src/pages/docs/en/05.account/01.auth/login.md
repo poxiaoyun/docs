@@ -28,7 +28,7 @@ On a wide screen the left side holds the brand introduction and four capability 
 The card starts with the title **Welcome to {platform title}**, followed by the method switch, the credential form,
 the agreement checkbox, and the **Login** button.
 
-![Sign-in page: platform introduction and capability cards on the left; the sign-in card on the right with the method switch, account and password fields, agreement checkbox and Login button](/assets/screenshots/account/login-01.png)
+![Sign-in page: platform introduction and capability cards on the left; the sign-in card on the right with the method switch, account and password fields, agreement checkbox and Login button](/assets/screenshots/account/login-01.webp)
 
 ## Choosing a sign-in method
 

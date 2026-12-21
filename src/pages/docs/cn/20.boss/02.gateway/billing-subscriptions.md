@@ -58,7 +58,7 @@ tags:
 
 搜索框按关键词匹配 用户 ID、昵称、套餐名、计划名，四项任一命中即可。
 
-![订阅列表：状态筛选默认「生效中」，已用点数进度条与超额扣费列](/assets/screenshots/boss/gateway-subscriptions-01.png)
+![订阅列表：状态筛选默认「生效中」，已用点数进度条与超额扣费列](/assets/screenshots/boss/gateway-subscriptions-01.webp)
 
 ## 开通订阅
 

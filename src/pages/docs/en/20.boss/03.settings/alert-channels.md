@@ -52,7 +52,7 @@ Go to **Alert channels** in the top bar. The list has three columns:
 | Edit | Opens the edit dialog |
 | Delete | Asks for confirmation; alert rules that referenced it lose this delivery target |
 
-![Alert channel list: name, type and configuration, with a create action in the top-right corner](/assets/screenshots/boss/alert-channels-01.png)
+![Alert channel list: name, type and configuration, with a create action in the top-right corner](/assets/screenshots/boss/alert-channels-01.webp)
 
 ## Add an alert channel
 

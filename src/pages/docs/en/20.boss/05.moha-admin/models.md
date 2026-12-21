@@ -64,9 +64,9 @@ Each row of the list shows:
 | Recommendation Index | The score set by an administrator; hover to see the recommendation reason |
 | Updated At | The time of the most recent change |
 
-![Model management: five stat cards (57 models, 35.36 GB, public, encrypted, downloads) above advanced search and the list](/assets/screenshots/boss/moha-models-01.png)
+![Model management: five stat cards (total models, public, encrypted, downloads, popular) above advanced search and the list](/assets/screenshots/boss/moha-models-01.webp)
 
-This is the busiest page of the Moha repository admin group (57 models, 35.36 GB in the screenshot). The three dropdowns **Organisation / Visibility / Category** stack with the **Advanced search** panel to pin down a single model.
+This is the busiest page of the Moha repository admin group. The five stat cards report the total model count (with capacity), public models, encrypted models, total downloads and popular models. The three dropdowns **Organisation / Visibility / Category** stack with the **Advanced search** panel to pin down a single model.
 
 ## Find the model you want to work on
 

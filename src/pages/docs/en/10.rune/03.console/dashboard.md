@@ -26,7 +26,7 @@ It does not drive the car; it tells you the fuel level (quota), the water temper
 
 When Workspace Overview opens, use the screenshot below to get your bearings:
 
-![Home: the attention banner and six overview cards sit on top, resource quota and average utilization in the middle, data storage and volume usage below](/assets/screenshots/rune/dashboard-01.png)
+![Home: the attention banner and six overview cards sit on top, resource quota and average utilization in the middle, data storage and volume usage below](/assets/screenshots/rune/dashboard-01.webp)
 
 The data in this screenshot comes from a demo workspace: the attention banner reads "No items need attention", meaning nothing was pending at the time. If you see a yellow banner instead, click **View details** on its right to work through the items.
 

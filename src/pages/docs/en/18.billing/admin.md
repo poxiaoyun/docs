@@ -11,7 +11,7 @@ tags:
 
 **Operations Overview** is the first page of the operations console opened from **Billing Center** in the BOSS top navigation, available to platform administrators only. It shows platform-wide money: how much came in, which tenants spend, and which tenants are unopened or in arrears.
 
-![Operations Overview: period selector and export at the top; five cards for spend, cash top-ups, granted amount, active paying tenants and total arrears, followed by daily spend/top-up trend and tenant ranking](/assets/screenshots/billing/admin-overview-01.png)
+![Operations Overview: period selector and export at the top; five cards for spend, cash top-ups, granted amount, active paying tenants and total arrears, followed by daily spend/top-up trend and tenant ranking](/assets/screenshots/billing/admin-overview-01.webp)
 
 ## How to open it
 

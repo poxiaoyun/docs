@@ -31,7 +31,7 @@ tags:
 | 标题与Logo | 平台标题、副标题、版权主体、Logo |
 | 平台头部栏配置 | 默认显示语言、文档入口、主题切换、语言切换 |
 
-![平台设置页：标题与Logo 卡片（Logo、平台标题、副标题、版权主体）与平台头部栏配置卡片](/assets/screenshots/boss/settings-platform-01.png)
+![平台设置页：标题与Logo 卡片（Logo、平台标题、副标题、版权主体）与平台头部栏配置卡片](/assets/screenshots/boss/settings-platform-01.webp)
 
 ## 设置标题与 Logo
 

@@ -66,7 +66,7 @@ Each row of the list shows:
 | Architecture | The machine architecture the image suits, X86 or ARM |
 | Updated At | The time of the most recent change |
 
-![Image management: stat cards plus organisation / visibility / category / framework filters above the list](/assets/screenshots/boss/moha-images-01.png)
+![Image management: stat cards plus organisation / visibility / category / framework filters above the list](/assets/screenshots/boss/moha-images-01.webp)
 
 The images page adds one filter dimension over its three siblings — **Framework** — because images are naturally grouped by the framework they ship (PyTorch, TensorFlow and so on). Everything else matches the models and datasets pages.
 

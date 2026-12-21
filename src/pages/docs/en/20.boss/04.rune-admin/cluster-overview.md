@@ -28,7 +28,7 @@ Cluster Status is the main dashboard you get after stepping into a "data-centre 
 **Cluster Status**, **Node Status** and **Accelerator Status** are the same dashboard page. Only the last segment of the address decides which set of monitoring charts is loaded: `basic` loads the baseline dashboard, `nodes` loads the node dashboard, `accelerator` loads the accelerator dashboard. So the three pages work exactly the same way — only the content differs.
 :::
 
-![Cluster information page: a cluster summary row (nodes, ready nodes, pods, CPU capacity) above hourly monitoring charts](/assets/screenshots/boss/cluster-overview-01.png)
+![Cluster information page: a cluster summary row (nodes, ready nodes, pods, CPU capacity) above hourly monitoring charts](/assets/screenshots/boss/cluster-overview-01.webp)
 
 This is the cluster health report: the **Cluster summary** cards give the current snapshot, the trend charts below default to a one-hour window, and the top right lets you shorten the interval or turn on automatic refresh.
 

@@ -45,7 +45,7 @@ tags:
 
 :::
 
-![动态仪表盘页：左侧 YAML 配置编辑器（顶部 Reset），右侧是按配置实时渲染的看板](/assets/screenshots/boss/cluster-dynamic-dashboard-01.png)
+![动态仪表盘页：左侧 YAML 配置编辑器（顶部 Reset），右侧是按配置实时渲染的看板](/assets/screenshots/boss/cluster-dynamic-dashboard-01.webp)
 
 这一页是个「配置驱动」的仪表盘：左边 YAML 编辑器写数据源、图表和分组，右边实时渲染。顶部的 **Reset** 用来丢弃改动，`YAML Configuration` 是编辑器标题。
 

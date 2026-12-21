@@ -31,7 +31,7 @@ Both must be satisfied before an instance can be created.
 3. Click the **cluster name** you want to inspect.
 4. Click the **Flavor** tab at the top of the page.
 
-![Cluster detail, Flavor tab: four tabs, type/resource/status filters, name/resource configuration/resource pool columns](/assets/screenshots/rune/flavor-01.png)
+![Cluster detail, Flavor tab: four tabs, type/resource/status filters, name/resource configuration/resource pool columns](/assets/screenshots/rune/flavor-01.webp)
 
 There is **no Create flavor button** on this page — flavors are not maintained on the tenant side. If a configuration is missing, ask the platform administrator.
 

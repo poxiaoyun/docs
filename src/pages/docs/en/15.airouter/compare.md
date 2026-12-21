@@ -32,7 +32,7 @@ Like interviewing two candidates: ask them the same question at once, then compa
 | Conversation columns | Middle | The left and right column each show one model's answers |
 | Shared input box | Very bottom | One input box; a message goes to both sides at once |
 
-![Comparison before selection: two stacked model lists on the far left, both columns showing "Please select a model"](/assets/screenshots/airouter/compare-01.png)
+![Comparison before selection: two stacked model lists on the far left, both columns showing "Please select a model"](/assets/screenshots/airouter/compare-01.webp)
 
 This is the page before you pick anything: two blocks stacked on the far left, the upper one labelled **Left Model** and the lower one **Right Model**; the middle has two conversation columns reading "Select the left model / Select the right model"; the input box sits at the very bottom and only activates once both models are chosen.
 
@@ -71,9 +71,9 @@ Clicking another model in one column clears that column's conversation. The othe
 | Token usage | Check the usage numbers under each answer |
 | Instruction following | Put the same System text into both **Parameter Settings** and see which obeys better |
 
-![The same question sent to deepseek-v4-flash and deepseek-v4-pro, each column showing its own reasoning and answer](/assets/screenshots/airouter/compare-02.png)
+![The same question sent to gpt-5.4 and claude-sonnet-4-6, each column showing its own answer](/assets/screenshots/airouter/compare-02.webp)
 
-Above, each column has its own model and received the same question: both headers show their model name, and both answers carry their own collapsed reasoning and token usage. The input and output lengths differ between the two models — exactly what the Comparison page is meant to reveal.
+Above, each column has its own model and received the same question: both headers show their model name, and both answers carry their own token usage. The input and output lengths differ between the two models — exactly what the Comparison page is meant to reveal.
 
 ## What is shared and what is separate
 

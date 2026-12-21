@@ -31,14 +31,14 @@ Pick from the shelf first, then manage the result in the app list.
 
 Start on the list page. This workspace already has one application container:
 
-![Application Containers list: each row shows name, application, resource flavor, status, creation time (creator in small text below) and alerts, with the create button in the top-right](/assets/screenshots/rune/app-01.png)
+![Application Containers list: each row shows name, application, resource flavor, status, creation time (creator in small text below) and alerts, with the create button in the top-right](/assets/screenshots/rune/app-01.webp)
 
 The `test-app` row is **Paused**, meaning it was stopped manually; click **Start** in the row menu whenever you need it running again.
 
 1. In the left **Compute Services** group, click **Application Containers**.
 2. Click **Create Application Containers** at the top right to open the template selection page.
 
-![App template picker: one card per template with a tool tag, a version dropdown and a Deploy button](/assets/screenshots/rune/app-02.png)
+![App template picker: one card per template with a tool tag, a version dropdown and a Deploy button](/assets/screenshots/rune/app-02.webp)
 
 3. Pick an app template, confirm the **Version**, and click **Deploy**.
 4. Fill in the basic information:

@@ -21,7 +21,7 @@ description: '模型答得太发散、太死板或被截断时，知道打开哪
 
 同一页里的两处入口（弹窗与右侧面板）改的是同一份参数，在一处改，另一处会同步，取值上限也完全一样。
 
-![在窄窗口下点对话区顶部的调参图标，弹出的参数配置窗口，含 System、Top P、Temperature、Max Tokens、Stop](/assets/screenshots/airouter/debug-01.png)
+![在窄窗口下点对话区顶部的调参图标，弹出的参数配置窗口，含 System、Top P、Temperature、Max Tokens、Stop](/assets/screenshots/airouter/debug-01.webp)
 
 上图是弹窗形态的 **参数配置**：从上到下依次是 **System**（多行）、**Top P**、**Temperature**、**Max Tokens**、**Stop**，每个滑杆右侧都有数字框，可以敲精确值。注意截图里**参数配置**窗口挡住了一部分对话区，属正常现象，关掉即可。
 
@@ -50,7 +50,7 @@ description: '模型答得太发散、太死板或被截断时，知道打开哪
 - 数字填超范围不会被悄悄改掉，而是**拦下来提示修正**：消息发不出去，并提示「请先修正生成参数中的无效数值，再发送消息。」按提示改回范围内即可。
 :::
 
-![窗口拉宽到 1536px 以上时，对话区右侧出现「模型信息」与「参数设置」面板](/assets/screenshots/airouter/debug-02.png)
+![窗口拉宽到 1536px 以上时，对话区右侧出现「模型信息」与「参数设置」面板](/assets/screenshots/airouter/debug-02.webp)
 
 窗口拉宽后右侧会自动出现 **模型信息** + **参数设置** 两块。面板里只有 `Temperature`、`Max Tokens`、`Top P` 三个滑杆，`System` 与 `Stop` 收在底部的 **更多参数** 里；密钥则用面板顶部的 **API 密钥 / 访问凭证** 下拉框切换。和弹窗改的是同一份参数，改一处另一处同步。
 

@@ -47,7 +47,7 @@ The word list tells you "there is contraband in the bag"; the policy tells you w
 
 There is a single filter, **Enabled**, with Enabled / Disabled values, and **no search box**. The row menu offers **Enable**, **Disable**, **Edit** and **Delete**.
 
-![Policy list: policy name, trigger condition, action, priority, status, updated at](/assets/screenshots/boss/gateway-policy-01.png)
+![Policy list: policy name, trigger condition, action, priority, status, updated at](/assets/screenshots/boss/gateway-policy-01.webp)
 
 One row is one rule: **Trigger Condition** is the score threshold (here `≥ 50`) and **Action** is what happens on a match (here Block). Status is a label, so switching it means using **Enable** or **Disable** in the row menu.
 

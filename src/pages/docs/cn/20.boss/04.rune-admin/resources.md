@@ -37,7 +37,7 @@ tags:
 
 页面默认落在 **容器组** 标签，顶部可切换 14 类资源。
 
-![工作负载页：左侧一竖排资源标签（容器组、节点、无状态服务、有状态服务…存储卷），右侧是筛选与列表](/assets/screenshots/boss/cluster-resources-01.png)
+![工作负载页：左侧一竖排资源标签（容器组、节点、无状态服务、有状态服务…存储卷），右侧是筛选与列表](/assets/screenshots/boss/cluster-resources-01.webp)
 
 工作负载页把一整套 Kubernetes 资源收在一个页面里，靠左边那一竖排标签切换。截图里选中的是 **容器组**，URL 也随之变成 `/resources/core/v1/pods`。常用的几个是 **容器组**（排查 Pod）、**节点**、**无状态服务**（Deployment）、**服务**（Service）。
 

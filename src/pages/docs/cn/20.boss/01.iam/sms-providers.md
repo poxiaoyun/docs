@@ -46,7 +46,7 @@ tags:
 
 行操作有 **编辑** 和 **删除**；**已分配用途的服务不能删除**，需要先清空用途。
 
-![短信服务列表：名称、发送用途、短信平台](/assets/screenshots/boss/sms-providers-01.png)
+![短信服务列表：名称、发送用途、短信平台](/assets/screenshots/boss/sms-providers-01.webp)
 
 ## 新建一个短信服务
 

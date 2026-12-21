@@ -48,7 +48,7 @@ Four clickable stat cards sit at the top, each showing a count:
 
 Clicking a card filters the list below by that state, and the selected card is highlighted. Switching state means switching cards; there is no extra dropdown.
 
-![Pricing exceptions: four status cards on top (Price missing selected by default), list and Reprice action below](/assets/screenshots/boss/gateway-usage-events-01.png)
+![Pricing exceptions: four status cards on top (Price missing selected by default), list and Reprice action below](/assets/screenshots/boss/gateway-usage-events-01.webp)
 
 :::info This page has no search box
 The list can only be switched by state, not searched by user or model. To find one person's exceptions, scan the **User** column, or trace their recent calls in [Call Logs](/boss/gateway/audit).

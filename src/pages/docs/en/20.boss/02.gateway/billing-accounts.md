@@ -11,7 +11,7 @@ tags:
 
 **Tenant Billing** shows gateway billing information by **Billing organization (tenant)**: which users belong to the tenant, which rate plan it currently uses, and its account balance. Rate plans and overage policy belong to the tenant; money stays with Billing.
 
-![Tenant Billing list: columns for account, users, rate plan and balance, with Assign rate plan in the row menu](/assets/screenshots/boss/gateway-billing-accounts-01.png)
+![Tenant Billing list: columns for account, users, rate plan and balance, with Assign rate plan in the row menu](/assets/screenshots/boss/gateway-billing-accounts-01.webp)
 
 ## How to open it
 

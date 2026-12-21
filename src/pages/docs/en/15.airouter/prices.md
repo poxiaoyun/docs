@@ -14,7 +14,7 @@ The description at the top of the page is blunt — "Model prices from the rate 
 Like a staff price list: the tags are printed centrally, but the copy in your hands shows "the price your department negotiated". **Prices** is your copy.
 :::
 
-![Prices page: the note "Shows model prices from the rate plan linked to your account in the operations platform", with input / output / cache-read / cache-write / per-call price per model](/assets/screenshots/airouter/prices-01.png)
+![Prices page: the note "Shows model prices from the rate plan linked to your account in the operations platform", with input / output / cache-read / cache-write / per-call price per model](/assets/screenshots/airouter/prices-01.webp)
 
 ## Before you start
 

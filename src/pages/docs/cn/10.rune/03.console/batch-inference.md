@@ -45,7 +45,7 @@ tags:
 
 左侧 **工作台** 分组里点 **批量推理**。页面顶部是标题和 **刷新**，下面是筛选条和任务表格。
 
-![批量推理列表：状态与任务类型筛选、五列表格、右上角「创建任务」](/assets/screenshots/rune/batch-inference-01.png)
+![批量推理列表：状态与任务类型筛选、五列表格、右上角「创建任务」](/assets/screenshots/rune/batch-inference-01.webp)
 
 | 列 | 看什么 |
 | --- | --- |

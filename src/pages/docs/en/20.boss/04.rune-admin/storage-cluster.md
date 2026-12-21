@@ -18,7 +18,7 @@ tags:
 | External storage | Storage system instances deployed in the cluster (storage-class apps) |
 | Storage classes | StorageClasses available in the cluster |
 
-![Storage Management cluster disks: Create storage cluster button and Cluster disks / External storage / Storage classes tabs at the top; per-node table lists disk count, system, data and warmup disks plus overall usage](/assets/screenshots/boss/rune-storage-01.png)
+![Storage Management cluster disks: Create storage cluster button and Cluster disks / External storage / Storage classes tabs at the top; per-node table lists disk count, system, data and warmup disks plus overall usage](/assets/screenshots/boss/rune-storage-01.webp)
 
 ## How to open it
 
@@ -53,13 +53,13 @@ Warmup tasks use it as local cache storage and may overwrite existing data. If d
 
 Lists storage instances deployed under the **storage** category (name, version, status, created time) and allows **Create storage cluster**, edit and delete. New instances may show syncing briefly before running; come here when no storage component is available while creating a volume.
 
-![Storage Management external storage: storage instances deployed in the cluster (name, version, status, created time); Create storage cluster at the top right](/assets/screenshots/boss/rune-storage-02.png)
+![Storage Management external storage: storage instances deployed in the cluster (name, version, status, created time); Create storage cluster at the top right](/assets/screenshots/boss/rune-storage-02.webp)
 
 ## Storage classes
 
 Lists cluster StorageClasses: name, storage type, provisioner, capacity, config, public flag and more, used by tenants when creating volumes.
 
-![Storage Management storage classes: StorageClasses available in the cluster with name, storage type, provisioner, capacity and public flag](/assets/screenshots/boss/rune-storage-03.png)
+![Storage Management storage classes: StorageClasses available in the cluster with name, storage type, provisioner, capacity and public flag](/assets/screenshots/boss/rune-storage-03.webp)
 
 ## Troubleshooting
 

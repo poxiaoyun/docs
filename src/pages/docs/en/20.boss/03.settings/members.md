@@ -36,7 +36,7 @@ Each row shows:
 
 On the right of each row there are **Edit** and **Delete** actions; selecting several rows also enables bulk deletion, and every deletion asks for confirmation.
 
-![System members list: username, email, role and join time](/assets/screenshots/boss/settings-members-01.png)
+![System members list: username, email, role and join time](/assets/screenshots/boss/settings-members-01.webp)
 
 System members are the people who administer the platform, a far wider scope than tenant membership. The **Role** column holds platform-level values such as `Viewer`, `Developer` and `service-integration`, which are a different set from tenant roles. Email addresses are blurred.
 

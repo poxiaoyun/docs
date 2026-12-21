@@ -11,7 +11,7 @@ tags:
 
 **租户计费** 按 **Billing 组织（租户）** 展示网关侧计费信息：这个租户有哪些用户、当前用哪份费率方案、账户余额是多少。费率和超额策略属于租户，资金仍由 Billing 管理。
 
-![租户计费列表：按账户、用户、费率方案、余额四列展示，行末可绑定费率方案](/assets/screenshots/boss/gateway-billing-accounts-01.png)
+![租户计费列表：按账户、用户、费率方案、余额四列展示，行末可绑定费率方案](/assets/screenshots/boss/gateway-billing-accounts-01.webp)
 
 ## 打开方式
 

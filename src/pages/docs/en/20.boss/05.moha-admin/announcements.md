@@ -30,7 +30,7 @@ When a user opens the Moha Hub home page, there is an Announcements card on the 
 
 Announcements whose **Invalid Date** has passed are **greyed out entirely**, meaning they no longer show.
 
-![Announcements list: title, content, start time and end time](/assets/screenshots/boss/moha-announcements-01.png)
+![Announcements list: title, content, start time and end time](/assets/screenshots/boss/moha-announcements-01.webp)
 
 Four columns, and the last two do the real work — **start** and **end** together decide when the announcement shows up on users' Moha Hub. Outside that window it hides itself, with no manual unpublishing needed.
 

@@ -45,7 +45,7 @@ description: 把一个 Kubernetes 集群接入平台：填 kubeconfig、测试�
 | 编辑 | 进入编辑页 |
 | 删除 | 删除集群，会弹确认框 |
 
-![集群管理列表：名称、版本、上线状态、连接状态、创建时间](/assets/screenshots/boss/cluster-list-01.png)
+![集群管理列表：名称、版本、上线状态、连接状态、创建时间](/assets/screenshots/boss/cluster-list-01.webp)
 
 列表里只有两个集群，但五个字段都要看懂：**上线状态** 是「已上线 / 已下线」（决定租户能不能用），**连接状态** 是「已连接 / 未连接」（决定平台管不管得到）。截图里 Beijing A 是「已下线 + 已连接」——接入成功但没放给租户用，这正是刚接入还没上线时的样子。
 
@@ -81,7 +81,7 @@ kubeconfig 里含有访问该集群的凭证。建议为平台单独创建一个
 
 :::
 
-![「创建集群」表单：名称、ID、描述、kubeconfig，以及测试连接按钮](/assets/screenshots/boss/cluster-create-01.png)
+![「创建集群」表单：名称、ID、描述、kubeconfig，以及测试连接按钮](/assets/screenshots/boss/cluster-create-01.webp)
 
 表单只有四项，其中 **kubeconfig** 是必填的一大段 YAML。填完先点 **测试连接** 验证凭据能不能通，通过了再点 **确定**；**ID** 留空会按名称自动生成。
 
@@ -170,7 +170,7 @@ kubectl top nodes
 - **调度视图** 看任务卡在哪，**调度器管理** 改调度策略，详见 [调度视图](/boss/rune-admin/scheduling) 与 [调度器管理](/boss/rune-admin/schedulers)。
 - **日志管理** 查日志，**告警** 配告警规则，详见 [日志管理](/boss/rune-admin/logs) 与 [告警](/boss/rune-admin/alerts)。
 
-![集群详情里的「租户资源」子页：按租户列出配额类型、型号、资源池与已用 / 总量](/assets/screenshots/boss/cluster-quotas-01.png)
+![集群详情里的「租户资源」子页：按租户列出配额类型、型号、资源池与已用 / 总量](/assets/screenshots/boss/cluster-quotas-01.webp)
 
 集群侧的这一页是按**租户**看配额的横切面：同一份配额数据在 **租户资源** 里从集群看，在 **租户集群** 里从租户看。截图里 `tenant-4k70tg` 的 CPU 配额是 `0 / 4`，表示还没用掉。
 

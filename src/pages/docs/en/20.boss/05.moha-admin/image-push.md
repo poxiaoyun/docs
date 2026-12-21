@@ -11,7 +11,7 @@ tags:
 
 **Image Push** is a Moha Hub system setting: per-tenant configuration for the default visibility of images auto-created through the container image push flow. The page reuses the tenant management entity and only maintains image push settings.
 
-![Image Push list: per-tenant name, auto-create switch, image visibility (editable) and status](/assets/screenshots/boss/moha-image-push-01.png)
+![Image Push list: per-tenant name, auto-create switch, image visibility (editable) and status](/assets/screenshots/boss/moha-image-push-01.webp)
 
 ## How to open it
 

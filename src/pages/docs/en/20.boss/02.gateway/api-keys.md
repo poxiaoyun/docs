@@ -48,7 +48,7 @@ Above the list there is a **search box** and an **Owner** filter (type at least 
 The list shows the first 6 characters and masks the rest with 12 asterisks. The **copy button** copies the **full key**, so do not share screenshots of this page carelessly.
 :::
 
-![API key list: name, API key, status, owner, RPM, TPM(K), access IP allowlist, expiry](/assets/screenshots/boss/gateway-token-01.png)
+![API key list: name, API key, status, owner, RPM, TPM(K), access IP allowlist, expiry](/assets/screenshots/boss/gateway-token-01.webp)
 
 The key list in BOSS looks almost identical to a normal user's [API keys](../../15.airouter/token.md), with one extra column: **Owner** — because this page covers the whole platform and you need to see whose key each one is.
 
@@ -69,7 +69,7 @@ The key list in BOSS looks almost identical to a normal user's [API keys](../../
 
 3. Click **Confirm**. You return to the list on success.
 
-![Create API key form: name, owner, RPM, TPM(K), access IP allowlist](/assets/screenshots/boss/gateway-token-02.png)
+![Create API key form: name, owner, RPM, TPM(K), access IP allowlist](/assets/screenshots/boss/gateway-token-02.webp)
 
 Compared with the user-facing form, this one adds a required **Owner**; every other field (name, RPM, TPM(K), access IP allowlist, never expires) means exactly the same.
 

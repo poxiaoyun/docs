@@ -26,7 +26,7 @@ description: 维护魔哈 Hub 首页公告：新建、编辑富文本内容、�
 
 已经过了「失效时间」的公告会**整行变灰**，表示它已经不再展示了。
 
-![公告列表：标题、内容、生效时间、失效时间](/assets/screenshots/boss/moha-announcements-01.png)
+![公告列表：标题、内容、生效时间、失效时间](/assets/screenshots/boss/moha-announcements-01.webp)
 
 公告列表只有四列，重点是最后两列——**生效时间** 与 **失效时间** 一起决定这条公告什么时候出现在用户的魔哈 Hub 上。时间没到或已过期，公告会自动隐藏，不用手动下架。
 

@@ -52,7 +52,7 @@ tags:
 | 编辑 | 打开编辑弹窗 |
 | 删除 | 带确认框；删除后引用它的告警规则就少了这个通知出口 |
 
-![告警渠道列表：名称、类型、配置，右上角创建入口](/assets/screenshots/boss/alert-channels-01.png)
+![告警渠道列表：名称、类型、配置，右上角创建入口](/assets/screenshots/boss/alert-channels-01.webp)
 
 ## 添加告警渠道
 

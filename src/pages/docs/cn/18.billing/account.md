@@ -11,7 +11,7 @@ tags:
 
 首页回答两个问题：**现在账上还有多少钱**，以及**这一年的钱花到哪去了**。它是租户侧费用中心的第一个页面，路径为 `/billing/tenants/:tenant/accounts`。
 
-![首页：左侧是费用中心导航，右侧上方是可用余额与账簿元数据，下方是费用总览走势](/assets/screenshots/billing/account-01.png)
+![首页：左侧是费用中心导航，右侧上方是可用余额与账簿元数据，下方是费用总览走势](/assets/screenshots/billing/account-01.webp)
 
 ## 在哪里打开
 

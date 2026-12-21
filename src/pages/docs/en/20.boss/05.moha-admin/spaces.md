@@ -77,7 +77,7 @@ The values Running Status can take (the same names users see on the Space detail
 | Installed | The component has finished installing |
 | Unknown | The status cannot be read at the moment |
 
-![Space management: stat cards plus organisation / visibility / domain / scenario filters above the list](/assets/screenshots/boss/moha-spaces-01.png)
+![Space management: stat cards plus organisation / visibility / domain / scenario filters above the list](/assets/screenshots/boss/moha-spaces-01.webp)
 
 The spaces page filters by **Domain** and **Scenario** — application-context tags specific to Spaces, not the categories used by models and datasets. The screenshot shows 32 spaces, the second-largest group in this section.
 

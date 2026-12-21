@@ -31,7 +31,7 @@ one tenant, the second step happens automatically and it looks like a single ste
 
 When you belong to several tenants, this is what the step after signing in looks like:
 
-![Tenant selection page: a card greeting "Hi Admin, select your tenant", then the tenant dropdown, the Enter Platform button, the create-tenant entry and a sign-out link](/assets/screenshots/account/select-tenant-01.png)
+![Tenant selection page: a card greeting "Hi Admin, select your tenant", then the tenant dropdown, the Enter Platform button, the create-tenant entry and a sign-out link](/assets/screenshots/account/select-tenant-01.webp)
 
 Besides the **Tenant** dropdown and **Enter Platform**, there is a fallback: if you have no tenant at all,
 click **Create Tenant** to open one for yourself.

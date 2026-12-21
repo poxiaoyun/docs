@@ -21,7 +21,7 @@ The whole thing takes about 15 minutes. You only need a browser and a terminal �
 
 :::
 
-![The Moha home page you land on after signing in — the starting point of this path](/assets/screenshots/moha/home-overview-01.png)
+![The Moha home page you land on after signing in — the starting point of this path](/assets/screenshots/moha/home-overview-01.webp)
 
 The three pages below form one continuous checklist: prepare the account and the client (Quick start), locate your personal settings (Account settings), then get hold of the access token (Access tokens). After those three steps the command line can download your first model.
 

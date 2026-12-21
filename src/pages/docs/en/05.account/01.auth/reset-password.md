@@ -27,7 +27,7 @@ For what to do instead, read the next section.
 | Notice | **Self-service password recovery is not available. Contact your platform administrator to reset your password, or return to sign in using an enabled code or third-party method.** |
 | Link | **Back to login** |
 
-![Reset password page: title, one-line notice that self-service recovery is unavailable, and the back-to-login link](/assets/screenshots/account/reset-password-01.png)
+![Reset password page: title, one-line notice that self-service recovery is unavailable, and the back-to-login link](/assets/screenshots/account/reset-password-01.webp)
 
 :::info Why the page still exists
 The link is kept so that, if you click it by mistake, you are told plainly that self-service reset is not offered

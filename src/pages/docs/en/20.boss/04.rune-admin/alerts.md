@@ -66,7 +66,7 @@ Actions on each row:
 | Edit alert rule | Open the rule dialog to change parameters and channels |
 | Delete | Asks for confirmation; afterwards the template can be used for a new rule |
 
-![Alerts page: rule table and the add-alert-rule button above, alert history below](/assets/screenshots/boss/rune-alerts-01.png)
+![Alerts page: rule table and the add-alert-rule button above, alert history below](/assets/screenshots/boss/rune-alerts-01.webp)
 
 ## Add an alert rule
 

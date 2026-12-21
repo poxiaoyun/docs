@@ -49,7 +49,7 @@ The bottom card decides how the Spaces feature is reached — get the access mod
 
 3. For text-only changes, click **OK** at the bottom of the card.
 
-![Moha Hub Settings: the Title and Logo card and the space configuration card with access mode, domain / IP and TLS credentials](/assets/screenshots/boss/settings-moha-01.png)
+![Moha Hub Settings: the Title and Logo card and the space configuration card with access mode, domain / IP and TLS credentials](/assets/screenshots/boss/settings-moha-01.webp)
 
 This page adds a **Space configuration** section compared with Platform Settings: pick the access mode first, then decide the domain and certificate. Each card has its own **OK** button.
 

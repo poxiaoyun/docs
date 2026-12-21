@@ -11,7 +11,7 @@ tags:
 
 The Performance Dashboard watches **how the gateway itself performs**: request throughput, success rate, time to first token, where errors occur, and whether Redis, the database or async queues are under pressure. Unlike the [Operations Dashboard](/boss/gateway/operations-dashboard), which tracks usage and revenue, this page tracks system performance.
 
-![Performance Dashboard: time range and auto refresh at the top, followed by RPM / TPM / TCM / success rate / TTFT P95 / sensitive-word hits / in-flight requests cards, then latency, requests and error rate, token and tool-call trends](/assets/screenshots/boss/gateway-operations-01.png)
+![Performance Dashboard: time range and auto refresh at the top, followed by RPM / TPM / TCM / success rate / TTFT P95 / sensitive-word hits / in-flight requests cards, then latency, requests and error rate, token and tool-call trends](/assets/screenshots/boss/gateway-operations-01.webp)
 
 ## How to open it
 

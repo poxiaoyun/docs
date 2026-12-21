@@ -58,7 +58,7 @@ There are two filters:
 
 The search box matches user ID, nickname, plan name and program name — any one of them counts as a hit.
 
-![Subscription list: status filter defaults to Active, credit usage bar and overage charge column](/assets/screenshots/boss/gateway-subscriptions-01.png)
+![Subscription list: status filter defaults to Active, credit usage bar and overage charge column](/assets/screenshots/boss/gateway-subscriptions-01.webp)
 
 ## Granting a subscription
 

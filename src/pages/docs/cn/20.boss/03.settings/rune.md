@@ -55,7 +55,7 @@ tags:
 Moha 地址、KMS 地址是平台内部调用这两个服务用的，填错会导致相关功能不可用。地址要写成平台服务端能访问到的完整地址。
 :::
 
-![智算平台设置：Logo、产品标题、产品描述、Moha 地址与 KMS 地址](/assets/screenshots/boss/settings-rune-01.png)
+![智算平台设置：Logo、产品标题、产品描述、Moha 地址与 KMS 地址](/assets/screenshots/boss/settings-rune-01.webp)
 
 ## 结果确认
 

@@ -45,7 +45,7 @@ Go to **Account Center → Tenant Management**. The list has these columns:
 
 Each row offers **Edit**, plus **Disable** / **Enable**.
 
-![Tenant management list: name, email, member count, status and creation time](/assets/screenshots/boss/tenant-list-01.png)
+![Tenant management list: name, email, member count, status and creation time](/assets/screenshots/boss/tenant-list-01.webp)
 
 The list is a single table with five fields. Email addresses are blurred here because screenshots ship with the docs; the live page shows the full address.
 
@@ -68,7 +68,7 @@ The list is a single table with five fields. Email addresses are blurred here be
 The ID is the tenant's unique identifier. You may set it during creation, but it is **locked afterwards** and cannot be edited. Decide before you create.
 :::
 
-![Add Tenant form: name, ID, email, mobile number and description](/assets/screenshots/boss/tenant-create-01.png)
+![Add Tenant form: name, ID, email, mobile number and description](/assets/screenshots/boss/tenant-create-01.webp)
 
 The form has five fields: **Name**, **ID** (auto-generated when empty), **Email**, **Mobile Number** and **Description**. Email and mobile number may both be empty.
 
@@ -149,7 +149,7 @@ Opening a tenant shows exactly two tabs: **Basic Info** and **Members**.
 
 A single profile card showing **Avatar**, **ID**, **Tenant Name**, **Email**, **Mobile Number** and **Created At**. **ID** is the read-only tenant identifier (the same value that appears in the URL); tenant name, email and mobile number each have an **Edit** action on the right for in-place editing.
 
-![Tenant details, Basic Info tab: avatar, ID, tenant name, email, mobile number and created at, with an Edit action on the name/email/mobile rows](/assets/screenshots/boss/iam-tenant-detail-01.png)
+![Tenant details, Basic Info tab: avatar, ID, tenant name, email, mobile number and created at, with an Edit action on the name/email/mobile rows](/assets/screenshots/boss/iam-tenant-detail-01.webp)
 
 :::info No quota or workspaces here
 Quota, flavor access and workspaces are all cluster-scoped. Go to **AI Platform → Cluster Management**, open the cluster, then enter **Tenant Resources** and open this tenant.
@@ -159,7 +159,7 @@ Quota, flavor access and workspaces are all cluster-scoped. Go to **AI Platform 
 
 The member list has four columns: **Username**, **Email**, **Role** and **Joined At**. Each row can be **edited** (role only) or **deleted**; selecting several rows enables bulk deletion, and every deletion asks for confirmation.
 
-![Tenant member list: username, email, role and joined at](/assets/screenshots/boss/tenant-members-01.png)
+![Tenant member list: username, email, role and joined at](/assets/screenshots/boss/tenant-members-01.webp)
 
 All three roles appear in the screenshot: **Administrator**, **Developer** and **Member**.
 

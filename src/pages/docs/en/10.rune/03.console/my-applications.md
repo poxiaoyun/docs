@@ -19,7 +19,7 @@ tags:
 
 :::
 
-![My Applications list: three guide cards for packaging, uploading for review and deploying apps, followed by category/sort filters and columns for name, tenant, latest public version, category, visibility, recommendation score and created time](/assets/screenshots/rune/my-applications-01.png)
+![My Applications list: three guide cards for packaging, uploading for review and deploying apps, followed by category/sort filters and columns for name, tenant, latest public version, category, visibility, recommendation score and created time](/assets/screenshots/rune/my-applications-01.webp)
 
 ## Before you start
 

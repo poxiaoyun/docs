@@ -45,7 +45,7 @@ The actions on each row:
 | Edit | Open the edit page |
 | Delete | Delete the cluster; a confirmation dialog appears |
 
-![Cluster management list: name, version, publish state, connection state and creation time](/assets/screenshots/boss/cluster-list-01.png)
+![Cluster management list: name, version, publish state, connection state and creation time](/assets/screenshots/boss/cluster-list-01.webp)
 
 Only two clusters here, but all five columns matter: **Publish state** is published or unpublished (whether tenants may use it) and **Connection state** is connected or not (whether the platform can reach it). Beijing A reads "unpublished + connected" — onboarded but not yet opened to tenants, exactly what a fresh cluster looks like.
 
@@ -81,7 +81,7 @@ There is **no** "Test Connection" in the action column of the list — it only a
 
 :::
 
-![The Create cluster form: name, ID, description, kubeconfig, and a connection test button](/assets/screenshots/boss/cluster-create-01.png)
+![The Create cluster form: name, ID, description, kubeconfig, and a connection test button](/assets/screenshots/boss/cluster-create-01.webp)
 
 Four fields, of which **kubeconfig** is a required block of YAML. Press **Test connection** first to prove the credentials work, then **Confirm**. Leaving **ID** empty generates one from the name.
 
@@ -170,7 +170,7 @@ Among them:
 - **Scheduling** shows where workloads are stuck and **Scheduler Management** changes the policy — see [Scheduling](/boss/rune-admin/scheduling) and [Scheduler Management](/boss/rune-admin/schedulers).
 - **Log Management** queries logs and **Alerts** configures alert rules — see [Log Management](/boss/rune-admin/logs) and [Alerts](/boss/rune-admin/alerts).
 
-![The Tenant Resources sub-page inside a cluster: quota type, model, resource pool and used / total, per tenant](/assets/screenshots/boss/cluster-quotas-01.png)
+![The Tenant Resources sub-page inside a cluster: quota type, model, resource pool and used / total, per tenant](/assets/screenshots/boss/cluster-quotas-01.webp)
 
 This cluster-side view slices quotas **by tenant**: the same data is organised by cluster under **Tenant Resources** and by tenant under **Tenant Clusters**. `tenant-4k70tg` shows a CPU quota of `0 / 4`, meaning nothing consumed yet.
 

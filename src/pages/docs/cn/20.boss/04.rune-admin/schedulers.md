@@ -42,7 +42,7 @@ tags:
 | 中间 **插件** 区 | 插件按「插件层」分组，可拖动调整顺序 |
 | 右上角 | **预览**、**刷新**、**保存** |
 
-![调度器管理页：左侧可选自定义配置或推荐配置，右侧分为流程与插件两段](/assets/screenshots/boss/cluster-schedulers-01.png)
+![调度器管理页：左侧可选自定义配置或推荐配置，右侧分为流程与插件两段](/assets/screenshots/boss/cluster-schedulers-01.webp)
 
 每一项都能单独展开看它的作用。右上角 **预览** 看一眼改动后的完整配置，确认无误再点 **保存**。改之前建议先切到 **推荐配置** 对照默认值。
 
@@ -81,7 +81,7 @@ tags:
 | 保护 PVC Pod | 开启后挂载持久化卷的 Pod 不会被驱逐 |
 | 排除命名空间 | 多个命名空间用逗号分隔，这些空间中的 Pod 不会被驱逐 |
 
-![碎片整理调度器：未部署 descheduler 时显示空态与部署入口，部署后可配置触发模式、节点、资源阈值与排除命名空间](/assets/screenshots/boss/cluster-schedulers-defrag-01.png)
+![碎片整理调度器：未部署 descheduler 时显示空态与部署入口，部署后可配置触发模式、节点、资源阈值与排除命名空间](/assets/screenshots/boss/cluster-schedulers-defrag-01.webp)
 
 页面提供 **预览**（看将要提交的配置）与 **保存**；未部署 descheduler 时会提示先部署，版本低于 0.36 不支持 HighNodeUtilization 策略。
 

@@ -11,7 +11,7 @@ tags:
 
 The Channel Dashboard lays out every **channel** behind the gateway: who is healthy, how traffic is distributed, where fallbacks flow, whether session affinity is on, and whether a channel can actually connect.
 
-![Channel Dashboard: overview/channel details switch, time range and auto refresh at the top; cards for total, active, abnormal, idle/disabled channels, current routing policy, session affinity and target model; below are load balancing and affinity/fallback flow](/assets/screenshots/boss/gateway-channel-dashboard-01.png)
+![Channel Dashboard: overview/channel details switch, time range and auto refresh at the top; cards for total, active, abnormal, idle/disabled channels, current routing policy, session affinity and target model; below are load balancing and affinity/fallback flow](/assets/screenshots/boss/gateway-channel-dashboard-01.webp)
 
 ## How to open it
 

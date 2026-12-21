@@ -46,7 +46,7 @@ Go to **Account Center → User Management**. The list has these columns:
 
 Row actions live under "More": **Reset Password**, **Edit** and **Delete**. Selecting several rows enables **Batch Delete Users**.
 
-![User management list: username, email, phone number, MFA enabled and creation time](/assets/screenshots/boss/user-list-01.png)
+![User management list: username, email, phone number, MFA enabled and creation time](/assets/screenshots/boss/user-list-01.webp)
 
 The user list has five columns. The **Username** cell holds two lines: the short name on top is what the user signs in with, the line below is the display nickname. **MFA enabled** reading "No" means the user has not bound an authenticator yet. The email and phone columns are blurred.
 
@@ -65,7 +65,7 @@ The user list has five columns. The **Username** cell holds two lines: the short
 
 4. Click **OK**.
 
-![Add User form: username, nickname, email and mobile number](/assets/screenshots/boss/user-create-01.png)
+![Add User form: username, nickname, email and mobile number](/assets/screenshots/boss/user-create-01.webp)
 
 The form has only four fields. **Username** is required; **Nickname**, **Email** and **Mobile Number** are optional — leaving them empty does not block creation, but anything you do fill in must be valid.
 

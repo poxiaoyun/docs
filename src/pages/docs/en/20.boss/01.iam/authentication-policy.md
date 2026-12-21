@@ -30,7 +30,7 @@ Go to **Account Center → System Management → Authentication policy**. The pa
 
 Below each card a summary line states the current setting, for example "Local login methods disabled" or "Minimum length: 8".
 
-![Authentication policy: four cards for login and signup, password rules, MFA and login captcha, each with an edit action](/assets/screenshots/boss/auth-policy-01.png)
+![Authentication policy: four cards for login and signup, password rules, MFA and login captcha, each with an edit action](/assets/screenshots/boss/auth-policy-01.webp)
 
 ## Before you start
 

@@ -45,7 +45,7 @@ Accelerator Status gathers the monitoring dashboards whose **name or title conta
 | Model distribution | How busy or idle devices of a given model are |
 | Power and temperature | Whether values are near the limit or at thermal risk |
 
-![Accelerator status page: five summary cards above utilisation, memory and power trend charts](/assets/screenshots/boss/cluster-gpu-01.png)
+![Accelerator status page: five summary cards above utilisation, memory and power trend charts](/assets/screenshots/boss/cluster-gpu-01.webp)
 
 The top of the page holds summary cards (for example total NPUs, node count, average utilisation, average memory usage, total cluster power), with trend charts below. If the page is all zeros or shows no cards, that usually means **this cluster simply has no such cards** — the page is not broken.
 

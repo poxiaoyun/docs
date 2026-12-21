@@ -47,7 +47,7 @@ tags:
 
 右上角新建。行操作有 **编辑** 和 **删除**；**只有「未分配用途」的服务才能删除**——已经承担发送任务的服务删不掉，需要先清空它的用途。
 
-![邮件服务列表：名称、发送用途、SMTP 主机、发件邮箱](/assets/screenshots/boss/email-providers-01.png)
+![邮件服务列表：名称、发送用途、SMTP 主机、发件邮箱](/assets/screenshots/boss/email-providers-01.webp)
 
 ## 新建一个邮件服务
 
