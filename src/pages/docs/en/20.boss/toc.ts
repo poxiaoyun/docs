@@ -1,17 +1,20 @@
 import type { DocsSidebarSection } from '../../toc';
 
 // ----------------------------------------------------------------------
-// Categories mirror the real Boss console sidebar
-// (packages/shared/src/routes/navs/boss/boss.tsx + locales/langs/*/navbar.json).
+// Categories mirror the real BOSS top navigation and each area's sidebar
+// groups (packages/shared/src/routes/navs/boss/boss.tsx + locales/langs/*/navbar.json).
+// Order follows the BOSS top bar: Home → AI Platform → Moha Hub → Model Gateway →
+// Account Center / System Management → Platform → Platform Alerts
+// (Billing Center is its own docs section).
 // Same conventions as 10.rune/toc.ts: subheader is the product group label,
-// landing pages come first and differ from the group label, path prefixes use
-// children, each section has at least one product-bearing item, and every
-// top-level item carries an icon.
+// nested groups are written as "Product · Group", landing pages come first,
+// each section has at least one product-bearing item, and every top-level
+// item carries a unique icon within its section.
 // ----------------------------------------------------------------------
 
 export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
   {
-    subheader: 'BOSS Console',
+    subheader: 'BOSS Operations Platform',
     items: [
       {
         title: 'Overview',
@@ -25,121 +28,6 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
         path: '/boss/dashboard',
         icon: 'ic-dashboard',
       },
-    ],
-  },
-  {
-    subheader: 'Account Center',
-    items: [
-      {
-        title: 'Account Center',
-        path: '/boss/iam',
-        icon: 'ic-lock',
-        deepMatch: false,
-        product: 'boss',
-        children: [
-          { title: 'User Management', path: '/boss/iam/users' },
-          { title: 'Tenant Management', path: '/boss/iam/tenants' },
-        ],
-      },
-    ],
-  },
-  {
-    subheader: 'System Management',
-    items: [
-      {
-        title: 'Authentication Policy',
-        path: '/boss/iam/authentication-policy',
-        icon: 'ic-lock',
-        product: 'boss',
-      },
-      {
-        title: 'Third-party Authentication',
-        path: '/boss/iam/identity-providers',
-        icon: 'ic-external',
-      },
-      { title: 'Email Providers', path: '/boss/iam/email-providers', icon: 'ic-mail' },
-      { title: 'SMS Providers', path: '/boss/iam/sms-providers', icon: 'ic-chat' },
-    ],
-  },
-  {
-    subheader: 'Model Gateway',
-    items: [
-      {
-        title: 'Gateway Overview',
-        path: '/boss/gateway',
-        icon: 'ic-blog',
-        deepMatch: false,
-        product: 'boss',
-      },
-      { title: 'Performance Dashboard', path: '/boss/gateway/operations', icon: 'ic-analytics' },
-      {
-        title: 'Operations Dashboard',
-        path: '/boss/gateway/operations-dashboard',
-        icon: 'ic-dashboard',
-      },
-      { title: 'Channel Dashboard', path: '/boss/gateway/channel-dashboard', icon: 'ic-subpaths' },
-      { title: 'Channel Management', path: '/boss/gateway/channels', icon: 'ic-external' },
-      { title: 'Model Configuration', path: '/boss/gateway/model-metadata', icon: 'ic-product' },
-      { title: 'Rate Plans', path: '/boss/gateway/rate-plans', icon: 'ic-invoice' },
-      { title: 'Tenant Billing', path: '/boss/gateway/billing-accounts', icon: 'ic-banking' },
-      { title: 'Plan Management', path: '/boss/gateway/billing-plans', icon: 'ic-ecommerce' },
-      { title: 'Subscriptions', path: '/boss/gateway/billing-subscriptions', icon: 'ic-calendar' },
-      { title: 'Pricing Exceptions', path: '/boss/gateway/usage-events', icon: 'ic-kanban' },
-      { title: 'Quota Plans', path: '/boss/gateway/quota-plans', icon: 'ic-params' },
-      { title: 'API Keys', path: '/boss/gateway/api-keys', icon: 'ic-lock' },
-      { title: 'Call Logs', path: '/boss/gateway/audit', icon: 'ic-file' },
-      { title: 'Sensitive Words', path: '/boss/gateway/moderation-lexicon', icon: 'ic-label' },
-      { title: 'Moderation Policies', path: '/boss/gateway/moderation-policies', icon: 'ic-job' },
-      { title: 'Hit Records', path: '/boss/gateway/sensitive-hits', icon: 'ic-order' },
-      { title: 'Gateway Configuration', path: '/boss/gateway/config', icon: 'ic-menu-item' },
-      { title: 'Currency Configuration', path: '/boss/gateway/currency-settings', icon: 'ic-tour' },
-    ],
-  },
-  {
-    subheader: 'Asset Management',
-    items: [
-      {
-        title: 'Repository Overview',
-        path: '/boss/moha-admin',
-        icon: 'ic-course',
-        deepMatch: false,
-        product: 'boss',
-      },
-      { title: 'Models', path: '/boss/moha-admin/models', icon: 'ic-product' },
-      { title: 'Datasets', path: '/boss/moha-admin/datasets', icon: 'ic-folder' },
-      { title: 'Images', path: '/boss/moha-admin/images', icon: 'ic-menu-item' },
-      { title: 'Spaces', path: '/boss/moha-admin/spaces', icon: 'ic-subpaths' },
-    ],
-  },
-  {
-    subheader: 'Data Sync',
-    items: [
-      {
-        title: 'Mirror Site',
-        path: '/boss/moha-admin/mirrors',
-        icon: 'ic-external',
-        product: 'boss',
-      },
-    ],
-  },
-  {
-    subheader: 'Security Audit',
-    items: [
-      { title: 'Audit Logs', path: '/boss/moha-admin/audit', icon: 'ic-file', product: 'boss' },
-    ],
-  },
-  {
-    subheader: 'System Settings',
-    items: [
-      {
-        title: 'Image Push',
-        path: '/boss/moha-admin/image-push',
-        icon: 'ic-label',
-        product: 'boss',
-      },
-      { title: 'Space Access', path: '/boss/moha-admin/space-access', icon: 'ic-lock' },
-      { title: 'Announcements', path: '/boss/moha-admin/announcements', icon: 'ic-mail' },
-      { title: 'Banners', path: '/boss/moha-admin/banners', icon: 'ic-blog' },
     ],
   },
   {
@@ -209,6 +97,160 @@ export const BOSS_SIDEBAR_SECTIONS: DocsSidebarSection[] = [
       { title: 'Scheduler Management', path: '/boss/rune-admin/schedulers', icon: 'ic-menu-item' },
       { title: 'Log Management', path: '/boss/rune-admin/logs', icon: 'ic-file' },
       { title: 'Alerts', path: '/boss/rune-admin/alerts', icon: 'ic-invoice' },
+    ],
+  },
+  {
+    subheader: 'Moha Hub',
+    items: [
+      {
+        title: 'Repository Overview',
+        path: '/boss/moha-admin',
+        icon: 'ic-course',
+        deepMatch: false,
+        product: 'boss',
+      },
+      { title: 'Models', path: '/boss/moha-admin/models', icon: 'ic-product' },
+      { title: 'Datasets', path: '/boss/moha-admin/datasets', icon: 'ic-folder' },
+      { title: 'Images', path: '/boss/moha-admin/images', icon: 'ic-menu-item' },
+      { title: 'Spaces', path: '/boss/moha-admin/spaces', icon: 'ic-subpaths' },
+    ],
+  },
+  {
+    subheader: 'Moha Hub · Data Sync',
+    items: [
+      {
+        title: 'Mirror Site',
+        path: '/boss/moha-admin/mirrors',
+        icon: 'ic-external',
+        product: 'boss',
+      },
+    ],
+  },
+  {
+    subheader: 'Moha Hub · Security Audit',
+    items: [
+      { title: 'Audit Logs', path: '/boss/moha-admin/audit', icon: 'ic-file', product: 'boss' },
+    ],
+  },
+  {
+    subheader: 'Moha Hub · System Settings',
+    items: [
+      {
+        title: 'Image Push',
+        path: '/boss/moha-admin/image-push',
+        icon: 'ic-label',
+        product: 'boss',
+      },
+      { title: 'Space Access', path: '/boss/moha-admin/space-access', icon: 'ic-lock' },
+      { title: 'Announcements', path: '/boss/moha-admin/announcements', icon: 'ic-mail' },
+      { title: 'Banners', path: '/boss/moha-admin/banners', icon: 'ic-blog' },
+    ],
+  },
+  {
+    subheader: 'Model Gateway',
+    items: [
+      {
+        title: 'Gateway Overview',
+        path: '/boss/gateway',
+        icon: 'ic-blog',
+        deepMatch: false,
+        product: 'boss',
+      },
+      { title: 'Performance Dashboard', path: '/boss/gateway/operations', icon: 'ic-analytics' },
+      {
+        title: 'Operations Dashboard',
+        path: '/boss/gateway/operations-dashboard',
+        icon: 'ic-dashboard',
+      },
+      {
+        title: 'Channel Dashboard',
+        path: '/boss/gateway/channel-dashboard',
+        icon: 'ic-subpaths',
+      },
+    ],
+  },
+  {
+    subheader: 'Model Gateway · Model Services',
+    items: [
+      {
+        title: 'Channel Management',
+        path: '/boss/gateway/channels',
+        icon: 'ic-external',
+        product: 'boss',
+      },
+      { title: 'Model Configuration', path: '/boss/gateway/model-metadata', icon: 'ic-product' },
+      { title: 'Rate Plans', path: '/boss/gateway/rate-plans', icon: 'ic-invoice' },
+      { title: 'Tenant Billing', path: '/boss/gateway/billing-accounts', icon: 'ic-banking' },
+      { title: 'Plan Management', path: '/boss/gateway/billing-plans', icon: 'ic-ecommerce' },
+      { title: 'Subscriptions', path: '/boss/gateway/billing-subscriptions', icon: 'ic-calendar' },
+      { title: 'Pricing Exceptions', path: '/boss/gateway/usage-events', icon: 'ic-kanban' },
+      { title: 'Quota Plans', path: '/boss/gateway/quota-plans', icon: 'ic-params' },
+    ],
+  },
+  {
+    subheader: 'Model Gateway · User Management',
+    items: [
+      { title: 'API Keys', path: '/boss/gateway/api-keys', icon: 'ic-lock', product: 'boss' },
+      { title: 'Call Logs', path: '/boss/gateway/audit', icon: 'ic-file' },
+    ],
+  },
+  {
+    subheader: 'Model Gateway · Security Services',
+    items: [
+      {
+        title: 'Sensitive Words',
+        path: '/boss/gateway/moderation-lexicon',
+        icon: 'ic-label',
+        product: 'boss',
+      },
+      { title: 'Moderation Policies', path: '/boss/gateway/moderation-policies', icon: 'ic-job' },
+      { title: 'Hit Records', path: '/boss/gateway/sensitive-hits', icon: 'ic-order' },
+    ],
+  },
+  {
+    subheader: 'Model Gateway · Platform Settings',
+    items: [
+      {
+        title: 'Gateway Configuration',
+        path: '/boss/gateway/config',
+        icon: 'ic-menu-item',
+        product: 'boss',
+      },
+      { title: 'Currency Configuration', path: '/boss/gateway/currency-settings', icon: 'ic-tour' },
+    ],
+  },
+  {
+    subheader: 'Account Center',
+    items: [
+      {
+        title: 'Account Center Overview',
+        path: '/boss/iam',
+        icon: 'ic-lock',
+        deepMatch: false,
+        product: 'boss',
+        children: [
+          { title: 'User Management', path: '/boss/iam/users' },
+          { title: 'Tenant Management', path: '/boss/iam/tenants' },
+        ],
+      },
+    ],
+  },
+  {
+    subheader: 'System Management',
+    items: [
+      {
+        title: 'Authentication Policy',
+        path: '/boss/iam/authentication-policy',
+        icon: 'ic-lock',
+        product: 'boss',
+      },
+      {
+        title: 'Third-party Authentication',
+        path: '/boss/iam/identity-providers',
+        icon: 'ic-external',
+      },
+      { title: 'Email Providers', path: '/boss/iam/email-providers', icon: 'ic-mail' },
+      { title: 'SMS Providers', path: '/boss/iam/sms-providers', icon: 'ic-chat' },
     ],
   },
   {

@@ -45,17 +45,15 @@ One "support number" can be wired to several lines. Which line is up and which i
 | Visibility | Public / Internal / Private |
 | Supported models | Which models this channel serves; expandable |
 | Priority | Higher numbers win |
-| RPM / TPM | "∞" means unlimited; TPM is in `K` |
-| Status | Green check means enabled, grey cross means disabled |
-| Tenant | The cluster on the first line, the workspace on the second |
-| Owner | Who created the channel |
+| Enabled | Green check means enabled, grey cross means disabled |
+| Tenant / Workspace | Tenant name on the first line, workspace on the second |
 | Created at | When the channel was created |
 
 Above the list there is a **search box** (by name) plus two filters, **Visibility** and **Provider**. Select several rows to **batch delete**; you will be asked to confirm once more.
 
-![Channel list: name, provider, visibility, supported models, priority, RPM / TPM](/assets/screenshots/boss/gateway-channel-01.png)
+![Channel list: name, provider and endpoint, visibility, supported models, priority, enabled status, tenant/workspace and created time](/assets/screenshots/boss/gateway-channel-01.png)
 
-The list squeezes "provider" and "endpoint" into one cell: the provider name on top, the endpoint below. In this screenshot only one channel has a **Priority** of `10` and the rest are `0` — higher numbers are picked first. The **Status**, **Tenant** and **Owner** columns sit further right, so you need to scroll horizontally on a narrow window.
+The list squeezes "provider" and "endpoint" into one cell: the provider name on top, the endpoint below. In this screenshot only one channel has a **Priority** of `10` and the rest are `0` — higher numbers are picked first. The **Enabled** column uses a green check for enabled channels.
 
 ## Create a channel
 
@@ -75,10 +73,11 @@ Mistakes are not final: go back to the list, click **Edit** and change it.
 | Visibility | Public / Internal / Private | Required, defaults to Public |
 | Priority | For example `0` | Required, defaults to `0`; higher numbers win |
 | Enabled | On by default | When off, the channel is never selected |
+| Automatic failover | On / Off | Whether upstream errors retry on the same channel then switch to the next candidate; see "Automatic failover" below |
 
-![Create channel form, upper half: tenant, workspace, name, provider, visibility, priority](/assets/screenshots/boss/gateway-channel-02.png)
+![Create channel form, upper half: tenant/workspace, name, provider, visibility, priority, enabled and automatic failover switches, API base type and endpoint](/assets/screenshots/boss/gateway-channel-02.png)
 
-Both **Tenant** and **Workspace** are required. After you pick a **Provider**, the **Endpoint** field below is pre-filled with that provider's default URL. The key field is not visible here because it sits further down the form.
+**Tenant / workspace**, **name**, **provider**, **visibility** and **priority** are required; **Enabled** and **Automatic failover** are independent switches. After you pick a **Provider**, the **Endpoint** field below is pre-filled with that provider's default URL; key, supported models and rate limits sit further down the form.
 
 ### Provider and endpoint
 

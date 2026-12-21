@@ -1,87 +1,58 @@
 ---
-title: Overview & Tenant Accounts
+title: Operations Overview
 updated: '2026-12-21'
-description: 'The admin view in BOSS Billing Center: platform-wide spend and top-ups, tenant onboarding and account status groups.'
+description: 'The platform-wide dashboard in BOSS operations console: spend, top-ups, grants, active paying tenants, rankings and composition.'
 tags:
   - billing
   - admin
 ---
 
-# Overview & Tenant Accounts
+# Operations Overview
 
-This is the operations side opened from **Billing Center** in the BOSS top navigation, available to platform administrators only. It looks at the whole platform's money: how much came in, which tenants spend, and which tenants are unopened or in arrears.
+**Operations Overview** is the first page of the operations console opened from **Billing Center** in the BOSS top navigation, available to platform administrators only. It shows platform-wide money: how much came in, which tenants spend, and which tenants are unopened or in arrears.
 
-## Operations Overview
+![Operations Overview: period selector and export at the top; five cards for spend, cash top-ups, granted amount, active paying tenants and total arrears, followed by daily spend/top-up trend and tenant ranking](/assets/screenshots/billing/admin-overview-01.png)
 
-Path: BOSS → top **Billing Center** → **Operations Overview**.
+## How to open it
 
-Top metric cards:
+BOSS → top **Billing Center** → **Operations Console** → **Operations Overview**.
+
+## Period selector
+
+Supports **This month / Last month / Last 3 months / This year / Custom**; **Refresh** and **Export** are at the top right.
+
+## Metric cards
 
 | Metric | Meaning |
 | --- | --- |
-| Consumption spend | Total posted platform spend in the selected range |
+| Spend | Total posted platform spend in range (refund amount shown below) |
 | Cash top-ups | Real top-up income; **manual balance grants by administrators do not count** |
 | Granted amount | Platform-granted credit |
+| Active paying tenants | Opened tenants with paying activity in the range (opened count shown below) |
 | Total arrears | Sum of outstanding amounts across tenants in arrears |
-| Active paying tenants | Opened tenants with paying activity in the period |
 
-Charts below include:
+Each card also shows change vs. the previous period and metric details.
 
-- **Daily / monthly spend and top-up trends**, switching granularity with the selected range;
-- **Top 10 tenants by spend / Top 10 tenants by top-up**;
-- **Spend composition** by service, meter, region or tenant.
+## Charts and rankings
 
-**Export CSV** and refresh are at the top right.
+- **Daily/monthly spend and top-up trend**: granularity follows the selected range; switch between spend and cash top-ups;
+- **Tenant ranking Top 10**: switch between spend and top-up, showing each tenant's amount.
 
-:::warning Accounts whose time zone is not UTC+08:00 are excluded from this total
-The page warns how many accounts have a non-UTC+08:00 time zone and lists them. That is a scope note, not a loading failure.
+:::warning Accounts not on UTC+08:00 are excluded from this summary
+A notice at the top lists how many accounts are not on UTC+08:00 and excluded; this is a definition note, not a load failure.
 :::
-
-## Tenant Accounts
-
-Path: BOSS → Billing Center → **Tenant Accounts**.
-
-### Groups by status
-
-The list defaults to **Opened**; switch status tabs:
-
-| Status | Meaning |
-| --- | --- |
-| Opened | Financial services activated; can pay and receive normally |
-| In arrears | Has unsettled outstanding amounts |
-| Frozen | Account frozen; spending stopped |
-| Unopened | Financial services not activated yet |
-| All | Every tenant |
-
-Search by name and page with cursor-based pagination (continue / previous).
-
-### Opening an account
-
-In the **Unopened** group click **Open account**, pick a tenant from the candidates and submit. Candidates only include unopened tenants; already opened tenants never appear.
-
-### Tenant detail and top-ups
-
-Click a tenant name to open that tenant's account view (same structure as the tenant-side Home). The admin version adds:
-
-- **Top up**: enter an amount (at most two decimals, positive); success opens the transaction detail;
-- Breadcrumbs back to Tenant Accounts;
-- Access to the tenant's subscriptions, orders, bills, transactions and costs.
-
-## Catalog & Pricing
-
-The other group under the operations console is **Product Catalog → Catalog & Pricing**, which maintains products, SKUs, meters, price timelines and offers under each billing service. See [Catalog & Pricing](/billing/admin-catalog).
 
 ## Troubleshooting
 
 | Symptom | Likely cause | What to do |
 | --- | --- | --- |
-| Time-zone warning on top of the overview | Some tenant accounts are not UTC+08:00 | Scope note; align account time zones if needed |
-| Cash top-ups lower than total added | Manual balance grants are excluded | Check granted amount and the stated scope |
-| Cannot find an unopened tenant | You are in the Opened group | Switch to Unopened |
-| No top-up button in tenant detail | Not an administrator, or account not opened | Check permission; open the account first |
+| Time-zone warning at the top | Some tenant accounts are not on UTC+08:00 | Definition note; align account time zones if a unified view is needed |
+| Cash top-up income is below actual received | Manual balance grants do not count as top-up income | Check "Granted amount" or details; expected |
+| Spend differs from Bills | Different period definition or time zone | Pick the same range and confirm account time zone |
+| A tenant is missing | No spend or top-up in the range | Widen the range or search by name under Tenant Accounts |
 
 ## Related
 
+- [Tenant Accounts](/billing/admin-tenants)
 - [Catalog & Pricing](/billing/admin-catalog)
-- [Billing Overview](/billing)
-- [Account Home](/billing/account)
+- [Billing Center Overview](/billing)

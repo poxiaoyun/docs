@@ -13,6 +13,8 @@ tags:
 
 Warmup volumes also appear on the tenant side in [File Storage](/rune/console/storage): their origin is marked **Data Warmup** and they can only be viewed and deleted.
 
+![Data Warmup page: Create warmup at the top, pool overview cards for redundancy, warmed data, warmup files and warmable data, then the task list with source, type, size, status, node verification progress and target](/assets/screenshots/boss/rune-warmup-01.png)
+
 ## How to open it
 
 Open a cluster, then click **Data Warmup** under **Operations Management** on the left. If the cluster has not installed the warmup Controller, the page asks you to install it and wait until ready.
@@ -42,6 +44,8 @@ Click **Create Warmup** and fill in:
 :::info Only nodes with a warmup disk participate
 Nodes without a warmup disk are skipped and shown as "Skipped"; they do not download or verify. Read-only volumes are published only after every participating node passes verification.
 :::
+
+![Create warmup form: repository and revision at the top (source, resource type, repository, revision), workspace and volume name at the bottom](/assets/screenshots/boss/rune-warmup-02.png)
 
 ## Task phases and verification
 

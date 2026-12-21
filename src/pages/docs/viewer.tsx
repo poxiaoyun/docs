@@ -48,7 +48,7 @@ const PRODUCT_HOME_TITLES = {
 } as const;
 
 export default function DocsViewer() {
-  const { '*' : splat } = useParams();
+  const { '*': splat } = useParams();
   const { hash, pathname: locationPathname } = useLocation();
   // 语言只认 URL 前缀（/en = 英文，其余中文），不看 i18n 当前语言 ——
   // 后者在客户端切换的瞬间与地址可能不同步，用它取正文会拿到另一种语言的文件。
@@ -76,8 +76,7 @@ export default function DocsViewer() {
 
   // Calculate display title based on current language
   const displayTitle =
-    meta.title ||
-    (productHome ? PRODUCT_HOME_TITLES[locale][productHome] : undefined);
+    meta.title || (productHome ? PRODUCT_HOME_TITLES[locale][productHome] : undefined);
 
   useEffect(() => {
     const loadContent = async () => {
@@ -270,7 +269,7 @@ export default function DocsViewer() {
 
       <Container maxWidth="xl" sx={{ py: 3, pl: { md: 1 } }}>
         <Stack direction="row" spacing={2} alignItems="flex-start">
-          <Box 
+          <Box
             sx={{
               minWidth: 0,
               flexGrow: 1,
@@ -300,7 +299,12 @@ export default function DocsViewer() {
               {isRuneHomePage && <RuneHomeCards />}
               {isBossHomePage && <BossHomeCards />}
               {!isProductHomePage && (
-                <Markdown isIndex={isIndex} currentPath={pathname} children={content} rehypePlugins={[rehypeSlug]} />
+                <Markdown
+                  isIndex={isIndex}
+                  currentPath={pathname}
+                  children={content}
+                  rehypePlugins={[rehypeSlug]}
+                />
               )}
             </Stack>
           </Box>
@@ -348,6 +352,13 @@ function getProductHomeType(pathname: string): 'rune' | 'moha' | 'boss' | null {
 // 内容搬家后保留的旧地址映射：[旧前缀, 新前缀]
 const LEGACY_PATH_PREFIXES: [string, string][] = [['/rune/chatapp', '/airouter']];
 
+/** 已拆成独立页面的旧地址：原合并页迁到拆分后的首个页面。 */
+const LEGACY_PAGE_REDIRECTS: Record<string, string> = {
+  '/billing/subscriptions-orders': '/billing/subscriptions',
+  '/billing/bills-transactions': '/billing/bills',
+  '/billing/costs': '/billing/cost-overview',
+};
+
 function legacyPathRedirect(pathname: string): string | null {
   const normalized = `/${pathname.replace(/^\/+|\/+$/g, '')}`;
 
@@ -356,5 +367,5 @@ function legacyPathRedirect(pathname: string): string | null {
     if (normalized.startsWith(`${from}/`)) return to + normalized.slice(from.length);
   }
 
-  return null;
+  return LEGACY_PAGE_REDIRECTS[normalized] ?? null;
 }

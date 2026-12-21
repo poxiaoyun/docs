@@ -51,27 +51,27 @@ The top bar is a single filter strip, not several groups of buttons:
 
 Filters stack, so "GPU + NVIDIA + A100" narrows down to that family of flavors.
 
-![Flavor list: name (with type tag), resource configuration, resource pool and availability, with the type / vendor / model / status filter strip above](/assets/screenshots/boss/cluster-flavors-01.png)
+![Flavor list: name (with type tag), resource configuration, resource pool and availability, with the name search and pool / type / vendor / model / status filter strip above](/assets/screenshots/boss/cluster-flavors-01.png)
 
 ## Create a flavor
 
 1. Click **Create flavor** at the top right of the list.
-2. The **Resource configuration** card has a name preview at the top that is generated from the configuration and pool; you can still edit it manually at the end.
-3. Click **Add resource** to add at least one resource item:
+2. Under **Basic information**, fill in **Name** (required, pre-generated from the resource configuration and pool, still editable) and **Description** (optional).
+3. Under **Resource configuration**, choose a **resource pool** (required, defaults to `default`) and add at least one resource item:
 
    | Field | Meaning | How to fill it |
    | --- | --- | --- |
    | Category | Resource category such as CPU / memory / GPU | Pick from the drop-down |
-   | Resource | The specific resource | Pick after choosing a category |
-   | Model | Card or device model | Optional; leaving it empty means "all models" |
-   | Limit | The maximum this flavor grants, **required** | For example `2` for CPU, `4Gi` for memory, `1` for cards |
+   | Resource family | The specific resource family | Pick after choosing a category |
+   | Model & allocation mode | Device model and allocation mode | For example "CPU default", "GPU default" |
+   | Specification value | Value granted by this resource item | Required |
+   | Limit | Maximum hint shown | For example `24 core` for CPU; values cannot exceed it |
    | Node label | Restricts the flavor to machines carrying a label | Only on accelerator items; key and value must be filled together |
+   | Shared memory | Shared memory size (for example `/dev/shm`) | Optional; requires **memory** and cannot exceed memory capacity |
 
-The flavor name is generated from the resource configuration and pool and can still be edited. Configuring **shared memory** requires **memory** and shared memory cannot exceed memory capacity.
+Configuring shared memory also validates that memory is present and larger than the shared memory value.
 
-4. Choose a **resource pool** (optional): once set, the flavor only lands on machines in that pool.
-
-**Node selector** entries narrow scheduling by node labels (key/value candidates come from cluster nodes) and override same-name conditions in the resource configuration.
+4. Under collapsible **Advanced settings**, optionally configure **CPU NUMA binding** and **Node selector**: node selector entries narrow scheduling by node labels and override same-name conditions in the resource configuration.
 5. Decide **Globally available** under **Usage scope**:
 
    | Switch | Effect |
@@ -79,7 +79,9 @@ The flavor name is generated from the resource configuration and pool and can st
    | On | Every tenant can pick this flavor with **no separate authorisation** |
    | Off | Only authorised tenants can pick it (requires tenant authorisation) |
 
-6. Fill in a **description** (optional) and click **OK** to save.
+6. Click **OK** to save.
+
+![Create flavor: basic information (name, description), resource configuration (pool, category, resource family, model & allocation mode, specification value and limit), plus shared memory and node selector under advanced settings](/assets/screenshots/boss/cluster-flavors-02.png)
 
 :::info Globally available only matters when the flavor is enabled
 "Globally available" only has meaning while the flavor is **enabled**: a disabled flavor will not appear in the selectable list even if it is marked globally available.

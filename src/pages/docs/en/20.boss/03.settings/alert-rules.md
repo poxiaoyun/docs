@@ -11,6 +11,8 @@ tags:
 
 This page manages all platform built-in alert rules, configured **per cluster**: each template may have only one rule in a cluster. Rules cover groups such as platform components, Kubernetes, operating system, hardware and accelerators.
 
+![Platform alert rules list: Add alert rule at the top; the table lists each cluster's rule name, group, alert template, duration, notify interval, channels and status](/assets/screenshots/boss/alert-rules-01.png)
+
 ## How to open it
 
 BOSS top navigation **Platform Alerts** → **Alert Rules** on the left.
@@ -19,15 +21,16 @@ BOSS top navigation **Platform Alerts** → **Alert Rules** on the left.
 
 | Column | Meaning |
 | --- | --- |
-| Rule name | Display name of the rule |
-| Group | Platform components / Kubernetes / OS / Hardware / Accelerators |
-| Target | Scope the rule applies to |
-| Template | Built-in template (one rule per template per cluster) |
+| Cluster | Cluster that owns the rule (all clusters listed together, each row labelled with its cluster) |
+| Rule name | Display name, sortable |
+| Group | OS / platform components / Kubernetes / hardware / accelerators, etc. |
+| Template | Built-in template name (one rule per template per cluster) |
+| Duration | Severity and duration, e.g. "Warning: 2m" |
+| Notify interval | Repeat interval for notifications |
+| Channels | Bound channels such as inbox, Feishu or email |
 | Status | Enabled / Paused / Unknown |
-| Severity | Critical / Warning / Info |
-| Duration / Notify interval / Channels | Trigger condition and notification |
 
-Actions:
+**Add alert rule** is at the top right, and the list can be refreshed. Actions:
 
 - **Add alert rule**: pick a template, severity, threshold and bind channels;
 - Row menu **Edit alert rule**: adjust threshold, duration, interval and channels;

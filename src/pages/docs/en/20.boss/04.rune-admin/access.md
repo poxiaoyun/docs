@@ -11,13 +11,15 @@ tags:
 
 Access Management groups cluster external entries by **access mode**: **IP access** (Service NodePort) and **domain access** (Ingress domain). It does not maintain separate network resources; it reorganizes existing Service ports and Ingress domains into lists for administrators to review and configure.
 
+![Access Management IP access: IP access management button and IP access / Domain access tabs at the top; table lists name, type, tenant, namespace, access address, hostname and NodePort](/assets/screenshots/boss/rune-access-01.png)
+
 ## How to open it
 
 Open a cluster, then click **Access Management** under **Operations Management** on the left. Two tabs appear at the top: **IP Access** and **Domain Access**.
 
 ## IP Access (NodePort)
 
-- Lists Service NodePort entries with access address, NodePort, related service and node/namespace info.
+- Columns include **Name / Type / Tenant / Namespace / Access address / Hostname / NodePort**; search by name and filter by tenant and namespace.
 - **IP access management** at the top right configures the platform-wide NodePort address declaration — whether node IPs, hostnames, or both are used to generate NodePort addresses:
   - **Use node IP**: generate NodePort addresses from InternalIP / ExternalIP;
   - **Hostname**: optional, used for NodePort addresses (no scheme, port or path);
@@ -26,9 +28,11 @@ Open a cluster, then click **Access Management** under **Operations Management**
 
 ## Domain Access (Ingress)
 
-- Lists Ingress domain, related service and access address.
+- Columns include **Domain / Tenant / Namespace / Ingress gateway / Related service** and support search.
 - **Domain management** at the top right configures the cluster Ingress gateway: **base domains** (multiple, comma separated) and **port mapping** (for example `http:30080,https:30443`).
 - You can also inspect or set each entry's access mode (Controller, domain, system service).
+
+![Access Management domain access: Domain management button at the top; table lists domain, tenant, namespace, Ingress gateway and related services](/assets/screenshots/boss/rune-access-02.png)
 
 :::tip Why a new address does not show immediately
 Access addresses are generated from node IP / hostname and base domain settings and need the controller to reconcile. Use refresh on the list after saving.

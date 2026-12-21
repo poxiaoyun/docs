@@ -34,7 +34,7 @@ Channel Management and Model Configuration manage parts; Gateway Configuration m
 
 Two buttons sit at the bottom: **Reset** and **Save Changes**. Save is greyed out until something changes; **Reset** restores the form to the last configuration loaded from the server.
 
-![Gateway configuration: routing (preferred / blocked providers), core switches, security, caching](/assets/screenshots/boss/gateway-config-01.png)
+![Gateway configuration: routing (channel routing policy, preferred / blocked providers), core switches (including usage reporting, balance pre-check and session affinity), security and caching](/assets/screenshots/boss/gateway-config-01.png)
 
 The page is one long form. The **Enable Content Moderation** switch belongs with [Sensitive Word Management](/boss/gateway/moderation-lexicon) and [Policy Management](/boss/gateway/moderation-policies): switch it off and those rules stop applying. Remember to save at the bottom; see the last section for when changes take effect.
 
@@ -44,10 +44,10 @@ Decides who wins and how traffic splits when several channels are available.
 
 | Field | How to fill it | Notes |
 | --- | --- | --- |
-| Channel routing policy | Follow startup config / Priority / Round-robin / Weighted load balancing | How traffic splits across channels serving one model; **takes effect immediately after saving**. In weighted mode the priority value becomes the weight (≤ 0 counts as 1) |
-| Session affinity | On / Off | When on (round-robin and weighted modes), long-context sessions prefer the same healthy channel to avoid cross-channel cache misses; no effect in priority mode |
+| Channel routing policy | Weighted load balancing / Priority / Round-robin / Follow startup config | How traffic splits across channels serving one model; **takes effect immediately after saving**. In weighted mode the priority value becomes the weight (≤ 0 counts as 1) |
 | Preferred Providers | Type a provider identifier and press Enter; several allowed | When several providers can serve a model, prefer these |
 | Blocked Providers | Type a provider identifier and press Enter; several allowed | Providers here are disabled globally, even if their channels are enabled |
+| Session affinity | On / Off (under **Core Switches**) | When on (round-robin and weighted modes), long-context sessions prefer the same healthy channel to avoid cross-channel cache misses; no effect in priority mode |
 
 - Both are **free-text** multi-value boxes with no preset dropdown; type the provider identifier (for example `openai`, `siliconflow`).
 - **Preference is soft, blocking is hard**: a wrong preference simply has no effect, while a wrong block cuts off every request to that provider.
@@ -58,7 +58,7 @@ Once a provider is in the blocked list, every request through it fails. Treat it
 
 ## Core Switches
 
-There are 8 switches in three groups: base capabilities, price source, and the charging chain.
+There are 9 switches in three groups: base capabilities, price source and the billing chain, plus session affinity for routing.
 
 | Switch | Default | What on / off means |
 | --- | --- | --- |
@@ -68,8 +68,9 @@ There are 8 switches in three groups: base capabilities, price source, and the c
 | Enable Billing | On | When off, no pricing data is recorded, so no cost snapshots exist |
 | Catalog price fallback | On | When no rate plan matches, fall back to the price in the model catalog. On during migration; turn it off once rate plans cover your models |
 | Allow Overdraft | Off | **Fixed off and not editable.** Whether a call may proceed is decided by the balance pre-check and the account credit limit |
-| Enable settlement | Off | Deducts the calculated cost snapshots from account balances |
+| Enable usage reporting | On | Reports calculated cost snapshots to Billing; active when billing is on. Billing deducts the balance; the gateway does not track deduction results |
 | Enable balance pre-check | Off | Checks the account balance before calling upstream; rejects when the balance is short or the account is frozen |
+| Session affinity | On | In round-robin and weighted modes, keeps a long-context session on the same healthy channel |
 
 :::warning Turning these off has consequences
 - **Rate limiting off**: an upstream can be overwhelmed by a traffic spike.
@@ -79,24 +80,24 @@ Only switch them off for debugging or an emergency, and restore them as soon as 
 :::
 
 :::info Why "Allow Overdraft" is greyed out
-It is fixed off. The page explains that global overdraft stays off and that whether someone may keep calling is decided by the **balance pre-check and the account credit limit**. To relax the limit for one person, set a credit limit in [Tenant Billing](/boss/gateway/billing-accounts).
+It is fixed off. The page explains that global overdraft stays off and that whether someone may keep calling is decided by the **balance pre-check and the account credit limit**. Balances and bills live in [Billing Center → Tenant Accounts](/billing/admin-tenants).
 :::
 
 :::info Catalog price fallback is a stopgap
 It is the rollback path for the migration: when no rate plan covers a model, the last layer looks up the model catalog. Once rate plans cover everything it should be turned off — otherwise "not priced" is quietly converted into a catalog price and the missing-price problem goes into hiding.
 :::
 
-## Turning on the three billing switches
+## Turning on the billing chain switches
 
-**Enable Billing**, **Enable settlement** and **Enable balance pre-check** must not be switched on together. Go step by step:
+Turn on **Enable Billing**, **Enable usage reporting** and **Enable balance pre-check** step by step:
 
 1. Turn on **Enable Billing** first. This only produces cost snapshots and touches nobody's money.
 2. Check a batch of snapshots in [Call Logs](/boss/gateway/audit): are the amounts sensible, is the price layer what you expect, is there a large pile of "not priced"?
-3. Once the snapshots look right, turn on **Enable settlement**. From then on balances are deducted from those snapshots.
+3. Once the snapshots look right, turn on **Enable usage reporting** (disabled while billing is off). Cost snapshots are reported to Billing, and Billing handles the deduction.
 4. After watching for a while and confirming that balance changes match the ledger, turn on **Enable balance pre-check** last. From then on, an insufficient balance rejects the call before it reaches upstream.
 
 :::warning The cost of skipping the order
-Settlement before billing moves money with no basis; pre-check before verifying snapshots locks out users who were working fine. A wrong order does not necessarily raise an error — it just makes the books wrong.
+Reporting or pre-check before verifying snapshots can push wrong bills to Billing, or lock out users who were working fine. A wrong order does not necessarily raise an error — it just makes the books wrong.
 :::
 
 ## Security Configuration
@@ -182,10 +183,11 @@ The rebuild hits the database all at once and can cause a short spike. Do it off
 | --- | --- | --- |
 | Save is greyed out | Nothing in the form changed | Change any field and the button becomes available |
 | "Allow Overdraft" cannot be toggled | It is fixed off | Use the account credit limit plus the balance pre-check |
+| "Enable usage reporting" cannot be toggled | "Enable Billing" is off | Turn on Enable Billing first |
 | Cache TTL changed but nothing happened | The cache has not expired | Click **Rebuild Cache** |
 | The admin console itself cannot reach the gateway | The global whitelist excludes your IP | Add your admin IP first |
 | Channel state and reality disagree | The in-memory cache is stale | Use **Rebuild Cache** |
-| Balances were charged wrongly after enabling settlement | Settlement was enabled before verifying snapshots | Turn settlement off and redo the sequence |
+| Bills are wrong after enabling reporting | Usage reporting was enabled before verifying snapshots | Turn usage reporting off and redo the sequence |
 
 ## Related
 

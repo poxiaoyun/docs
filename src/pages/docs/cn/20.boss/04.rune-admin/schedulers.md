@@ -81,6 +81,8 @@ tags:
 | 保护 PVC Pod | 开启后挂载持久化卷的 Pod 不会被驱逐 |
 | 排除命名空间 | 多个命名空间用逗号分隔，这些空间中的 Pod 不会被驱逐 |
 
+![碎片整理调度器：未部署 descheduler 时显示空态与部署入口，部署后可配置触发模式、节点、资源阈值与排除命名空间](/assets/screenshots/boss/cluster-schedulers-defrag-01.png)
+
 页面提供 **预览**（看将要提交的配置）与 **保存**；未部署 descheduler 时会提示先部署，版本低于 0.36 不支持 HighNodeUtilization 策略。
 
 ## 常见问题

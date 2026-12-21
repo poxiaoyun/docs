@@ -11,23 +11,29 @@ tags:
 
 **Image Push** is a Moha Hub system setting: per-tenant configuration for the default visibility of images auto-created through the container image push flow. The page reuses the tenant management entity and only maintains image push settings.
 
+![Image Push list: per-tenant name, auto-create switch, image visibility (editable) and status](/assets/screenshots/boss/moha-image-push-01.png)
+
 ## How to open it
 
 Switch to the **Moha Hub / Moha Community** area in the BOSS top navigation → **System Settings** group on the left → **Image Push**.
 
-## Settings
+## List and settings
 
-| Setting | Meaning |
+The page reuses the tenant management list and only exposes image-push configuration columns (no tenant enable/disable actions):
+
+| Column | Meaning |
 | --- | --- |
-| Image push configuration | Whether and how images are auto-created for this tenant |
-| Default visibility of auto-created images | Who can see new images pushed to the Moha image registry |
+| Name | Tenant name and ID |
+| Auto-create | Switch: whether pushing an image may auto-create it for this tenant (saved immediately) |
+| Image visibility | Current default visibility label; click the edit icon to change it in a dialog |
+| Status | Tenant status (for example active) |
 
 Default visibility levels:
 
 | Visibility | Meaning |
 | --- | --- |
 | Private | Only the pusher, tenant administrators and authorized members |
-| Internal (tenant) | All members of the current tenant |
+| Internal | All members of the current tenant |
 | Public | Every user who can access Moha can view and pull |
 
 Changes apply to images auto-created afterwards.

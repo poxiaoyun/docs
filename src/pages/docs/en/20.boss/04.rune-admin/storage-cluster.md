@@ -18,6 +18,8 @@ tags:
 | External storage | Storage system instances deployed in the cluster (storage-class apps) |
 | Storage classes | StorageClasses available in the cluster |
 
+![Storage Management cluster disks: Create storage cluster button and Cluster disks / External storage / Storage classes tabs at the top; per-node table lists disk count, system, data and warmup disks plus overall usage](/assets/screenshots/boss/rune-storage-01.png)
+
 ## How to open it
 
 Click **AI Platform** → **Cluster Management** → open a cluster → **Storage Management** under **Operations Management** on the left.
@@ -26,11 +28,13 @@ Click **AI Platform** → **Cluster Management** → open a cluster → **Storag
 
 Shows per-node disks and overall usage:
 
-| Info | Meaning |
+| Column | Meaning |
 | --- | --- |
-| Summary | Disk count, system / data / warmup counts, overall used / total capacity |
-| Disk columns | Device, interface type, mount point, purpose, total / used / available capacity, usage rate |
-| Node | Disk group per node, expandable to every disk on that node |
+| Node | Node name and IP; expand to see every disk on that node |
+| Disks / System / Data / Warmup | Disk count and counts per purpose on this node |
+| Overall usage | Capacity usage bar and used / total capacity |
+
+Expanding a node shows each disk's device, interface type, mount point, purpose, total / used / available capacity and usage rate.
 
 Click a disk's **purpose** to set it to:
 
@@ -49,9 +53,13 @@ Warmup tasks use it as local cache storage and may overwrite existing data. If d
 
 Lists storage instances deployed under the **storage** category (name, version, status, created time) and allows **Create storage cluster**, edit and delete. New instances may show syncing briefly before running; come here when no storage component is available while creating a volume.
 
+![Storage Management external storage: storage instances deployed in the cluster (name, version, status, created time); Create storage cluster at the top right](/assets/screenshots/boss/rune-storage-02.png)
+
 ## Storage classes
 
 Lists cluster StorageClasses: name, storage type, provisioner, capacity, config, public flag and more, used by tenants when creating volumes.
+
+![Storage Management storage classes: StorageClasses available in the cluster with name, storage type, provisioner, capacity and public flag](/assets/screenshots/boss/rune-storage-03.png)
 
 ## Troubleshooting
 

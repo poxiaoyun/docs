@@ -12,6 +12,8 @@ An API Key is the credential **programs** use. When a script, external tool or y
 An account password is a key for a person; an API key is a door card for a machine. Machines cannot type passwords, so they rely on this card.
 :::
 
+![Access Keys page: the API Key block lists existing keys (name, masked key, created at, expiry, status and delete), with the SSH Key block below](/assets/screenshots/account/api-key-01.png)
+
 ## Before you start
 
 - This is your own account setting; any signed-in user can operate it without an extra tenant role.
@@ -42,6 +44,8 @@ The API Key block has **Create API Key** at the top right and lists your keys: n
 3. Click **Create API Key**.
 4. On success the dialog shows the full key and warns: **Copy the API key now; it is shown only once!**
 5. Copy and store it safely, then click **I have saved it** to close the dialog.
+
+![Create API Key dialog: enter a name and expiry (30 / 90 / 180 / 365 days or custom)](/assets/screenshots/account/api-key-02.png)
 
 :::warning The key is shown only this once
 The full API key appears only at creation. After closing the dialog only a masked hint stays in the list, and it cannot be recovered. If you lose it, delete and recreate.
