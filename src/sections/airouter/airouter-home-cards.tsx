@@ -35,9 +35,7 @@ type CategoryCard = {
 const AIROUTER_HOME_CONTENT = {
   cn: {
     quickStartTitle: '快速开始',
-    quickStartDescription: '快速了解聚合网关，从第一次对话到把模型接给程序调用',
     featuresTitle: '核心功能',
-    featuresDescription: '挑模型、看用量、买套餐、查账单，常用入口都在这里',
     quickStartCards: [
       {
         title: '第一次对话',
@@ -108,9 +106,7 @@ const AIROUTER_HOME_CONTENT = {
   },
   en: {
     quickStartTitle: 'Quick Start',
-    quickStartDescription: 'Get familiar with AIRouter — from your first chat to calling models from code.',
     featuresTitle: 'Core Features',
-    featuresDescription: 'Pick models, track usage, buy plans, and check bills — all in one place.',
     quickStartCards: [
       {
         title: 'First Chat',
@@ -190,11 +186,8 @@ export function AirouterHomeCards({ sx, ...other }: BoxProps) {
   return (
     <Box sx={{ py: 3, ...sx }} {...other}>
       <Box sx={{ mb: 6 }}>
-        <Typography variant="h4" sx={{ mb: 1, fontWeight: 600 }}>
+        <Typography variant="h4" sx={{ mb: 3, fontWeight: 600 }}>
           {content.quickStartTitle}
-        </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
-          {content.quickStartDescription}
         </Typography>
         <Box
           sx={{
@@ -210,11 +203,8 @@ export function AirouterHomeCards({ sx, ...other }: BoxProps) {
       </Box>
 
       <Box>
-        <Typography variant="h4" sx={{ mb: 1, fontWeight: 600 }}>
+        <Typography variant="h4" sx={{ mb: 3, fontWeight: 600 }}>
           {content.featuresTitle}
-        </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
-          {content.featuresDescription}
         </Typography>
         <Box
           sx={{
@@ -301,9 +291,9 @@ function CategoryCard({ card }: { card: CategoryCard }) {
         display: 'flex',
         flexDirection: 'column',
         textDecoration: 'none',
+        transition: theme.transitions.create(['box-shadow', 'transform']),
         bgcolor: alpha(card.color || theme.palette.primary.main, 0.04),
         border: `1px solid ${alpha(card.color || theme.palette.primary.main, 0.08)}`,
-        transition: theme.transitions.create(['box-shadow', 'transform', 'bgcolor']),
         '&:hover': {
           boxShadow: theme.customShadows.z8,
           transform: 'translateY(-4px)',
@@ -311,16 +301,25 @@ function CategoryCard({ card }: { card: CategoryCard }) {
         },
       }}
     >
-      <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 2 }}>
+      <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, mb: 1 }}>
+        <Box
+          sx={{
+            width: 6,
+            height: 6,
+            borderRadius: '50%',
+            bgcolor: card.color || theme.palette.primary.main,
+          }}
+        />
         <Typography variant="h6" sx={{ fontWeight: 600 }}>
           {card.title}
         </Typography>
-        <Iconify icon="eva:arrow-forward-fill" width={16} />
       </Box>
-      <Typography variant="caption" sx={{ color: card.color, fontWeight: 600, mb: 1 }}>
-        {card.subtitle}
-      </Typography>
-      <Typography variant="body2" color="text.secondary">
+      {card.subtitle && (
+        <Typography variant="body2" color="text.disabled" sx={{ mb: 1.5 }}>
+          {card.subtitle}
+        </Typography>
+      )}
+      <Typography variant="body2" color="text.secondary" sx={{ flex: 1 }}>
         {card.description}
       </Typography>
     </Card>

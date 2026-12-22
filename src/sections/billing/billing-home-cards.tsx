@@ -35,9 +35,7 @@ type CategoryCard = {
 const BILLING_HOME_CONTENT = {
   cn: {
     quickStartTitle: '快速开始',
-    quickStartDescription: '快速了解结算中心，分清租户侧费用中心与 BOSS 运营控制台两个入口',
     featuresTitle: '核心功能',
-    featuresDescription: '账户、订阅、账单到成本分析，以及管理员的运营与定价入口',
     quickStartCards: [
       {
         title: '结算中心概览',
@@ -122,9 +120,7 @@ const BILLING_HOME_CONTENT = {
   },
   en: {
     quickStartTitle: 'Quick Start',
-    quickStartDescription: 'Learn the two entry points of Billing: tenant-side Cost Center and BOSS admin console.',
     featuresTitle: 'Core Features',
-    featuresDescription: 'Accounts, subscriptions, bills, cost analysis, and admin pricing tools.',
     quickStartCards: [
       {
         title: 'Billing Overview',
@@ -218,11 +214,8 @@ export function BillingHomeCards({ sx, ...other }: BoxProps) {
   return (
     <Box sx={{ py: 3, ...sx }} {...other}>
       <Box sx={{ mb: 6 }}>
-        <Typography variant="h4" sx={{ mb: 1, fontWeight: 600 }}>
+        <Typography variant="h4" sx={{ mb: 3, fontWeight: 600 }}>
           {content.quickStartTitle}
-        </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
-          {content.quickStartDescription}
         </Typography>
         <Box
           sx={{
@@ -238,11 +231,8 @@ export function BillingHomeCards({ sx, ...other }: BoxProps) {
       </Box>
 
       <Box>
-        <Typography variant="h4" sx={{ mb: 1, fontWeight: 600 }}>
+        <Typography variant="h4" sx={{ mb: 3, fontWeight: 600 }}>
           {content.featuresTitle}
-        </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
-          {content.featuresDescription}
         </Typography>
         <Box
           sx={{
@@ -329,9 +319,9 @@ function CategoryCard({ card }: { card: CategoryCard }) {
         display: 'flex',
         flexDirection: 'column',
         textDecoration: 'none',
+        transition: theme.transitions.create(['box-shadow', 'transform']),
         bgcolor: alpha(card.color || theme.palette.primary.main, 0.04),
         border: `1px solid ${alpha(card.color || theme.palette.primary.main, 0.08)}`,
-        transition: theme.transitions.create(['box-shadow', 'transform', 'bgcolor']),
         '&:hover': {
           boxShadow: theme.customShadows.z8,
           transform: 'translateY(-4px)',
@@ -339,16 +329,25 @@ function CategoryCard({ card }: { card: CategoryCard }) {
         },
       }}
     >
-      <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', mb: 2 }}>
+      <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, mb: 1 }}>
+        <Box
+          sx={{
+            width: 6,
+            height: 6,
+            borderRadius: '50%',
+            bgcolor: card.color || theme.palette.primary.main,
+          }}
+        />
         <Typography variant="h6" sx={{ fontWeight: 600 }}>
           {card.title}
         </Typography>
-        <Iconify icon="eva:arrow-forward-fill" width={16} />
       </Box>
-      <Typography variant="caption" sx={{ color: card.color, fontWeight: 600, mb: 1 }}>
-        {card.subtitle}
-      </Typography>
-      <Typography variant="body2" color="text.secondary">
+      {card.subtitle && (
+        <Typography variant="body2" color="text.disabled" sx={{ mb: 1.5 }}>
+          {card.subtitle}
+        </Typography>
+      )}
+      <Typography variant="body2" color="text.secondary" sx={{ flex: 1 }}>
         {card.description}
       </Typography>
     </Card>
