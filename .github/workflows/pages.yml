@@ -21,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     steps:
       # action 一律取 node24 运行时的大版本：Node 20 运行时已被 GitHub 弃用，
       # checkout@v4 / setup-node@v4 / configure-pages@v5 / upload-pages-artifact@v3
@@ -92,6 +94,14 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist
+
+      - name: Deploy to Cloudflare Pages (poxiaoshi-docs)
+        if: env.HAS_CF_TOKEN == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: "e04db8c022f62315b75e6aa967afe987"
+          command: pages deploy dist --project-name=poxiaoshi-docs --branch=main --commit-dirty=true
 
   deploy:
     environment:
